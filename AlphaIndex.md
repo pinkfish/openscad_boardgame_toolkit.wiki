@@ -12,6 +12,7 @@ An index of Functions, Modules, and Constants by name.
 ## M
 
 - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
+- [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
 
 ## R
 
@@ -24,5 +25,6 @@ An index of Functions, Modules, and Constants by name.
 
 ## S
 
+- [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
 

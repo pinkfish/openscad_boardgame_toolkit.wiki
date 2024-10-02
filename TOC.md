@@ -24,6 +24,8 @@ Various modules to generate board game inserts.
     
 - [SlidingBox](boardgame_toolkit.scad#section-slidingbox)  
     - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
+    - [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
+    - [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
     
 - [TabbedLid](boardgame_toolkit.scad#section-tabbedlid)  
     

@@ -26,6 +26,8 @@ To use, add the following lines to the beginning of your file:
 
 3. [Section: SlidingBox](#section-slidingbox)
     - [`SlidingLid()`](#module-slidinglid)
+    - [`SlidingBoxLidWithLabel`](#module-slidingboxlidwithlabel)
+    - [`MakeHexBoxWithSlidingLid()`](#module-makehexboxwithslidinglid)
 
 4. [Section: TabbedLid](#section-tabbedlid)
 
@@ -294,7 +296,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 100, length = 100, lid_height = 3, boundary = 5, shape_width = 10)
+    LidMeshRepeating(width = 50, length = 50, lid_height = 3, boundary = 5, shape_width = 10)
        difference() {
          circle(r = 7);
          circle(r = 6);
@@ -327,7 +329,8 @@ to insert.
 `length`             | the length of the box itself
 `lid_height`         | the height of the lid (defaults to 3)
 `wall_thickness`     | how wide the side walls are (defaults to 2)
-`lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
+`lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to
+`[`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)`
 
 **Example 1:** 
 
@@ -338,7 +341,82 @@ to insert.
     include <boardgame_toolkit.scad>
     SlidingLid(width=30, length=50, lid_height=3, wall_thickness = 2)
       translate([ 5, 5, 0 ])
-        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 12);
+        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 5);
+
+---
+
+### Module: SlidingBoxLidWithLabel
+
+**Usage:** 
+
+- SlidingBoxLidWithLabel(
+-     width = 100, length = 100, lid_height = 3, text_width = 60,
+-     text_length = 30, text_str = "Trains", label_rotated = false);
+
+**Description:** 
+
+This is a composite method that joins together the other pieces to make a simple lid with a label and a hex grid.
+The children to this as also pulled out of the lid so can be used to build more complicated lids.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside dimension)
+`length`             | length of the box (outside dimension)
+`lid_height`         | height of the lid
+`text_width`         | width of the text section
+`text_length`        | length of the text section
+`text_str`           | The string to write
+`lid_boundary`       | how much boundary should be around the pattern (default 10)
+`label_radius`       | radius of the rounded corner for the label section (default 12)
+`border`             | how wide the border strip on the label should be (default 2)
+`offset`             | how far inside the border the label should be (degault 4)
+`label_rotated`      | if the label should be rotated, default to false
+
+**Example 1:** 
+
+<img align="left" alt="SlidingBoxLidWithLabel Example 1" src="images/boardgame_toolkit/slidingboxlidwithlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingBoxLidWithLabel(
+        width = 100, length = 100, lid_height = 3, text_width = 60,
+        text_length = 30, text_str = "Trains", label_rotated = false);
+
+---
+
+### Module: MakeHexBoxWithSlidingLid()
+
+**Usage:** 
+
+- MakeHexBoxWithSlidingLid(5, 2, 5, 1, 10);
+
+**Description:** 
+
+Creates a box with a specific number of hex spaces given the rows/cols and width of the pieces.  Useful
+for making 18xx style boxes quickly.  Children to this are the same as children to the MakeBoxWithSlidingLid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`rows`               | number of rows to generate
+`cols`               | number of cols to generate
+`height`             | height of the box itsdle (outside height)
+`push_block_height`  | height of the raised bit in the middle to make removing easier
+`lid_height`         | height of the lid (defaults to 3)
+`wall_thickness`     | thickness of the walls (defaults to 2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeHexBoxWithSlidingLid() Example 1" src="images/boardgame_toolkit/makehexboxwithslidinglid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeHexBoxWithSlidingLid(rows = 2, cols = 3, height = 10, push_block_height = 1, tile_width = 10, spacing = 0);
 
 ---
 
