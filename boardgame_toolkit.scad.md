@@ -341,7 +341,7 @@ to insert.
     include <boardgame_toolkit.scad>
     SlidingLid(width=30, length=50, lid_height=3, wall_thickness = 2)
       translate([ 5, 5, 0 ])
-        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 5);
+        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 7);
 
 ---
 
@@ -417,7 +417,7 @@ for making 18xx style boxes quickly.  Children to this are the same as children 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeHexBoxWithSlidingLid(rows = 5, cols = 7, height = 10, push_block_height = 0.75, tile_width = 29);
+    MakeHexBoxWithSlidingLid(rows = 5, cols = 2, height = 10, push_block_height = 0.75, tile_width = 29);
 
 ---
 
