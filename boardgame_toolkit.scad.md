@@ -42,6 +42,7 @@ To use, add the following lines to the beginning of your file:
 
 6. [Section: TabbedBox](#section-tabbedbox)
     - [`MakeInsetLid()`](#module-makeinsetlid)
+    - [`MakeTabbedInsetLid()`](#module-maketabbedinsetlid)
     - [`MakeBoxWithTabsInsetLid()`](#module-makeboxwithtabsinsetlid)
     - [`MakeHexBoxWithTabsInsetLid()`](#module-makehexboxwithtabsinsetlid)
 
@@ -348,7 +349,7 @@ grid in the background to keep the label in plave.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 100, lid_height = 2, label = "Australia");
+    MakeStripedLidLabel(width = 20, length = 80, lid_height = 2, label = "Australia");
 
 ---
 
@@ -700,6 +701,41 @@ Make a lid inset into the box with tabs on the side to close the box.  This just
 
     include <boardgame_toolkit.scad>
     MakeInsetLid(50, 100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: MakeTabbedInsetLid()
+
+**Usage:** 
+
+- MakeTabbedInsetLid(30, 100);
+
+**Description:** 
+
+Makes an inset lid with the tabes on the side.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside width)
+`length`             | length of the box (outside length)
+`lid_height`         | height of the lid (default 2)
+`wall_thickness`     | thickness of the walls (default 2)
+`inset`              | how far to inset the lid (default 1)
+`lid_size_spaciung`  | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`make_tab_width`     | makes tabes on thr width (default false)
+`make_tab_length`    | makes tabs on the length (default true)
+`prism_width`        | width of the prism in the tab. (default 0.75)
+
+**Example 1:** 
+
+<img align="left" alt="MakeTabbedInsetLid() Example 1" src="images/boardgame_toolkit/maketabbedinsetlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeTabbedInsetLid(30, 100);
 
 <br clear="all" /><br/>
 
