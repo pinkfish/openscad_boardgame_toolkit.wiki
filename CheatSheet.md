@@ -14,4 +14,6 @@
 
 ><code>[RegularPolygonGrid](boardgame_toolkit.scad#module-regularpolygongrid)(10, 2, 1, 2)</code>  
 
+><code>[RegularPolygonGridDense](boardgame_toolkit.scad#module-regularpolygongriddense)(10, 2, 1, 2)</code>  
+
 

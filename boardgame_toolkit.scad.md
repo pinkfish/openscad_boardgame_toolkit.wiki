@@ -18,6 +18,7 @@ To use, add the following lines to the beginning of your file:
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
+    - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
 
 
 ## Section: BuildingBlocks
@@ -178,6 +179,41 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
     include <boardgame_toolkit.scad>
     RegularPolygonGrid(width = 10, rows = 2, cols = 1, spacing = 2)
+       RegularPolygon(width = 10, height = 5, shape_edges = 6);
+
+---
+
+### Module: RegularPolygonGridDense()
+
+**Usage:** 
+
+- RegularPolygonGridDense(10, 2, 1, 2)
+
+**Description:** 
+
+Lays out the grid with all the polygons as children in a dense layout, this only works for triangles and hexes.
+It will do a dense space filling using the spacing as the distance between the polygons.
+This uses the exact width of the polygon to layout the underlying grid.  This just does all the
+spacing, the actual generation is done using the children to this module.  This is usually used in
+conjuction with [`RegularPolygon()`](#module-regularpolygon)
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
+`rows`               | number of rows to generate
+`cols`               | number of cols to generate
+`spacing`            | spacing between shapres
+
+**Example 1:** 
+
+<img align="left" alt="RegularPolygonGridDense() Example 1" src="images/boardgame_toolkit/regularpolygongriddense.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    RegularPolygonGridDense(width = 10, rows = 2, cols = 1, spacing = 2)
        RegularPolygon(width = 10, height = 5, shape_edges = 6);
 
 ---

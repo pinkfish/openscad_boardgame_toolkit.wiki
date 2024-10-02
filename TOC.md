@@ -16,5 +16,6 @@ Various modules to generate board game inserts.
     - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
     - [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
     - [`RegularPolygonGrid()`](boardgame_toolkit.scad#module-regularpolygongrid) Mod
+    - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
     
 
