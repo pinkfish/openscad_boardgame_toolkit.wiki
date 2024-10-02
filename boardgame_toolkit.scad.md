@@ -494,8 +494,9 @@ Makes a lid tab, a single lid lab, to use for boxes.
 
 **Description:** 
 
-Create the tabs for the box, this can be used on the lids and the box to create cutouts.  The
-stem of the tab will be the wall_thickness/2 and the prism width will be based on the parameter.
+Create the tabs for the box, this can be used on the lids and the box to create cutouts,
+this just does the layout. Use the [`MakeLidTab()`](#module-makelidtab) to make the tabs, it will place the children
+at each of the specified offsets to make the tabs.
 
 **Arguments:** 
 
@@ -515,7 +516,8 @@ stem of the tab will be the wall_thickness/2 and the prism width will be based o
 <img align="left" alt="MakeTabs() Example 1" src="images/boardgame_toolkit/maketabs.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MakeTabs(50, 100);
+    MakeTabs(50, 100)
+      MakeLidTab(length = 10, height = 6);
 
 <br clear="all" /><br/>
 
