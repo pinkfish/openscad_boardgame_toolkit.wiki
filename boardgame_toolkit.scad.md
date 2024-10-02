@@ -408,6 +408,7 @@ for making 18xx style boxes quickly.  Children to this are the same as children 
 `push_block_height`  | height of the raised bit in the middle to make removing easier
 `lid_height`         | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
+`spacing`            | spacing between the hexes
 
 **Example 1:** 
 
@@ -416,7 +417,7 @@ for making 18xx style boxes quickly.  Children to this are the same as children 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeHexBoxWithSlidingLid(rows = 2, cols = 3, height = 10, push_block_height = 1, tile_width = 10, spacing = 0);
+    MakeHexBoxWithSlidingLid(rows = 5, cols = 7, height = 10, push_block_height = 0.75, tile_width = 29);
 
 ---
 
