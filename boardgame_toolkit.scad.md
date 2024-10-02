@@ -617,6 +617,10 @@ The children to this as also pulled out of the lid so can be used to build more 
 Creates a box with a specific number of hex spaces given the rows/cols and width of the pieces.  Useful
 for making 18xx style boxes quickly.  Children to this are the same as children to the MakeBoxWithSlidingLid.
 
+This will make
+sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
+do this with a difference after making this object.
+
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
@@ -651,6 +655,10 @@ for making 18xx style boxes quickly.  Children to this are the same as children 
 Makes a box with a sliding lid, this just creates the box itself with the cutouts for the
 sliding lid pieces.  The children to this will be removed from inside the box and how to add
 in the cutouts.
+
+This will make
+sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
+do this with a difference after making this object.
 
 **Arguments:** 
 
@@ -753,7 +761,9 @@ Makes an inset lid with the tabes on the side.
 
 **Description:** 
 
-Makes a box with an inset lid.  Handles all the various pieces for making this with tabs.
+Makes a box with an inset lid.  Handles all the various pieces for making this with tabs.  This will make
+sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
+do this with a difference after making this object.
 
 **Arguments:** 
 
