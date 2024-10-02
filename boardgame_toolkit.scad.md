@@ -248,7 +248,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2);
+    LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2);
 
 ---
 
@@ -279,7 +279,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 50, length = 20, lid_height = 3, boundary = 5, shape_width = 10)
+    LidMeshRepeating(width = 100, length = 40, lid_height = 3, boundary = 5, shape_width = 10)
        difference() {
          circle(r = 7);
          circle(r = 6);
