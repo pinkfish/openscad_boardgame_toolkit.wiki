@@ -339,9 +339,9 @@ to insert.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlidingLid(width=30, length=50, lid_height=3, wall_thickness = 2)
-      translate([ 5, 5, 0 ])
-        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 7);
+    SlidingLid(width=100, length=100, lid_height=3, wall_thickness = 2)
+      translate([ 10, 10, 0 ])
+        LidMeshHex(width = 100, length = 100, lid_height = 3, boundary = 10, radius = 12);
 
 ---
 
