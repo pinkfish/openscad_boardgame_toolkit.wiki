@@ -725,10 +725,12 @@ Makes an inset lid with the tabes on the side.
 `lid_height`         | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far to inset the lid (default 1)
-`lid_size_spaciung`  | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
+`tab_length`         | length of the tab (default 10)
+`tab_height`         | height of the tab (default 6)
 
 **Example 1:** 
 
