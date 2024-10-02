@@ -2,7 +2,12 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[R](#r)
+[L](#l)  [R](#r)
+
+## L
+
+- [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
+- [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
 
 ## R
 

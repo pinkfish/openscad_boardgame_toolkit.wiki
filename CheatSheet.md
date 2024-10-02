@@ -14,6 +14,10 @@
 
 ><code>[RegularPolygonGrid](boardgame_toolkit.scad#module-regularpolygongrid)(10, 2, 1, 2)</code>  
 
-><code>[RegularPolygonGridDense](boardgame_toolkit.scad#module-regularpolygongriddense)(10, 2, 1, 2)</code>  
+><code>[RegularPolygonGridDense](boardgame_toolkit.scad#module-regularpolygongriddense)(10, 2, 1)</code>  
+
+><code>[LidMeshHex](boardgame_toolkit.scad#module-lidmeshhex)(width = 70, length = 50, lid\_height = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
+
+><code>[LidMeshRepeating](boardgame_toolkit.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
 
 

@@ -19,6 +19,8 @@ To use, add the following lines to the beginning of your file:
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
+    - [`LidMeshHex()`](#module-lidmeshhex)
+    - [`LidMeshRepeating()`](#module-lidmeshrepeating)
 
 
 ## Section: BuildingBlocks
@@ -187,7 +189,7 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
 **Usage:** 
 
-- RegularPolygonGridDense(10, 2, 1, 2)
+- RegularPolygonGridDense(10, 2, 1)
 
 **Description:** 
 
@@ -213,8 +215,75 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    RegularPolygonGridDense(width = 10, rows = 2, cols = 1, spacing = 2)
+    RegularPolygonGridDense(width = 10, rows = 3, cols = 2, spacing = 2)
        RegularPolygon(width = 10, height = 5, shape_edges = 6);
+
+---
+
+### Module: LidMeshHex()
+
+**Usage:** 
+
+- LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2);
+
+**Description:** 
+
+Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the mesh section
+`length`             | the length of the mesh section
+`lid_height`         | how high the lid is
+`boundary`           | how wide of a boundary edge to put on the side of the lid
+`radius`             | the radius of the polygon to create
+`shape_thickness`    | how thick to generate the gaps between the hexes
+
+**Example 1:** 
+
+<img align="left" alt="LidMeshHex() Example 1" src="images/boardgame_toolkit/lidmeshhex.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2);
+
+---
+
+### Module: LidMeshRepeating()
+
+**Usage:** 
+
+- LidMeshRepeating(50, 20, 3, 5, 10);
+
+**Description:** 
+
+Make a mesh for the lid with a repeating shape.  It uses the children of this to repeat the shape.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the mesh section
+`length`             | the length of the mesh section
+`lid_height`         | how high the lid is
+`boundary`           | how wide of a boundary edge to put on the side of the lid
+`shape_width`        | the width to use between each shape.
+
+**Example 1:** 
+
+<img align="left" alt="LidMeshRepeating() Example 1" src="images/boardgame_toolkit/lidmeshrepeating.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshRepeating(width = 50, length = 20, lid_height = 3, boundary = 5, shape_width = 10)
+       difference() {
+         circle(r = 7);
+         circle(r = 6);
+       }
 
 ---
 

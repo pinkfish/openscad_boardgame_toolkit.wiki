@@ -17,5 +17,7 @@ Various modules to generate board game inserts.
     - [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
     - [`RegularPolygonGrid()`](boardgame_toolkit.scad#module-regularpolygongrid) Mod
     - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
+    - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
+    - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
     
 
