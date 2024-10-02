@@ -573,9 +573,7 @@ to insert.
 
 **Usage:** 
 
-- SlidingBoxLidWithLabel(
--     width = 100, length = 100, lid_height = 3, text_width = 60,
--     text_length = 30, text_str = "Trains", label_rotated = false);
+- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -687,9 +685,7 @@ the hex row/col set.
 
 **Usage:** 
 
-- SlidingLidWithLabelForHexBox(
--     rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60,
--     text_length = 30, text_str = "Trains", label_rotated = false);
+- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -844,9 +840,7 @@ Makes an inset lid with the tabes on the side.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabel(
--     width = 100, length = 100, lid_height = 3, text_width = 60,
--     text_length = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -932,9 +926,7 @@ the hex row/col set.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabelForHexBox(
--     rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60,
--     text_length = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
