@@ -391,7 +391,7 @@ The children to this as also pulled out of the lid so can be used to build more 
 
 **Usage:** 
 
-- MakeHexBoxWithSlidingLid(5, 2, 5, 1, 10);
+- MakeHexBoxWithSlidingLid(5, 7, 19, 1, 29);
 
 **Description:** 
 

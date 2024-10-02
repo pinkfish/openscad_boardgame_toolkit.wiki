@@ -33,6 +33,6 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 ><code>    width = 100, length = 100, lid\_height = 3, text\_width = 60,</code>  
 ><code>    text\_length = 30, text\_str = "Trains", label\_rotated = false);</code>  
 
-><code>[MakeHexBoxWithSlidingLid](boardgame_toolkit.scad#module-makehexboxwithslidinglid)(5, 2, 5, 1, 10);</code>  
+><code>[MakeHexBoxWithSlidingLid](boardgame_toolkit.scad#module-makehexboxwithslidinglid)(5, 7, 19, 1, 29);</code>  
 
 
