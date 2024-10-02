@@ -21,12 +21,19 @@ Various modules to generate board game inserts.
     - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
     - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+    - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
+    - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
+    - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
     
 - [SlidingBox](boardgame_toolkit.scad#section-slidingbox)  
     - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
     - [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
     - [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
+    - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
     
 - [TabbedLid](boardgame_toolkit.scad#section-tabbedlid)  
+    - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
+    - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
+    - [`MakeInsetLid()`](boardgame_toolkit.scad#module-makeinsetlid) Mod
     
 

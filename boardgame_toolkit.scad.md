@@ -23,13 +23,20 @@ To use, add the following lines to the beginning of your file:
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
+    - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
+    - [`MakeStripedGrid()`](#module-makestripedgrid)
+    - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
 
 3. [Section: SlidingBox](#section-slidingbox)
     - [`SlidingLid()`](#module-slidinglid)
     - [`SlidingBoxLidWithLabel`](#module-slidingboxlidwithlabel)
     - [`MakeHexBoxWithSlidingLid()`](#module-makehexboxwithslidinglid)
+    - [`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid)
 
 4. [Section: TabbedLid](#section-tabbedlid)
+    - [`MakeLidTab()`](#module-makelidtab)
+    - [`MakeTabs()`](#module-maketabs)
+    - [`MakeInsetLid()`](#module-makeinsetlid)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -304,6 +311,101 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 
 ---
 
+### Module: SlidingLidFingernail()
+
+**Usage:** 
+
+- SlidingLidFingernail(radius = 10, lid_height = 3);
+
+**Description:** 
+
+Creates a fingernail section for moving a sliding lid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the circle the gap is in
+`lid_height`         | height of the lid
+`finger_gap`         | the space to make for a finger gap (default = 1.5)
+`sphere`             | the size of the sphere for the inset (default 12)
+`finger_length`      | the length of the finger section (default = 15)
+
+**Example 1:** 
+
+<img align="left" alt="SlidingLidFingernail() Example 1" src="images/boardgame_toolkit/slidinglidfingernail.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SlidingLidFingernail(3);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: MakeStripedGrid()
+
+**Usage:** 
+
+- MakeStripedGrid(20,50);
+
+**Description:** 
+
+Creates a background striped grid, this is used in the label space generation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the grid space
+`length`             | length of the grid space
+`bar_width`          | width of the bars (default 1)
+
+**Example 1:** 
+
+<img align="left" alt="MakeStripedGrid() Example 1" src="images/boardgame_toolkit/makestripedgrid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeStripedGrid(20, 50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: MakeStripedLidLabel()
+
+**Usage:** 
+
+- MakeStripedLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
+
+**Description:** 
+
+Makes a label inside a striped grid to use in the lid.  It makes a label with a border and a striped
+grid in the background to keep the label in plave.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the label section
+`length`             | length of the label section
+`lid_height`         | height of the lid/label
+`label`              | the text of the label
+`border`             | how wide the border is around the label (default 2)
+`offset`             | how far in from the sides the text should be (default 4)
+`font`               | the font to use for the text (default "Stencil Std:style=Bold")
+`radius`             | the radius of the corners on the label section
+
+**Example 1:** 
+
+<img align="left" alt="MakeStripedLidLabel() Example 1" src="images/boardgame_toolkit/makestripedlidlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeStripedLidLabel(width = 20, length = 100, lid_height = 2, label = "Australia");
+
+---
+
 ## Section: SlidingBox
 
 All the pieces for making sliding lids and different types of sliding lids/boxes.
@@ -421,6 +523,137 @@ for making 18xx style boxes quickly.  Children to this are the same as children 
 
 ---
 
+### Module: MakeBoxWithSlidingLid()
+
+**Usage:** 
+
+- MakeBoxWithSlidingLid(50,100,20);
+
+**Description:** 
+
+Makes a box with a sliding lid, this just creates the box itself with the cutouts for the
+sliding lid pieces.  The children to this will be removed from inside the box and how to add
+in the cutouts.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside width)
+`length`             | length of the box (outside length)
+`height`             | height of the box (outside height)
+`wall_thickness`     | thickness of the walls (default 2)
+`lid_height`         | height of the lid (default 3)
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithSlidingLid() Example 1" src="images/boardgame_toolkit/makeboxwithslidinglid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlidingLid(50, 100, 20);
+
+<br clear="all" /><br/>
+
+---
+
 ## Section: TabbedLid
 
+
+### Module: MakeLidTab()
+
+**Usage:** 
+
+- MakeLidTab(5, 10, 2);
+
+**Description:** 
+
+Makes a lid tab, a single lid lab, to use for boxes.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | the length of the tab
+`height`             | the height of the tab
+`lid_height`         | the height of the lid (defaults to 2)
+`prism_width`        | the width of the prism (defaults to 0.75)
+`wall_thickness`     | the thickness of the walls (default 2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeLidTab() Example 1" src="images/boardgame_toolkit/makelidtab.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeLidTab(length = 5, height = 10, lid_height = 2, prism_width = 0.75, wall_thickness = 2);
+
+---
+
+### Module: MakeTabs()
+
+**Usage:** 
+
+- MakeTabs(50, 100, wall_thickness = 2, lid_height = 2);
+
+**Description:** 
+
+Create the tabs for the box, this can be used on the lids and the box to create cutouts.  The
+stem of the tab will be the wall_thickness/2 and the prism width will be based on the parameter.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`box_width`          | width of the box (outside size)
+`box_length`         | length of the box (outside size)
+`wall_thickness`     | thickness of the walls to use (default = 2)
+`lid_height`         | the height of the lid (default = 2)
+`tab_length`         | how long the tab is (default = 10)
+`make_tab_width`     | make tabs on the width side (default false)
+`make_tab_length`    | make tabs on the length side (default true)
+`prism_width`        | width of the prism to take from the side of the box (default 0.75)
+
+**Example 1:** 
+
+<img align="left" alt="MakeTabs() Example 1" src="images/boardgame_toolkit/maketabs.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeTabs(50, 100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: MakeInsetLid()
+
+**Usage:** 
+
+- MakeInsetLid(50, 100);
+
+**Description:** 
+
+Make a lid inset into the box with tabs on the side to close the box.  This just does the insets around the top.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | the width of the box (outside width)
+`length`             | the length of the box (outside length)
+`lid_height`         | height of the lid (default 2)
+`wall_thickness`     | thickness of the walls (default 2)
+`inset`              | how far the side is inset from the edge of the box (default 1)
+`lid_size_spacing`   | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+
+**Example 1:** 
+
+<img align="left" alt="MakeInsetLid() Example 1" src="images/boardgame_toolkit/makeinsetlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeInsetLid(50, 100);
+
+<br clear="all" /><br/>
+
+---
 

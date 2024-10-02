@@ -24,6 +24,12 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ><code>[LidMeshRepeating](boardgame_toolkit.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
 
+><code>[SlidingLidFingernail](boardgame_toolkit.scad#module-slidinglidfingernail)(radius = 10, lid\_height = 3);</code>  
+
+><code>[MakeStripedGrid](boardgame_toolkit.scad#module-makestripedgrid)(20,50);</code>  
+
+><code>[MakeStripedLidLabel](boardgame_toolkit.scad#module-makestripedlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+
 
 ### Section: SlidingBox
 
@@ -34,5 +40,16 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 ><code>    text\_length = 30, text\_str = "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeHexBoxWithSlidingLid](boardgame_toolkit.scad#module-makehexboxwithslidinglid)(5, 7, 19, 1, 29);</code>  
+
+><code>[MakeBoxWithSlidingLid](boardgame_toolkit.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
+
+
+### Section: TabbedLid
+
+><code>[MakeLidTab](boardgame_toolkit.scad#module-makelidtab)(5, 10, 2);</code>  
+
+><code>[MakeTabs](boardgame_toolkit.scad#module-maketabs)(50, 100, wall\_thickness = 2, lid\_height = 2);</code>  
+
+><code>[MakeInsetLid](boardgame_toolkit.scad#module-makeinsetlid)(50, 100);</code>  
 
 
