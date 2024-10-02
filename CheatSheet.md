@@ -2,6 +2,10 @@
 
 ## LibFile: boardgame\_toolkit.scad
 
+### Section: 
+
+Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room)
+
 ### Section: BuildingBlocks
 
 ><code>RoundedBoxOnLength(100, 50, 10, 5);</code>  
@@ -19,5 +23,10 @@
 ><code>[LidMeshHex](boardgame_toolkit.scad#module-lidmeshhex)(width = 70, length = 50, lid\_height = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
 
 ><code>[LidMeshRepeating](boardgame_toolkit.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
+
+
+### Section: SlidingBox
+
+><code>[SlidingLid](boardgame_toolkit.scad#module-slidinglid)(width=10, length=30, lid\_height=3, wall\_thickness = 2, lid\_size\_spacing = 0.2);</code>  
 
 

@@ -10,6 +10,8 @@ Various modules to generate board game inserts.
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
 
 Various modules to generate board game inserts.  
+    - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
+    
 - [BuildingBlocks](boardgame_toolkit.scad#section-buildingblocks)  
     - [`RoundedBoxOnLengeth()`](boardgame_toolkit.scad#module-roundedboxonlengeth) Mod
     - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
@@ -19,5 +21,10 @@ Various modules to generate board game inserts.
     - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
     - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+    
+- [SlidingBox](boardgame_toolkit.scad#section-slidingbox)  
+    - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
+    
+- [TabbedLid](boardgame_toolkit.scad#section-tabbedlid)  
     
 

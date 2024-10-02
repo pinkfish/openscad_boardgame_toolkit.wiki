@@ -12,7 +12,9 @@ To use, add the following lines to the beginning of your file:
 
 ## File Contents
 
-1. [Section: BuildingBlocks](#section-buildingblocks)
+- [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
+
+2. [Section: BuildingBlocks](#section-buildingblocks)
     - [`RoundedBoxOnLengeth()`](#module-roundedboxonlengeth)
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
@@ -22,6 +24,19 @@ To use, add the following lines to the beginning of your file:
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
 
+3. [Section: SlidingBox](#section-slidingbox)
+    - [`SlidingLid()`](#module-slidinglid)
+
+4. [Section: TabbedLid](#section-tabbedlid)
+
+
+### Constant: m\_piece\_wiggle\_room
+
+**Description:** 
+
+How many mm to use as gaps for when things join.
+
+---
 
 ## Section: BuildingBlocks
 
@@ -286,4 +301,47 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
        }
 
 ---
+
+## Section: SlidingBox
+
+All the pieces for making sliding lids and different types of sliding lids/boxes.
+
+### Module: SlidingLid()
+
+**Usage:** 
+
+- SlidingLid(width=10, length=30, lid_height=3, wall_thickness = 2, lid_size_spacing = 0.2);
+
+**Description:** 
+
+Creates a sliding lid for a sliding lid box, the children to this module are inserted into the lid.
+This does all the right things on the edges, uses some
+wiggle room to add in a buffer and also does a small amount of angling on the ends to make them easier
+to insert.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | the width of the box itself
+`length`             | the length of the box itself
+`lid_height`         | the height of the lid (defaults to 3)
+`wall_thickness`     | how wide the side walls are (defaults to 2)
+`lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
+
+**Example 1:** 
+
+<img align="left" alt="SlidingLid() Example 1" src="images/boardgame_toolkit/slidinglid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingLid(width=30, length=50, lid_height=3, wall_thickness = 2)
+      translate([ 5, 5, 0 ])
+        LidMeshHex(width = 30, length = 50, lid_height = 3, boundary = 5, radius = 12);
+
+---
+
+## Section: TabbedLid
+
 

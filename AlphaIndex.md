@@ -2,12 +2,16 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[L](#l)  [R](#r)
+[L](#l)  [M](#m)  [R](#r)  [S](#s)
 
 ## L
 
 - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+
+## M
+
+- [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
 
 ## R
 
@@ -17,4 +21,8 @@ An index of Functions, Modules, and Constants by name.
 - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
 - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
 - [`RoundedBoxOnLengeth()`](boardgame_toolkit.scad#module-roundedboxonlengeth) Mod
+
+## S
+
+- [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
 
