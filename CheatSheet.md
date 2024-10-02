@@ -6,7 +6,7 @@
 
 Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room)
 
-### Section: BuildingBlocks
+### Section: Components
 
 ><code>RoundedBoxOnLength(100, 50, 10, 5);</code>  
 
@@ -20,15 +20,27 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ><code>[RegularPolygonGridDense](boardgame_toolkit.scad#module-regularpolygongriddense)(10, 2, 1)</code>  
 
+><code>[HexGridWithCutouts](boardgame_toolkit.scad#module-hexgridwithcutouts)(rows = 4, cols = 3, height = 10, spacing = 0, push\_block\_height = 1, tile\_width = 29);</code>  
+
+
+### Section: Labels
+
+><code>[MakeStripedGrid](boardgame_toolkit.scad#module-makestripedgrid)(20,50);</code>  
+
+><code>[MakeStripedLidLabel](boardgame_toolkit.scad#module-makestripedlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+
+
+### Section: Lid
+
 ><code>[LidMeshHex](boardgame_toolkit.scad#module-lidmeshhex)(width = 70, length = 50, lid\_height = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
 
 ><code>[LidMeshRepeating](boardgame_toolkit.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
 
 ><code>[SlidingLidFingernail](boardgame_toolkit.scad#module-slidinglidfingernail)(radius = 10, lid\_height = 3);</code>  
 
-><code>[MakeStripedGrid](boardgame_toolkit.scad#module-makestripedgrid)(20,50);</code>  
+><code>[MakeLidTab](boardgame_toolkit.scad#module-makelidtab)(5, 10, 2);</code>  
 
-><code>[MakeStripedLidLabel](boardgame_toolkit.scad#module-makestripedlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+><code>[MakeTabs](boardgame_toolkit.scad#module-maketabs)(50, 100, wall\_thickness = 2, lid\_height = 2);</code>  
 
 
 ### Section: SlidingBox
@@ -44,12 +56,12 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 ><code>[MakeBoxWithSlidingLid](boardgame_toolkit.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
 
 
-### Section: TabbedLid
-
-><code>[MakeLidTab](boardgame_toolkit.scad#module-makelidtab)(5, 10, 2);</code>  
-
-><code>[MakeTabs](boardgame_toolkit.scad#module-maketabs)(50, 100, wall\_thickness = 2, lid\_height = 2);</code>  
+### Section: TabbedBox
 
 ><code>[MakeInsetLid](boardgame_toolkit.scad#module-makeinsetlid)(50, 100);</code>  
+
+><code>[MakeBoxWithTabsInsetLid](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid)(width = 30, length = 100, height = 20);</code>  
+
+><code>[MakeHexBoxWithTabsInsetLid](boardgame_toolkit.scad#module-makehexboxwithtabsinsetlid)(rows = 4, cols = 3, height = 15, push\_block\_height = 1, tile\_width = 29);</code>  
 
 

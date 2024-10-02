@@ -14,29 +14,36 @@ To use, add the following lines to the beginning of your file:
 
 - [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
 
-2. [Section: BuildingBlocks](#section-buildingblocks)
+2. [Section: Components](#section-components)
     - [`RoundedBoxOnLengeth()`](#module-roundedboxonlengeth)
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
-    - [`LidMeshHex()`](#module-lidmeshhex)
-    - [`LidMeshRepeating()`](#module-lidmeshrepeating)
-    - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
+    - [`HexGridWithCutouts()`](#module-hexgridwithcutouts)
+
+3. [Section: Labels](#section-labels)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
 
-3. [Section: SlidingBox](#section-slidingbox)
+4. [Section: Lid](#section-lid)
+    - [`LidMeshHex()`](#module-lidmeshhex)
+    - [`LidMeshRepeating()`](#module-lidmeshrepeating)
+    - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
+    - [`MakeLidTab()`](#module-makelidtab)
+    - [`MakeTabs()`](#module-maketabs)
+
+5. [Section: SlidingBox](#section-slidingbox)
     - [`SlidingLid()`](#module-slidinglid)
     - [`SlidingBoxLidWithLabel`](#module-slidingboxlidwithlabel)
     - [`MakeHexBoxWithSlidingLid()`](#module-makehexboxwithslidinglid)
     - [`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid)
 
-4. [Section: TabbedLid](#section-tabbedlid)
-    - [`MakeLidTab()`](#module-makelidtab)
-    - [`MakeTabs()`](#module-maketabs)
+6. [Section: TabbedBox](#section-tabbedbox)
     - [`MakeInsetLid()`](#module-makeinsetlid)
+    - [`MakeBoxWithTabsInsetLid()`](#module-makeboxwithtabsinsetlid)
+    - [`MakeHexBoxWithTabsInsetLid()`](#module-makehexboxwithtabsinsetlid)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -47,7 +54,7 @@ How many mm to use as gaps for when things join.
 
 ---
 
-## Section: BuildingBlocks
+## Section: Components
 
 Building blocks to make all the rest of the items from.  This has all the basic parts of the board game
 toolkit for making polygons and laying them out.
@@ -244,6 +251,111 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
 ---
 
+### Module: HexGridWithCutouts()
+
+**Usage:** 
+
+- HexGridWithCutouts(rows = 4, cols = 3, height = 10, spacing = 0, push_block_height = 1, tile_width = 29);
+
+**Description:** 
+
+This creates a hex grid with cutouts that can be used to cut out piece of a box to make a nice hex spacing
+inside the box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`rows`               | rows of the grid
+`cols`               | colrs of the grid
+`height`             | height of the grid
+`spacing`            | space between the tiles
+`tile_width`         | width of the tiles
+`push_block_height`  | height of the pushblock to use (default 0)
+
+**Example 1:** 
+
+<img align="left" alt="HexGridWithCutouts() Example 1" src="images/boardgame_toolkit/hexgridwithcutouts.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    HexGridWithCutouts(rows = 4, cols = 3, height = 10, spacing = 0, push_block_height = 1, tile_width = 29);
+
+---
+
+## Section: Labels
+
+Building blocks for making labels.
+
+### Module: MakeStripedGrid()
+
+**Usage:** 
+
+- MakeStripedGrid(20,50);
+
+**Description:** 
+
+Creates a background striped grid, this is used in the label space generation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the grid space
+`length`             | length of the grid space
+`bar_width`          | width of the bars (default 1)
+
+**Example 1:** 
+
+<img align="left" alt="MakeStripedGrid() Example 1" src="images/boardgame_toolkit/makestripedgrid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeStripedGrid(20, 50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: MakeStripedLidLabel()
+
+**Usage:** 
+
+- MakeStripedLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
+
+**Description:** 
+
+Makes a label inside a striped grid to use in the lid.  It makes a label with a border and a striped
+grid in the background to keep the label in plave.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the label section
+`length`             | length of the label section
+`lid_height`         | height of the lid/label
+`label`              | the text of the label
+`border`             | how wide the border is around the label (default 2)
+`offset`             | how far in from the sides the text should be (default 4)
+`font`               | the font to use for the text (default "Stencil Std:style=Bold")
+`radius`             | the radius of the corners on the label section
+
+**Example 1:** 
+
+<img align="left" alt="MakeStripedLidLabel() Example 1" src="images/boardgame_toolkit/makestripedlidlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeStripedLidLabel(width = 20, length = 100, lid_height = 2, label = "Australia");
+
+---
+
+## Section: Lid
+
+Building blocks for making various kinds of lids and labels.
+
 ### Module: LidMeshHex()
 
 **Usage:** 
@@ -342,67 +454,69 @@ Creates a fingernail section for moving a sliding lid.
 
 ---
 
-### Module: MakeStripedGrid()
+### Module: MakeLidTab()
 
 **Usage:** 
 
-- MakeStripedGrid(20,50);
+- MakeLidTab(5, 10, 2);
 
 **Description:** 
 
-Creates a background striped grid, this is used in the label space generation.
+Makes a lid tab, a single lid lab, to use for boxes.
 
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the grid space
-`length`             | length of the grid space
-`bar_width`          | width of the bars (default 1)
+`length`             | the length of the tab
+`height`             | the height of the tab
+`lid_height`         | the height of the lid (defaults to 2)
+`prism_width`        | the width of the prism (defaults to 0.75)
+`wall_thickness`     | the thickness of the walls (default 2)
 
 **Example 1:** 
 
-<img align="left" alt="MakeStripedGrid() Example 1" src="images/boardgame_toolkit/makestripedgrid.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    MakeStripedGrid(20, 50);
-
-<br clear="all" /><br/>
-
----
-
-### Module: MakeStripedLidLabel()
-
-**Usage:** 
-
-- MakeStripedLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
-
-**Description:** 
-
-Makes a label inside a striped grid to use in the lid.  It makes a label with a border and a striped
-grid in the background to keep the label in plave.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`width`              | width of the label section
-`length`             | length of the label section
-`lid_height`         | height of the lid/label
-`label`              | the text of the label
-`border`             | how wide the border is around the label (default 2)
-`offset`             | how far in from the sides the text should be (default 4)
-`font`               | the font to use for the text (default "Stencil Std:style=Bold")
-`radius`             | the radius of the corners on the label section
-
-**Example 1:** 
-
-<img align="left" alt="MakeStripedLidLabel() Example 1" src="images/boardgame_toolkit/makestripedlidlabel.png" width="320" height="240">
+<img align="left" alt="MakeLidTab() Example 1" src="images/boardgame_toolkit/makelidtab.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 100, lid_height = 2, label = "Australia");
+    MakeLidTab(length = 5, height = 10, lid_height = 2, prism_width = 0.75, wall_thickness = 2);
+
+---
+
+### Module: MakeTabs()
+
+**Usage:** 
+
+- MakeTabs(50, 100, wall_thickness = 2, lid_height = 2);
+
+**Description:** 
+
+Create the tabs for the box, this can be used on the lids and the box to create cutouts.  The
+stem of the tab will be the wall_thickness/2 and the prism width will be based on the parameter.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`box_width`          | width of the box (outside size)
+`box_length`         | length of the box (outside size)
+`wall_thickness`     | thickness of the walls to use (default = 2)
+`lid_height`         | the height of the lid (default = 2)
+`tab_length`         | how long the tab is (default = 10)
+`make_tab_width`     | make tabs on the width side (default false)
+`make_tab_length`    | make tabs on the length side (default true)
+`prism_width`        | width of the prism to take from the side of the box (default 0.75)
+
+**Example 1:** 
+
+<img align="left" alt="MakeTabs() Example 1" src="images/boardgame_toolkit/maketabs.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeTabs(50, 100);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -556,74 +670,8 @@ in the cutouts.
 
 ---
 
-## Section: TabbedLid
+## Section: TabbedBox
 
-
-### Module: MakeLidTab()
-
-**Usage:** 
-
-- MakeLidTab(5, 10, 2);
-
-**Description:** 
-
-Makes a lid tab, a single lid lab, to use for boxes.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`length`             | the length of the tab
-`height`             | the height of the tab
-`lid_height`         | the height of the lid (defaults to 2)
-`prism_width`        | the width of the prism (defaults to 0.75)
-`wall_thickness`     | the thickness of the walls (default 2)
-
-**Example 1:** 
-
-<img align="left" alt="MakeLidTab() Example 1" src="images/boardgame_toolkit/makelidtab.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    MakeLidTab(length = 5, height = 10, lid_height = 2, prism_width = 0.75, wall_thickness = 2);
-
----
-
-### Module: MakeTabs()
-
-**Usage:** 
-
-- MakeTabs(50, 100, wall_thickness = 2, lid_height = 2);
-
-**Description:** 
-
-Create the tabs for the box, this can be used on the lids and the box to create cutouts.  The
-stem of the tab will be the wall_thickness/2 and the prism width will be based on the parameter.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`box_width`          | width of the box (outside size)
-`box_length`         | length of the box (outside size)
-`wall_thickness`     | thickness of the walls to use (default = 2)
-`lid_height`         | the height of the lid (default = 2)
-`tab_length`         | how long the tab is (default = 10)
-`make_tab_width`     | make tabs on the width side (default false)
-`make_tab_length`    | make tabs on the length side (default true)
-`prism_width`        | width of the prism to take from the side of the box (default 0.75)
-
-**Example 1:** 
-
-<img align="left" alt="MakeTabs() Example 1" src="images/boardgame_toolkit/maketabs.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    MakeTabs(50, 100);
-
-<br clear="all" /><br/>
-
----
 
 ### Module: MakeInsetLid()
 
@@ -654,6 +702,77 @@ Make a lid inset into the box with tabs on the side to close the box.  This just
     MakeInsetLid(50, 100);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: MakeBoxWithTabsInsetLid()
+
+**Usage:** 
+
+- MakeBoxWithTabsInsetLid(width = 30, length = 100, height = 20);
+
+**Description:** 
+
+Makes a box with an inset lid.  Handles all the various pieces for making this with tabs.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside width)
+`length`             | length of the box (outside length)
+`height`             | height of the box (outside height)
+`wall_thickness`     | how thick the walls are (default 2)
+`lid_height`         | how hight the lid is (default 2)
+`tab_height`         | how heigh to make the tabs (default 6)
+`inset`              | how far to inset the lid (default 1)
+`make_tab_width`     | make the tabs on the width (default false)
+`make_tab_length`    | make the tabs on the length (default true)
+`prism_width`        | width of the prism to generate (default 0.75)
+`tab_length`         | how long the tab is (default 10)
+`stackable`          | should we pull a piece out the bottom of the box to let this stack (default false)
+`lid_size_spacing`   | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithTabsInsetLid() Example 1" src="images/boardgame_toolkit/makeboxwithtabsinsetlid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithTabsInsetLid(width = 30, length = 100, height = 20);
+
+---
+
+### Module: MakeHexBoxWithTabsInsetLid()
+
+**Usage:** 
+
+- MakeHexBoxWithTabsInsetLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
+
+**Description:** 
+
+Makes a hex box with an inset lid, this is a useful combination box for 18xx style games.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`rows`               | number of rows in the box
+`cols`               | number of cols in the box
+`height`             | height of the box (outside height)
+`push_block_height`  | height of the push blocks
+`tile_width`         | the width of the files
+`lid_height`         | height of the lid (default 2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeHexBoxWithTabsInsetLid() Example 1" src="images/boardgame_toolkit/makehexboxwithtabsinsetlid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeHexBoxWithTabsInsetLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
 
 ---
 
