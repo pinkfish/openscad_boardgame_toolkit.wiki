@@ -14,6 +14,10 @@ To use, add the following lines to the beginning of your file:
 
 1. [Section: BuildingBlocks](#section-buildingblocks)
     - [`RoundedBoxOnLengeth()`](#module-roundedboxonlengeth)
+    - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
+    - [`RoundedBoxGrid()`](#module-roundedboxgrid)
+    - [`RegularPolygon()`](#module-regularpolygon)
+    - [`RegularPolygonGrid()`](#module-regularpolygongrid)
 
 
 ## Section: BuildingBlocks
@@ -45,9 +49,136 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 <img align="left" alt="RoundedBoxOnLengeth() Example 1" src="images/boardgame_toolkit/roundedboxonlengeth.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    RoundedBoxOnLength(100, 50, 10, 5);
+    RoundedBoxOnLength(30, 20, 10, 7);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: RoundedBoxAllSides()
+
+**Usage:** 
+
+- RoundedBoxAllSides(30,20,10,5);
+
+**Description:** 
+
+Creates a rounded box with all the sides rounded.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the cube
+`length`             | of the cube
+`height`             | of the cube
+`radius`             | radius of the curve on the edges
+
+**Example 1:** 
+
+<img align="left" alt="RoundedBoxAllSides() Example 1" src="images/boardgame_toolkit/roundedboxallsides.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    RoundedBoxAllSides(30, 20, 10, 7);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: RoundedBoxGrid()
+
+**Usage:** 
+
+- RoundedBoxGrid(20,20,10,5, rows=2, cols=1);
+
+**Description:** 
+
+Create a grid of rounded boxes, this is useful for inserting a number of containers inside a insert box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the space (total, inside will be divided by this)
+`length`             | of the space (total, inside will be divided by this)
+`height`             | of the space
+`radius`             | radius of the curve on the edges
+`rows`               | number of rows to generate
+`cols`               | number of cols to generate
+`spacing`            | number of mm between the spaces (default 2)
+`all_sides`          | round all the sides (default false)
+
+**Example 1:** 
+
+<img align="left" alt="RoundedBoxGrid() Example 1" src="images/boardgame_toolkit/roundedboxgrid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    RoundedBoxGrid(30, 20, 10, 7, rows=2, cols=1);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: RegularPolygon()
+
+**Usage:** 
+
+- RegularPolygon(10, 5, 6);
+
+**Description:** 
+
+Creates a regular polygon with specific height/width and number of edges.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
+`height`             | how high to create the item
+`shape_edges`        | number of edges for the polygon
+
+**Example 1:** 
+
+<img align="left" alt="RegularPolygon() Example 1" src="images/boardgame_toolkit/regularpolygon.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    RegularPolygon(10, 5, shape_edges = 6);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: RegularPolygonGrid()
+
+**Usage:** 
+
+- RegularPolygonGrid(10, 2, 1, 2)
+
+**Description:** 
+
+Lays out the grid with all the polygons as children.  The layout handles any shape as children.
+This uses the exact width of the polygon to layout the underlying grid.  This just does all the
+spacing, the actual generation is done using the children to this module.  This is usually used in
+conjuction with [`RegularPolygon()`](#module-regularpolygon)
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
+`rows`               | number of rows to generate
+`cols`               | number of cols to generate
+`spacing`            | spacing between shapres
+
+**Example 1:** 
+
+<img align="left" alt="RegularPolygonGrid() Example 1" src="images/boardgame_toolkit/regularpolygongrid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    RegularPolygonGrid(width = 10, rows = 2, cols = 1, spacing = 2)
+       RegularPolygon(width = 10, height = 5, shape_edges = 6);
 
 ---
 

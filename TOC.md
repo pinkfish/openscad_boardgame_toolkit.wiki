@@ -12,5 +12,9 @@ Various modules to generate board game inserts.
 Various modules to generate board game inserts.  
 - [BuildingBlocks](boardgame_toolkit.scad#section-buildingblocks)  
     - [`RoundedBoxOnLengeth()`](boardgame_toolkit.scad#module-roundedboxonlengeth) Mod
+    - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
+    - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
+    - [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
+    - [`RegularPolygonGrid()`](boardgame_toolkit.scad#module-regularpolygongrid) Mod
     
 
