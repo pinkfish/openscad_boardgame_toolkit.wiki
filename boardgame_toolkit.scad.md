@@ -15,7 +15,7 @@ To use, add the following lines to the beginning of your file:
 - [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
 
 2. [Section: Components](#section-components)
-    - [`RoundedBoxOnLengeth()`](#module-roundedboxonlengeth)
+    - [`RoundedBoxOnLength()`](#module-roundedboxonlength)
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`RegularPolygon()`](#module-regularpolygon)
@@ -65,7 +65,9 @@ How many mm to use as gaps for when things join.
 Building blocks to make all the rest of the items from.  This has all the basic parts of the board game
 toolkit for making polygons and laying them out.
 
-### Module: RoundedBoxOnLengeth()
+### Module: RoundedBoxOnLength()
+
+**Topics:** [Recess](Topics#recess)
 
 **Usage:** 
 
@@ -86,7 +88,7 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 
 **Example 1:** 
 
-<img align="left" alt="RoundedBoxOnLengeth() Example 1" src="images/boardgame_toolkit/roundedboxonlengeth.png" width="320" height="240">
+<img align="left" alt="RoundedBoxOnLength() Example 1" src="images/boardgame_toolkit/roundedboxonlength.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
     RoundedBoxOnLength(30, 20, 10, 7);
@@ -96,6 +98,8 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 ---
 
 ### Module: RoundedBoxAllSides()
+
+**Topics:** [Recess](Topics#recess)
 
 **Usage:** 
 
@@ -126,6 +130,8 @@ Creates a rounded box with all the sides rounded.
 ---
 
 ### Module: RoundedBoxGrid()
+
+**Topics:** [Recess](Topics#recess), [Grid](Topics#grid)
 
 **Usage:** 
 
@@ -161,6 +167,8 @@ Create a grid of rounded boxes, this is useful for inserting a number of contain
 
 ### Module: RegularPolygon()
 
+**Topics:** [Recess](Topics#recess)
+
 **Usage:** 
 
 - RegularPolygon(10, 5, 6);
@@ -189,6 +197,8 @@ Creates a regular polygon with specific height/width and number of edges.
 ---
 
 ### Module: RegularPolygonGrid()
+
+**Topics:** [Grid](Topics#grid)
 
 **Usage:** 
 
@@ -224,6 +234,8 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
 ### Module: RegularPolygonGridDense()
 
+**Topics:** [Grid](Topics#grid)
+
 **Usage:** 
 
 - RegularPolygonGridDense(10, 2, 1)
@@ -258,6 +270,8 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 ---
 
 ### Module: HexGridWithCutouts()
+
+**Topics:** [Recess Grid](Topics#recess-grid)
 
 **Usage:** 
 
@@ -296,6 +310,8 @@ Building blocks for making labels.
 
 ### Module: MakeStripedGrid()
 
+**Topics:** [Label](Topics#label)
+
 **Usage:** 
 
 - MakeStripedGrid(20,50);
@@ -324,6 +340,8 @@ Creates a background striped grid, this is used in the label space generation.
 ---
 
 ### Module: MakeStripedLidLabel()
+
+**Topics:** [Label](Topics#label)
 
 **Usage:** 
 
@@ -364,6 +382,8 @@ Building blocks for making various kinds of lids and labels.
 
 ### Module: LidMeshHex()
 
+**Topics:** [PatternFill](Topics#patternfill)
+
 **Usage:** 
 
 - LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2);
@@ -395,6 +415,8 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 ---
 
 ### Module: LidMeshRepeating()
+
+**Topics:** [PatternFill](Topics#patternfill)
 
 **Usage:** 
 
@@ -431,6 +453,8 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 
 ### Module: SlidingLidFingernail()
 
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
+
 **Usage:** 
 
 - SlidingLidFingernail(radius = 10, lid_height = 3);
@@ -462,6 +486,8 @@ Creates a fingernail section for moving a sliding lid.
 
 ### Module: MakeLidTab()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
+
 **Usage:** 
 
 - MakeLidTab(5, 10, 2);
@@ -492,6 +518,8 @@ Makes a lid tab, a single lid lab, to use for boxes.
 ---
 
 ### Module: MakeTabs()
+
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
 
 **Usage:** 
 
@@ -534,6 +562,8 @@ All the pieces for making sliding lids and different types of sliding lids/boxes
 
 ### Module: SlidingLid()
 
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
+
 **Usage:** 
 
 - SlidingLid(width=10, length=30, lid_height=3, wall_thickness = 2, lid_size_spacing = 0.2);
@@ -571,9 +601,12 @@ to insert.
 
 ### Module: SlidingBoxLidWithLabel
 
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
+
 **Usage:** 
 
-- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
+- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str =
+- "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -610,6 +643,8 @@ The children to this as also pulled out of the lid so can be used to build more 
 ---
 
 ### Module: MakeHexBoxWithSlidingLid()
+
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid), [Hex](Topics#hex)
 
 **Usage:** 
 
@@ -650,6 +685,8 @@ do this with a difference after making this object.
 
 ### Module: SlidingLidForHexBox()
 
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid), [Hex](Topics#hex)
+
 **Usage:** 
 
 - SlidingLidForHexBox(5, 7, 29);
@@ -683,9 +720,12 @@ the hex row/col set.
 
 ### Module: SlidingLidWithLabelForHexBox()
 
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid), [Hex](Topics#hex)
+
 **Usage:** 
 
-- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
+- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length =
+- 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -729,6 +769,8 @@ The children to this as also pulled out of the lid so can be used to build more 
 
 ### Module: MakeBoxWithSlidingLid()
 
+**Topics:** [SlidingBox](Topics#slidingbox)
+
 **Usage:** 
 
 - MakeBoxWithSlidingLid(50,100,20);
@@ -769,6 +811,8 @@ do this with a difference after making this object.
 
 ### Module: InsetLid()
 
+**Topics:** [TabbedBox](Topics#tabbedbox)
+
 **Usage:** 
 
 - InsetLid(50, 100);
@@ -800,6 +844,8 @@ Make a lid inset into the box with tabs on the side to close the box.  This just
 ---
 
 ### Module: InsetLidTabbed()
+
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
 
 **Usage:** 
 
@@ -838,9 +884,12 @@ Makes an inset lid with the tabes on the side.
 
 ### Module: InsetLidTabbedWithLabel()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
+
 **Usage:** 
 
-- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str =
+- "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -885,6 +934,8 @@ build more complicated lids.
 
 ### Module: InsetLidTabbedForHexBox()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
+
 **Usage:** 
 
 - InsetLidTabbedForHexBox(5, 7, 29);
@@ -924,9 +975,12 @@ the hex row/col set.
 
 ### Module: InsetLidTabbedWithLabelForHexBox()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
+
 **Usage:** 
 
-- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length
+- = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -970,6 +1024,8 @@ used to build more complicated lids.
 
 ### Module: MakeBoxWithTabsInsetLid()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
+
 **Usage:** 
 
 - MakeBoxWithTabsInsetLid(width = 30, length = 100, height = 20);
@@ -1011,9 +1067,11 @@ do this with a difference after making this object.
 
 ### Module: MakeHexBoxWithInsetTabbedLid()
 
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
+
 **Usage:** 
 
-- MakeHexBoxWithInsetTabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
+- MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
 
 **Description:** 
 

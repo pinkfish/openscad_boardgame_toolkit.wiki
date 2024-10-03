@@ -40,7 +40,7 @@ An index of Functions, Modules, and Constants by name.
 - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
 - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
 - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
-- [`RoundedBoxOnLengeth()`](boardgame_toolkit.scad#module-roundedboxonlengeth) Mod
+- [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
 
 ## S
 

@@ -13,7 +13,7 @@ Various modules to generate board game inserts.
     - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
     
 - [Components](boardgame_toolkit.scad#section-components)  
-    - [`RoundedBoxOnLengeth()`](boardgame_toolkit.scad#module-roundedboxonlengeth) Mod
+    - [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
     - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
     - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
     - [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
