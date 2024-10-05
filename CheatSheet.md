@@ -4,7 +4,7 @@
 
 ### Section: 
 
-Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square)
+Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) [`SHAPE_TYPE_HILBERT`](boardgame_toolkit.scad#constant-shape_type_hilbert)
 
 ### Section: Components
 

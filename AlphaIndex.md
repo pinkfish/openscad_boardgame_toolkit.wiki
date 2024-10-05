@@ -7,6 +7,7 @@ An index of Functions, Modules, and Constants by name.
 ## H
 
 - [`HexGridWithCutouts()`](boardgame_toolkit.scad#module-hexgridwithcutouts) Mod
+- [`HilbertCurve()`](boardgame_toolkit.scad#module-hilbertcurve) Mod
 
 ## I
 
@@ -53,6 +54,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) Const
 - [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) Const
+- [`SHAPE_TYPE_HILBERT`](boardgame_toolkit.scad#constant-shape_type_hilbert) Const
 - [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) Const
 - [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) Const
 - [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) Const

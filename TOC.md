@@ -20,6 +20,7 @@ Various modules to generate board game inserts.
     - [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) Const
     - [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) Const
     - [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) Const
+    - [`SHAPE_TYPE_HILBERT`](boardgame_toolkit.scad#constant-shape_type_hilbert) Const
     
 - [Components](boardgame_toolkit.scad#section-components)  
     - [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
@@ -66,5 +67,6 @@ Various modules to generate board game inserts.
     - [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
     
 - [Curves](boardgame_toolkit.scad#section-curves)  
+    - [`HilbertCurve()`](boardgame_toolkit.scad#module-hilbertcurve) Mod
     
 

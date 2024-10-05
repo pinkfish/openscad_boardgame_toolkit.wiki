@@ -22,6 +22,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_NONE`](#constant-shape_type_none)
 - [`SHAPE_TYPE_SQUARE`](#constant-shape_type_square)
 - [`SHAPE_TYPE_ROUNDED_SQUARE`](#constant-shape_type_rounded_square)
+- [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
 
 2. [Section: Components](#section-components)
     - [`RoundedBoxOnLength()`](#module-roundedboxonlength)
@@ -68,6 +69,7 @@ To use, add the following lines to the beginning of your file:
     - [`MakeDividerWithText()`](#module-makedividerwithtext)
 
 8. [Section: Curves](#section-curves)
+    - [`HilbertCurve()`](#module-hilbertcurve)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -147,6 +149,14 @@ Layout a nice set of squares.
 **Description:** 
 
 Layout a nice set of rounded squares.
+
+---
+
+### Constant: SHAPE\_TYPE\_HILBERT
+
+**Description:** 
+
+Layout a nice hilbert curve.
 
 ---
 
@@ -1546,4 +1556,33 @@ the main body of the tab.
 
 ## Section: Curves
 
+
+### Module: HilbertCurve()
+
+**Usage:** HilbertCurve(3, 100);
+
+
+**Description:** 
+
+Generates a hilbert curve for uses in board games.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`order`              | depth of recursion to use 3 is a reasonable number
+`size`               | size to generate the curve, this is a square size
+`line_thickness`     | how thick to generate the lines in the curve (default = 20)
+`smoothness`         | how smooth to make all the curves (default 32)
+
+**Example 1:** 
+
+<img align="left" alt="HilbertCurve() Example 1" src="images/boardgame_toolkit/hilbertcurve.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HilbertCurve(3, 100);
+
+<br clear="all" /><br/>
+
+---
 
