@@ -4,7 +4,7 @@
 
 ### Section: 
 
-Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room)
+Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square)
 
 ### Section: Components
 
@@ -32,6 +32,9 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ### Section: Lid
 
+><code>[LidMeshDense](boardgame_toolkit.scad#module-lidmeshdense)(width = 70, length = 50, lid\_height = 3, boundary = 10, radius = 5, shape\_thickness = 2, shape\_edges =</code>  
+><code>6);</code>  
+
 ><code>[LidMeshHex](boardgame_toolkit.scad#module-lidmeshhex)(width = 70, length = 50, lid\_height = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
 
 ><code>[LidMeshRepeating](boardgame_toolkit.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
@@ -47,15 +50,15 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ><code>[SlidingLid](boardgame_toolkit.scad#module-slidinglid)(width=10, length=30, lid\_height=3, wall\_thickness = 2, lid\_size\_spacing = 0.2);</code>  
 
-><code>[SlidingBoxLidWithLabel](boardgame_toolkit.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_height = 3, text\_width = 60, text\_length = 30, text\_str =</code>  
-><code>"Trains", label\_rotated = false);</code>  
+><code>[SlidingBoxLidWithLabel](boardgame_toolkit.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_height = 3, text\_width = 60, text\_length = 30, text\_str</code>  
+><code>= "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeHexBoxWithSlidingLid](boardgame_toolkit.scad#module-makehexboxwithslidinglid)(5, 7, 19, 1, 29);</code>  
 
 ><code>[SlidingLidForHexBox](boardgame_toolkit.scad#module-slidinglidforhexbox)(5, 7, 29);</code>  
 
-><code>[SlidingLidWithLabelForHexBox](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_height = 3, text\_width = 60, text\_length =</code>  
-><code>30, text\_str = "Trains", label\_rotated = false);</code>  
+><code>[SlidingLidWithLabelForHexBox](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_height = 3, text\_width = 60, text\_length</code>  
+><code>= 30, text\_str = "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeBoxWithSlidingLid](boardgame_toolkit.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
 
@@ -66,16 +69,17 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ><code>[InsetLidTabbed](boardgame_toolkit.scad#module-insetlidtabbed)(30, 100);</code>  
 
-><code>[InsetLidTabbedWithLabel](boardgame_toolkit.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_height = 3, text\_width = 60, text\_length = 30, text\_str =</code>  
-><code>"Trains", label\_rotated = false);</code>  
+><code>[InsetLidTabbedWithLabel](boardgame_toolkit.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_height = 3, text\_width = 60, text\_length = 30, text\_str</code>  
+><code>= "Trains", label\_rotated = false);</code>  
 
 ><code>[InsetLidTabbedForHexBox](boardgame_toolkit.scad#module-insetlidtabbedforhexbox)(5, 7, 29);</code>  
 
-><code>[InsetLidTabbedWithLabelForHexBox](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_height = 3, text\_width = 60, text\_length</code>  
-><code>= 30, text\_str = "Trains", label\_rotated = false);</code>  
+><code>[InsetLidTabbedWithLabelForHexBox](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_height = 3, text\_width = 60,</code>  
+><code>text\_length = 30, text\_str = "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeBoxWithTabsInsetLid](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid)(width = 30, length = 100, height = 20);</code>  
 
-><code>MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push\_block\_height = 1, tile\_width = 29);</code>  
+><code>MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push\_block\_height = 1, tile\_width =</code>  
+><code>29);</code>  
 
 

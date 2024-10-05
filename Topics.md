@@ -2,6 +2,8 @@
 
 An index of topics, with related functions, modules, and constants.
 
+**D**: [Dividers](#dividers)
+
 **G**: [Grid](#grid)
 
 **H**: [Hex](#hex)
@@ -15,6 +17,12 @@ An index of topics, with related functions, modules, and constants.
 **S**: [SlidingBox](#slidingbox), [SlidingLid](#slidinglid)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
+
+### Dividers
+
+- [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
+- [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
+- [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
 
 ### Grid
 
@@ -38,6 +46,7 @@ An index of topics, with related functions, modules, and constants.
 
 ### PatternFill
 
+- [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
 

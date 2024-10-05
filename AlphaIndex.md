@@ -18,6 +18,8 @@ An index of Functions, Modules, and Constants by name.
 
 ## L
 
+- [`LidMeshBasic()`](boardgame_toolkit.scad#module-lidmeshbasic) Mod
+- [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
 
@@ -26,6 +28,9 @@ An index of Functions, Modules, and Constants by name.
 - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
+- [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
+- [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
+- [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
 - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
 - [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
 - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
@@ -44,6 +49,15 @@ An index of Functions, Modules, and Constants by name.
 
 ## S
 
+- [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) Const
+- [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) Const
+- [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) Const
+- [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) Const
+- [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) Const
+- [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) Const
+- [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) Const
+- [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) Const
+- [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) Const
 - [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod

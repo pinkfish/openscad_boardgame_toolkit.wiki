@@ -11,6 +11,15 @@ Various modules to generate board game inserts.
 
 Various modules to generate board game inserts.  
     - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
+    - [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) Const
+    - [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) Const
+    - [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) Const
+    - [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) Const
+    - [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) Const
+    - [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) Const
+    - [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) Const
+    - [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) Const
+    - [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) Const
     
 - [Components](boardgame_toolkit.scad#section-components)  
     - [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
@@ -26,8 +35,10 @@ Various modules to generate board game inserts.
     - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
     
 - [Lid](boardgame_toolkit.scad#section-lid)  
+    - [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+    - [`LidMeshBasic()`](boardgame_toolkit.scad#module-lidmeshbasic) Mod
     - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
     - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
     - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
@@ -48,5 +59,12 @@ Various modules to generate board game inserts.
     - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
     - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
     - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
+    
+- [Dividers](boardgame_toolkit.scad#section-dividers)  
+    - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
+    - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
+    - [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
+    
+- [Curves](boardgame_toolkit.scad#section-curves)  
     
 

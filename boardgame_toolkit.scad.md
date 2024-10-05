@@ -13,6 +13,15 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 - [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
+- [`SHAPE_TYPE_DENSE_HEX`](#constant-shape_type_dense_hex)
+- [`SHAPE_TYPE_DENSE_TRIANGLE`](#constant-shape_type_dense_triangle)
+- [`SHAPE_TYPE_CIRCLE`](#constant-shape_type_circle)
+- [`SHAPE_TYPE_HEX`](#constant-shape_type_hex)
+- [`SHAPE_TYPE_OCTOGON`](#constant-shape_type_octogon)
+- [`SHAPE_TYPE_TRIANGLE`](#constant-shape_type_triangle)
+- [`SHAPE_TYPE_NONE`](#constant-shape_type_none)
+- [`SHAPE_TYPE_SQUARE`](#constant-shape_type_square)
+- [`SHAPE_TYPE_ROUNDED_SQUARE`](#constant-shape_type_rounded_square)
 
 2. [Section: Components](#section-components)
     - [`RoundedBoxOnLength()`](#module-roundedboxonlength)
@@ -28,8 +37,10 @@ To use, add the following lines to the beginning of your file:
     - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
 
 4. [Section: Lid](#section-lid)
+    - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
+    - [`LidMeshBasic()`](#module-lidmeshbasic)
     - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
     - [`MakeLidTab()`](#module-makelidtab)
     - [`MakeTabs()`](#module-maketabs)
@@ -51,12 +62,91 @@ To use, add the following lines to the beginning of your file:
     - [`MakeBoxWithTabsInsetLid()`](#module-makeboxwithtabsinsetlid)
     - [`MakeHexBoxWithInsetTabbedLid()`](#module-makehexboxwithinsettabbedlid)
 
+7. [Section: Dividers](#section-dividers)
+    - [`MakeDividerTab()`](#module-makedividertab)
+    - [`MakeDivider()`](#module-makedivider)
+    - [`MakeDividerWithText()`](#module-makedividerwithtext)
+
+8. [Section: Curves](#section-curves)
+
 
 ### Constant: m\_piece\_wiggle\_room
 
 **Description:** 
 
 How many mm to use as gaps for when things join.
+
+---
+
+### Constant: SHAPE\_TYPE\_DENSE\_HEX
+
+**Description:** 
+
+Creates a shape with a dense hexes, so they overlap.
+
+---
+
+### Constant: SHAPE\_TYPE\_DENSE\_TRIANGLE
+
+**Description:** 
+
+Creates a shape with a dense triangles, so they overlap.
+
+---
+
+### Constant: SHAPE\_TYPE\_CIRCLE
+
+**Description:** 
+
+Creates a shape with a circles.
+
+---
+
+### Constant: SHAPE\_TYPE\_HEX
+
+**Description:** 
+
+Creates a shape with a hexes.
+
+---
+
+### Constant: SHAPE\_TYPE\_OCTOGON
+
+**Description:** 
+
+Creates a shape with a octogons.
+
+---
+
+### Constant: SHAPE\_TYPE\_TRIANGLE
+
+**Description:** 
+
+Creates a shape with a triangle.
+
+---
+
+### Constant: SHAPE\_TYPE\_NONE
+
+**Description:** 
+
+Empty shape, no space filling.
+
+---
+
+### Constant: SHAPE\_TYPE\_SQUARE
+
+**Description:** 
+
+Layout a nice set of squares.
+
+---
+
+### Constant: SHAPE\_TYPE\_ROUNDED\_SQUARE
+
+**Description:** 
+
+Layout a nice set of rounded squares.
 
 ---
 
@@ -219,6 +309,7 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `spacing`            | spacing between shapres
+`aspect_ratio`       | ratio between shape and width, the dy is * this (default 1.0)
 
 **Example 1:** 
 
@@ -252,7 +343,7 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
+`radius`             | this is the radius of the polygon, distance from center to edges
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `spacing`            | spacing between shapres
@@ -261,11 +352,11 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 
 <img align="left" alt="RegularPolygonGridDense() Example 1" src="images/boardgame_toolkit/regularpolygongriddense.png" width="320" height="240">
 
-<br clear="all" />
-
     include <boardgame_toolkit.scad>
-    RegularPolygonGridDense(width = 10, rows = 3, cols = 2, spacing = 2)
+    RegularPolygonGridDense(radius = 10, rows = 3, cols = 2)
        RegularPolygon(width = 10, height = 5, shape_edges = 6);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -380,6 +471,54 @@ grid in the background to keep the label in plave.
 
 Building blocks for making various kinds of lids and labels.
 
+### Module: LidMeshDense()
+
+**Topics:** [PatternFill](Topics#patternfill)
+
+**Usage:** 
+
+- LidMeshDense(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2, shape_edges =
+- 6);
+
+**Description:** 
+
+Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the mesh section
+`length`             | the length of the mesh section
+`lid_height`         | how high the lid is
+`boundary`           | how wide of a boundary edge to put on the side of the lid
+`radius`             | the radius of the polygon to create
+`shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
+`shape_edges`        | number of edges for the shape (default 6)
+`offset`             | how much to offset the shape, so you can do overlapping shapes (default 0)
+
+**Example 1:** 
+
+<img align="left" alt="LidMeshDense() Example 1" src="images/boardgame_toolkit/lidmeshdense.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshDense(width = 100, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
+    = 6);
+
+**Example 2:** 
+
+<img align="left" alt="LidMeshDense() Example 2" src="images/boardgame_toolkit/lidmeshdense_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshDense(width = 100, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
+    = 3);
+
+---
+
 ### Module: LidMeshHex()
 
 **Topics:** [PatternFill](Topics#patternfill)
@@ -435,6 +574,8 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 `lid_height`         | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `shape_width`        | the width to use between each shape.
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default 1.0)
+`shape_edges`        | the number of edges on the shape (default 4)
 
 **Example 1:** 
 
@@ -448,6 +589,137 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
          circle(r = 7);
          circle(r = 6);
        }
+
+---
+
+### Module: LidMeshBasic()
+
+**Description:** 
+
+Creates a lid mesh with a set of known shapes.  The width is the width of the shape
+for layout purposes and the shape_width is the width for generation purposes.  The layout
+width and shape width default to being the same for dense layouts, and overlapping for
+non-dense layouts.
+
+**Example 1:** 
+
+<img align="left" alt="LidMeshBasic() Example 1" src="images/boardgame_toolkit/lidmeshbasic.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = 10);
+
+**Example 2:** 
+
+<img align="left" alt="LidMeshBasic() Example 2" src="images/boardgame_toolkit/lidmeshbasic_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 70, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
+
+**Example 3:** 
+
+<img align="left" alt="LidMeshBasic() Example 3" src="images/boardgame_toolkit/lidmeshbasic_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 70, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
+
+**Example 4:** 
+
+<img align="left" alt="LidMeshBasic() Example 4" src="images/boardgame_toolkit/lidmeshbasic_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+
+**Example 5:** 
+
+<img align="left" alt="LidMeshBasic() Example 5" src="images/boardgame_toolkit/lidmeshbasic_5.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
+
+**Example 6:** 
+
+<img align="left" alt="LidMeshBasic() Example 6" src="images/boardgame_toolkit/lidmeshbasic_6.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+        SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+
+**Example 7:** 
+
+<img align="left" alt="LidMeshBasic() Example 7" src="images/boardgame_toolkit/lidmeshbasic_7.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
+
+**Example 8:** 
+
+<img align="left" alt="LidMeshBasic() Example 8" src="images/boardgame_toolkit/lidmeshbasic_8.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
+
+**Example 9:** 
+
+<img align="left" alt="LidMeshBasic() Example 9" src="images/boardgame_toolkit/lidmeshbasic_9.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, aspect_ratio=1.25);
+
+**Example 10:** 
+
+<img align="left" alt="LidMeshBasic() Example 10" src="images/boardgame_toolkit/lidmeshbasic_10.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, aspect_ratio=1);
+
+**Example 11:** 
+
+<img align="left" alt="LidMeshBasic() Example 11" src="images/boardgame_toolkit/lidmeshbasic_11.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+
+**Example 12:** 
+
+<img align="left" alt="LidMeshBasic() Example 12" src="images/boardgame_toolkit/lidmeshbasic_12.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_ROUNDED_SQUARE, shape_thickness = 2, shape_width = 11);
 
 ---
 
@@ -605,13 +877,13 @@ to insert.
 
 **Usage:** 
 
-- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str =
-- "Trains", label_rotated = false);
+- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str
+- = "Trains", label_rotated = false);
 
 **Description:** 
 
-This is a composite method that joins together the other pieces to make a simple lid with a label and a hex grid.
-The children to this as also pulled out of the lid so can be used to build more complicated lids.
+This is a composite method that joins together the other pieces to make a simple lid with a label and a hex
+grid. The children to this as also pulled out of the lid so can be used to build more complicated lids.
 
 **Arguments:** 
 
@@ -626,8 +898,12 @@ The children to this as also pulled out of the lid so can be used to build more 
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
-`offset`             | how far inside the border the label should be (degault 4)
-`label_rotated`      | if the label should be rotated, default to false
+`offset`             | how far inside the border the label should be (default 4)
+`label_rotated`      | if the label should be rotated (default false)
+`layout_width`       | space in the grid for the layout (default 12)
+`shape_width`        | with of the shape in the grid (default 12)
+`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
+`shape_thickness`    | thickness of the shape in the mesh (default 2)
 
 **Example 1:** 
 
@@ -653,7 +929,8 @@ The children to this as also pulled out of the lid so can be used to build more 
 **Description:** 
 
 Creates a box with a specific number of hex spaces given the rows/cols and width of the pieces.  Useful
-for making 18xx style boxes quickly.  Children to this are the same as children to the [`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid).
+for making 18xx style boxes quickly.  Children to this are the same as children to the
+[`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid).
 
 This will make
 sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
@@ -724,13 +1001,13 @@ the hex row/col set.
 
 **Usage:** 
 
-- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length =
-- 30, text_str = "Trains", label_rotated = false);
+- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length
+- = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
-This is a composite method that joins together the other pieces to make a simple lid with a label and a hex grid.
-The children to this as also pulled out of the lid so can be used to build more complicated lids.
+This is a composite method that joins together the other pieces to make a simple lid with a label and a hex
+grid. The children to this as also pulled out of the lid so can be used to build more complicated lids.
 
 
 **Arguments:** 
@@ -753,6 +1030,10 @@ The children to this as also pulled out of the lid so can be used to build more 
 `offset`             | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated (default false)
 `wall_thickness`     | how wide the walls are (default 2)
+`layout_width`       | space in the grid for the layout (default 12)
+`shape_width`        | with of the shape in the grid (default 12)
+`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
+`shape_thickness`    | thickness of the shape in the mesh (default 2)
 
 **Example 1:** 
 
@@ -819,7 +1100,8 @@ do this with a difference after making this object.
 
 **Description:** 
 
-Make a lid inset into the box with tabs on the side to close the box.  This just does the insets around the top.
+Make a lid inset into the box with tabs on the side to close the box.  This just does the insets around the
+top.
 
 **Arguments:** 
 
@@ -888,8 +1170,8 @@ Makes an inset lid with the tabes on the side.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str =
-- "Trains", label_rotated = false);
+- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str
+- = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -918,6 +1200,10 @@ build more complicated lids.
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
+`layout_width`       | space in the grid for the layout (default 12)
+`shape_width`        | with of the shape in the grid (default 12)
+`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
+`shape_thickness`    | thickness of the shape in the mesh (default 2)
 
 **Example 1:** 
 
@@ -979,8 +1265,8 @@ the hex row/col set.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length
-- = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60,
+- text_length = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -1008,6 +1294,10 @@ used to build more complicated lids.
 `offset`             | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated (default false)
 `wall_thickness`     | how wide the walls are (default 2)
+`layout_width`       | space in the grid for the layout (default 12)
+`shape_width`        | with of the shape in the grid (default 12)
+`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
+`shape_thickness`    | thickness of the shape in the mesh (default 2)
 
 **Example 1:** 
 
@@ -1071,7 +1361,8 @@ do this with a difference after making this object.
 
 **Usage:** 
 
-- MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
+- MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width =
+- 29);
 
 **Description:** 
 
@@ -1098,4 +1389,161 @@ Makes a hex box with an inset lid, this is a useful combination box for 18xx sty
     MakeHexBoxWithInsetTabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
 
 ---
+
+## Section: Dividers
+
+
+### Module: MakeDividerTab()
+
+**Topics:** [Dividers](Topics#dividers)
+
+**Usage:** MakeDividerTab(10, 20, 1);
+
+
+**Description:** 
+
+Makes a divider tab tab section with nice curves in and out of the tab.  Any children to this are
+diffed out of the tab.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`tab_height`         | height of the tab
+
+**Example 1:** 
+
+<img align="left" alt="MakeDividerTab() Example 1" src="images/boardgame_toolkit/makedividertab.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeDividerTab(10, 20, 1);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="MakeDividerTab() Example 2" src="images/boardgame_toolkit/makedividertab_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    // Divider tab with a svg image in it.
+    MakeDividerTab(10, 20, 1)  translate([ 6, 5, -2 ]) mirror([ 0, 1, 0 ])
+        linear_extrude(height = 4) offset(delta = 0.001) scale(0.04) import("svg/australia.svg");
+
+---
+
+### Module: MakeDivider()
+
+**Topics:** [Dividers](Topics#dividers)
+
+**Usage:** MakeDivider(10, 20, 1, 5, 3, 0);
+
+
+**Description:** 
+
+Makes a divider with a tab section up the top.  First child is a diff to the tab, the rest is a diff to
+the main body of the tab.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`tab_height`         | height of the tab
+
+**Example 1:** 
+
+<img align="left" alt="MakeDivider() Example 1" src="images/boardgame_toolkit/makedivider.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0, tab_radius =
+    2);
+
+**Example 2:** 
+
+<img align="left" alt="MakeDivider() Example 2" src="images/boardgame_toolkit/makedivider_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius =
+    2);
+
+**Example 3:** 
+
+<img align="left" alt="MakeDivider() Example 3" src="images/boardgame_toolkit/makedivider_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDivider(width = 80, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius =
+    2);
+
+**Example 4:** 
+
+<img align="left" alt="MakeDivider() Example 4" src="images/boardgame_toolkit/makedivider_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    // Divider with a svg image in it.
+    MakeDivider(70, 50, 1, tab_height = 5, tab_position = 0, num_tabs = 3)  translate([ 6, 5, -2 ]) mirror([ 0, 1, 0 ])
+        linear_extrude(height = 4) offset(delta = 0.001) scale(0.04) import("svg/australia.svg");
+
+---
+
+### Module: MakeDividerWithText()
+
+**Topics:** [Dividers](Topics#dividers)
+
+**Usage:** MakeDividerWithText(10, 20, 1, 5, 3, 0);
+
+
+**Description:** 
+
+Makes a divider with a tab section up the top.  First child is a diff to the tab, the rest is a diff to
+the main body of the tab.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`tab_height`         | height of the tab
+
+**Example 1:** 
+
+<img align="left" alt="MakeDividerWithText() Example 1" src="images/boardgame_toolkit/makedividerwithtext.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0,
+    text_str = "Frog");
+
+**Example 2:** 
+
+<img align="left" alt="MakeDividerWithText() Example 2" src="images/boardgame_toolkit/makedividerwithtext_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1,
+    text_str = "Bing");
+
+**Example 3:** 
+
+<img align="left" alt="MakeDividerWithText() Example 3" src="images/boardgame_toolkit/makedividerwithtext_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 2,
+    text_str = "Croak", text_depth=0.5);
+
+---
+
+## Section: Curves
+
 
