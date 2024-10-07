@@ -27,7 +27,9 @@ An index of Functions, Modules, and Constants by name.
 ## M
 
 - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
+- [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
+- [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
 - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
 - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
@@ -65,4 +67,6 @@ An index of Functions, Modules, and Constants by name.
 - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
 - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
 - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+- [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
+- [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
 

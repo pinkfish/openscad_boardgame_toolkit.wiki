@@ -27,6 +27,8 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ><code>[MakeStripedGrid](boardgame_toolkit.scad#module-makestripedgrid)(20,50);</code>  
 
+><code>[Make3dStripedGrid](boardgame_toolkit.scad#module-make3dstripedgrid)(20,50);</code>  
+
 ><code>[MakeStripedLidLabel](boardgame_toolkit.scad#module-makestripedlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
 
 

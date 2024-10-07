@@ -33,6 +33,7 @@ Various modules to generate board game inserts.
     
 - [Labels](boardgame_toolkit.scad#section-labels)  
     - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
+    - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
     - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
     
 - [Lid](boardgame_toolkit.scad#section-lid)  
@@ -60,6 +61,11 @@ Various modules to generate board game inserts.
     - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
     - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
     - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
+    
+- [SlipBox](boardgame_toolkit.scad#section-slipbox)  
+    - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
+    - [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
+    - [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
     
 - [Dividers](boardgame_toolkit.scad#section-dividers)  
     - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod

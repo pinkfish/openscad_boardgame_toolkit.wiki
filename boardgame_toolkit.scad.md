@@ -35,6 +35,7 @@ To use, add the following lines to the beginning of your file:
 
 3. [Section: Labels](#section-labels)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
+    - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
     - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
 
 4. [Section: Lid](#section-lid)
@@ -63,12 +64,17 @@ To use, add the following lines to the beginning of your file:
     - [`MakeBoxWithTabsInsetLid()`](#module-makeboxwithtabsinsetlid)
     - [`MakeHexBoxWithInsetTabbedLid()`](#module-makehexboxwithinsettabbedlid)
 
-7. [Section: Dividers](#section-dividers)
+7. [Section: SlipBox](#section-slipbox)
+    - [`MakeBoxWithSlipoverLid()`](#module-makeboxwithslipoverlid)
+    - [`SlipoverBoxLid()`](#module-slipoverboxlid)
+    - [`SlipoverLidWithLabel()`](#module-slipoverlidwithlabel)
+
+8. [Section: Dividers](#section-dividers)
     - [`MakeDividerTab()`](#module-makedividertab)
     - [`MakeDivider()`](#module-makedivider)
     - [`MakeDividerWithText()`](#module-makedividerwithtext)
 
-8. [Section: Curves](#section-curves)
+9. [Section: Curves](#section-curves)
     - [`HilbertCurve()`](#module-hilbertcurve)
 
 
@@ -440,6 +446,47 @@ Creates a background striped grid, this is used in the label space generation.
 
 ---
 
+### Module: Make3dStripedGrid()
+
+**Topics:** [Label](Topics#label)
+
+**Usage:** 
+
+- Make3dStripedGrid(20,50);
+
+**Description:** 
+
+Creates a background striped grid, this is used in the label space generation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the grid space
+`length`             | length of the grid space
+`bar_width_top`      | width of the bars (default 1)
+`bar_width_bottom`   | height of the bar (default bar_width_top)
+
+**Example 1:** 
+
+<img align="left" alt="Make3dStripedGrid() Example 1" src="images/boardgame_toolkit/make3dstripedgrid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Make3dStripedGrid(width = 20, length = 50, height = 1);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="Make3dStripedGrid() Example 2" src="images/boardgame_toolkit/make3dstripedgrid_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    Make3dStripedGrid(width = 20, length = 50, height = 0.2, bar_width_bottom = 1);
+
+---
+
 ### Module: MakeStripedLidLabel()
 
 **Topics:** [Label](Topics#label)
@@ -464,7 +511,8 @@ grid in the background to keep the label in plave.
 `border`             | how wide the border is around the label (default 2)
 `offset`             | how far in from the sides the text should be (default 4)
 `font`               | the font to use for the text (default "Stencil Std:style=Bold")
-`radius`             | the radius of the corners on the label section
+`radius`             | the radius of the corners on the label section (default 5)
+`full_height`        | full height of the lid (default false)
 
 **Example 1:** 
 
@@ -474,6 +522,15 @@ grid in the background to keep the label in plave.
 
     include <boardgame_toolkit.scad>
     MakeStripedLidLabel(width = 20, length = 80, lid_height = 2, label = "Australia");
+
+**Example 2:** 
+
+<img align="left" alt="MakeStripedLidLabel() Example 2" src="images/boardgame_toolkit/makestripedlidlabel_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeStripedLidLabel(width = 20, length = 80, lid_height = 2, label = "Australia", full_height = true);
 
 ---
 
@@ -1334,7 +1391,8 @@ used to build more complicated lids.
 
 Makes a box with an inset lid.  Handles all the various pieces for making this with tabs.  This will make
 sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
-do this with a difference after making this object.
+do this with a difference after making this object.  The children and moves so 0,0,0 is the bottom inside
+of the box to make for easier arithmatic.
 
 **Arguments:** 
 
@@ -1397,6 +1455,94 @@ Makes a hex box with an inset lid, this is a useful combination box for 18xx sty
 
     include <boardgame_toolkit.scad>
     MakeHexBoxWithInsetTabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
+
+---
+
+## Section: SlipBox
+
+
+### Module: MakeBoxWithSlipoverLid()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** MakeBoxWithSlipoverLid(100, 50, 10);
+
+
+**Description:** 
+
+Makes the inside of the slip box, this will take a second lid that slides over the outside of the box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`height`             | outside height of the box
+`wall_thickness`     | thickness of the walls (default 2)
+`foot`               | how big the foot should be around the bottom of the box (default 0)
+`size_spacing`       | amount of wiggle room to put into the model when making it (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`wall_height`        | height of the wall if not set (default height - wall_thickness*2 - size_spacing*2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithSlipoverLid() Example 1" src="images/boardgame_toolkit/makeboxwithslipoverlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlipoverLid(100, 50, 10);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SlipoverBoxLid()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** SlipBoxLid(100, 50, 10);
+
+
+**Description:** 
+
+Make a box with a slip lid, a lid that slips over the outside of a box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the lid (outside width)
+`length`             | of the lid (outside length)
+`height`             | height of the lid (outside height)
+`wall_thickness`     | how thick the walls are (default 2)
+`size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`foot`               | size of the foot on the box.
+
+**Example 1:** 
+
+<img align="left" alt="SlipoverBoxLid() Example 1" src="images/boardgame_toolkit/slipoverboxlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SlipoverBoxLid(100, 50, 10);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SlipoverLidWithLabel()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_width = 50, text\\_length = 20, text\\_str = "Marmoset", shape\\_type =
+
+
+**Example 1:** 
+
+<img align="left" alt="SlipoverLidWithLabel() Example 1" src="images/boardgame_toolkit/slipoverlidwithlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_length = 20, text_str = "Marmoset",
+       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
 
 ---
 
@@ -1468,8 +1614,8 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0, tab_radius =
-    2);
+    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0, tab_radius
+    = 2);
 
 **Example 2:** 
 
@@ -1478,8 +1624,8 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius =
-    2);
+    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius
+    = 2);
 
 **Example 3:** 
 
@@ -1488,8 +1634,8 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDivider(width = 80, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius =
-    2);
+    MakeDivider(width = 80, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius
+    = 2);
 
 **Example 4:** 
 
@@ -1499,7 +1645,8 @@ the main body of the tab.
 
     include <boardgame_toolkit.scad>
     // Divider with a svg image in it.
-    MakeDivider(70, 50, 1, tab_height = 5, tab_position = 0, num_tabs = 3)  translate([ 6, 5, -2 ]) mirror([ 0, 1, 0 ])
+    MakeDivider(70, 50, 1, tab_height = 5, tab_position = 0, num_tabs = 3)  translate([ 6, 5, -2 ]) mirror([ 0, 1,
+    0 ])
         linear_extrude(height = 4) offset(delta = 0.001) scale(0.04) import("svg/australia.svg");
 
 ---

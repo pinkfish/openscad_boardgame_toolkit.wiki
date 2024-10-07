@@ -14,7 +14,7 @@ An index of topics, with related functions, modules, and constants.
 
 **R**: [Recess](#recess), [Recess Grid](#recess-grid)
 
-**S**: [SlidingBox](#slidingbox), [SlidingLid](#slidinglid)
+**S**: [SlidingBox](#slidingbox), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
 
@@ -41,6 +41,7 @@ An index of topics, with related functions, modules, and constants.
 
 ### Label
 
+- [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
 - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
 - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
 
@@ -79,6 +80,12 @@ An index of topics, with related functions, modules, and constants.
 - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
 - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
 - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+
+### SlipoverBox
+
+- [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
+- [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
+- [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
 
 ### TabbedBox
 
