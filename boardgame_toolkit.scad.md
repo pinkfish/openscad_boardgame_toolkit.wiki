@@ -1147,6 +1147,7 @@ do this with a difference after making this object.
 `height`             | height of the box (outside height)
 `wall_thickness`     | thickness of the walls (default 2)
 `lid_height`         | height of the lid (default 3)
+`floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
 
@@ -1416,6 +1417,7 @@ of the box to make for easier arithmatic.
 `tab_length`         | how long the tab is (default 10)
 `stackable`          | should we pull a piece out the bottom of the box to let this stack (default false)
 `lid_size_spacing`   | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
 
@@ -1451,6 +1453,7 @@ Makes a hex box with an inset lid, this is a useful combination box for 18xx sty
 `push_block_height`  | height of the push blocks
 `tile_width`         | the width of the files
 `lid_height`         | height of the lid (default 2)
+`floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
 
@@ -1487,6 +1490,7 @@ Makes the inside of the slip box, this will take a second lid that slides over t
 `foot`               | how big the foot should be around the bottom of the box (default 0)
 `size_spacing`       | amount of wiggle room to put into the model when making it (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `wall_height`        | height of the wall if not set (default height - wall_thickness*2 - size_spacing*2)
+`floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
 
@@ -1571,6 +1575,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `cap_height`         | height of the cap on the box (default 10)
 `lid_height`         | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
+`floor_thickness`    | thickness of the floor (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
