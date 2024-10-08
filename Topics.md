@@ -2,6 +2,8 @@
 
 An index of topics, with related functions, modules, and constants.
 
+**C**: [CapBox](#capbox), [CapLid](#caplid)
+
 **D**: [Dividers](#dividers)
 
 **G**: [Grid](#grid)
@@ -17,6 +19,15 @@ An index of topics, with related functions, modules, and constants.
 **S**: [SlidingBox](#slidingbox), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
+
+### CapBox
+
+- [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
+- [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
+
+### CapLid
+
+- [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
 
 ### Dividers
 

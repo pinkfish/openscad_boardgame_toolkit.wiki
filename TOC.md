@@ -67,6 +67,11 @@ Various modules to generate board game inserts.
     - [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
     - [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
     
+- [CapLid](boardgame_toolkit.scad#section-caplid)  
+    - [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
+    - [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
+    - [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
+    
 - [Dividers](boardgame_toolkit.scad#section-dividers)  
     - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
     - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod

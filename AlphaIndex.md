@@ -2,7 +2,12 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)
+[C](#c)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)
+
+## C
+
+- [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
+- [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
 
 ## H
 
@@ -31,6 +36,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
 - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
+- [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
 - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
