@@ -21,9 +21,19 @@ and using normal difference/union/intersection operations on them.
 ### Railways of the World
 
 * [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/railways_of_the_world.scad)
-* [Printables]()
+* [Printables](https://www.printables.com/model/1027566-railways-of-the-world-game-insert)
 
 ### Cascadero
 
 * [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/cascadero.scad)
+* [Printables](https://www.printables.com/model/1027375-cascadero-board-game-insert)
+
+### 1835
+
+* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/1835.scad)
 * [Printables]()
+
+### Canvas
+
+* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/canvas.scad)
+* [Printables](https://www.printables.com/model/1031545-canvas-insert-with-sliding-lid-boxes)

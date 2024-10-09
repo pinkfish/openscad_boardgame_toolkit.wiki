@@ -511,7 +511,7 @@ grid in the background to keep the label in plave.
 -------------------- | ------------
 `width`              | width of the label section
 `length`             | length of the label section
-`lid_height`         | height of the lid/label
+`lid_thickness`      | height of the lid/label
 `label`              | the text of the label
 `border`             | how wide the border is around the label (default 2)
 `offset`             | how far in from the sides the text should be (default 4)
@@ -526,7 +526,7 @@ grid in the background to keep the label in plave.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 80, lid_height = 2, label = "Australia");
+    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia");
 
 **Example 2:** 
 
@@ -535,7 +535,7 @@ grid in the background to keep the label in plave.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 80, lid_height = 2, label = "Australia", full_height = true);
+    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
 
 ---
 
@@ -549,7 +549,7 @@ Building blocks for making various kinds of lids and labels.
 
 **Usage:** 
 
-- LidMeshDense(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2, shape_edges =
+- LidMeshDense(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_thickness = 2, shape_edges =
 - 6);
 
 **Description:** 
@@ -562,7 +562,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 -------------------- | ------------
 `width`              | width of the mesh section
 `length`             | the length of the mesh section
-`lid_height`         | how high the lid is
+`lid_thickness`      | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `radius`             | the radius of the polygon to create
 `shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
@@ -576,7 +576,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
+    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
     = 6);
 
 **Example 2:** 
@@ -586,7 +586,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
+    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2, shape_edges
     = 3);
 
 ---
@@ -597,7 +597,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 
 **Usage:** 
 
-- LidMeshHex(width = 70, length = 50, lid_height = 3, boundary = 10, radius = 5, shape_thickness = 2);
+- LidMeshHex(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_thickness = 2);
 
 **Description:** 
 
@@ -609,7 +609,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 -------------------- | ------------
 `width`              | width of the mesh section
 `length`             | the length of the mesh section
-`lid_height`         | how high the lid is
+`lid_thickness`      | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `radius`             | the radius of the polygon to create
 `shape_thickness`    | how thick to generate the gaps between the hexes
@@ -621,7 +621,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshHex(width = 100, length = 50, lid_height = 3, boundary = 10, radius = 10, shape_thickness = 2);
+    LidMeshHex(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2);
 
 ---
 
@@ -643,7 +643,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 -------------------- | ------------
 `width`              | width of the mesh section
 `length`             | the length of the mesh section
-`lid_height`         | how high the lid is
+`lid_thickness`      | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `shape_width`        | the width to use between each shape.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default 1.0)
@@ -656,7 +656,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 50, length = 50, lid_height = 3, boundary = 5, shape_width = 10)
+    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, shape_width = 10)
        difference() {
          circle(r = 7);
          circle(r = 6);
@@ -680,7 +680,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = 10);
 
 **Example 2:** 
@@ -690,7 +690,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 70, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
 
 **Example 3:** 
@@ -700,7 +700,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 70, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
 
 **Example 4:** 
@@ -710,7 +710,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = 10);
 
 **Example 5:** 
@@ -720,7 +720,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
 
 **Example 6:** 
@@ -730,7 +730,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10, shape_type =
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
         SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = 10);
 
 **Example 7:** 
@@ -740,7 +740,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
 
 **Example 8:** 
@@ -750,7 +750,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
 
 **Example 9:** 
@@ -760,7 +760,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, aspect_ratio=1.25);
 
 **Example 10:** 
@@ -770,7 +770,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, aspect_ratio=1);
 
 **Example 11:** 
@@ -780,7 +780,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
 
 **Example 12:** 
@@ -790,7 +790,7 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_height = 2, boundary = 10, layout_width = 10,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_ROUNDED_SQUARE, shape_thickness = 2, shape_width = 11);
 
 ---
@@ -801,7 +801,7 @@ non-dense layouts.
 
 **Usage:** 
 
-- SlidingLidFingernail(radius = 10, lid_height = 3);
+- SlidingLidFingernail(radius = 10, lid_thickness = 3);
 
 **Description:** 
 
@@ -812,7 +812,7 @@ Creates a fingernail section for moving a sliding lid.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `radius`             | radius of the circle the gap is in
-`lid_height`         | height of the lid
+`lid_thickness`      | height of the lid
 `finger_gap`         | the space to make for a finger gap (default = 1.5)
 `sphere`             | the size of the sphere for the inset (default 12)
 `finger_length`      | the length of the finger section (default = 15)
@@ -846,7 +846,7 @@ Makes a lid tab, a single lid lab, to use for boxes.
 -------------------- | ------------
 `length`             | the length of the tab
 `height`             | the height of the tab
-`lid_height`         | the height of the lid (defaults to 2)
+`lid_thickness`      | the height of the lid (defaults to 2)
 `prism_width`        | the width of the prism (defaults to 0.75)
 `wall_thickness`     | the thickness of the walls (default 2)
 
@@ -857,7 +857,7 @@ Makes a lid tab, a single lid lab, to use for boxes.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidTab(length = 5, height = 10, lid_height = 2, prism_width = 0.75, wall_thickness = 2);
+    MakeLidTab(length = 5, height = 10, lid_thickness = 2, prism_width = 0.75, wall_thickness = 2);
 
 ---
 
@@ -867,7 +867,7 @@ Makes a lid tab, a single lid lab, to use for boxes.
 
 **Usage:** 
 
-- MakeTabs(50, 100, wall_thickness = 2, lid_height = 2);
+- MakeTabs(50, 100, wall_thickness = 2, lid_thickness = 2);
 
 **Description:** 
 
@@ -882,7 +882,7 @@ at each of the specified offsets to make the tabs.
 `box_width`          | width of the box (outside size)
 `box_length`         | length of the box (outside size)
 `wall_thickness`     | thickness of the walls to use (default = 2)
-`lid_height`         | the height of the lid (default = 2)
+`lid_thickness`      | the height of the lid (default = 2)
 `tab_length`         | how long the tab is (default = 10)
 `make_tab_width`     | make tabs on the width side (default false)
 `make_tab_length`    | make tabs on the length side (default true)
@@ -910,7 +910,7 @@ All the pieces for making sliding lids and different types of sliding lids/boxes
 
 **Usage:** 
 
-- SlidingLid(width=10, length=30, lid_height=3, wall_thickness = 2, lid_size_spacing = 0.2);
+- SlidingLid(width=10, length=30, lid_thickness=3, wall_thickness = 2, lid_size_spacing = 0.2);
 
 **Description:** 
 
@@ -925,7 +925,7 @@ to insert.
 -------------------- | ------------
 `width`              | the width of the box itself
 `length`             | the length of the box itself
-`lid_height`         | the height of the lid (defaults to 3)
+`lid_thickness`      | the height of the lid (defaults to 3)
 `wall_thickness`     | how wide the side walls are (defaults to 2)
 `lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)`
@@ -937,9 +937,9 @@ to insert.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlidingLid(width=100, length=100, lid_height=3, wall_thickness = 2)
+    SlidingLid(width=100, length=100, lid_thickness=3, wall_thickness = 2)
       translate([ 10, 10, 0 ])
-        LidMeshHex(width = 100, length = 100, lid_height = 3, boundary = 10, radius = 12);
+        LidMeshHex(width = 100, length = 100, lid_thickness = 3, boundary = 10, radius = 12);
 
 ---
 
@@ -949,7 +949,7 @@ to insert.
 
 **Usage:** 
 
-- SlidingBoxLidWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str
+- SlidingBoxLidWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30, text_str
 - = "Trains", label_rotated = false);
 
 **Description:** 
@@ -964,9 +964,9 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `width`              | width of the box (outside dimension)
 `length`             | length of the box (outside dimension)
 `text_width`         | width of the text section
-`text_length`        | length of the text section
+`text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_height`         | height of the lid (default 3)
+`lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -985,8 +985,8 @@ grid. The children to this as also pulled out of the lid so can be used to build
 
     include <boardgame_toolkit.scad>
     SlidingBoxLidWithLabel(
-        width = 100, length = 100, lid_height = 3, text_width = 60,
-        text_length = 30, text_str = "Trains", label_rotated = false);
+        width = 100, length = 100, lid_thickness = 3, text_width = 60,
+        text_height = 30, text_str = "Trains", label_rotated = false);
 
 ---
 
@@ -1017,7 +1017,7 @@ do this with a difference after making this object.
 `cols`               | number of cols to generate
 `height`             | height of the box itsdle (outside height)
 `push_block_height`  | height of the raised bit in the middle to make removing easier
-`lid_height`         | height of the lid (defaults to 3)
+`lid_thickness`      | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
 `spacing`            | spacing between the hexes
 
@@ -1052,7 +1052,7 @@ the hex row/col set.
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_height`         | height of the lid (defaults to 3)
+`lid_thickness`      | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
 `spacing`            | spacing between the hexes
 
@@ -1073,7 +1073,7 @@ the hex row/col set.
 
 **Usage:** 
 
-- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60, text_length
+- SlidingLidWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_thickness = 3, text_width = 60, text_height
 - = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
@@ -1089,13 +1089,13 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_height`         | height of the lid (defaults to 3)
+`lid_thickness`      | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
 `spacing`            | spacing between the hexes
 `text_width`         | width of the text section
-`text_length`        | length of the text section
+`text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_height`         | height of the lid (default 3)
+`lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -1115,8 +1115,8 @@ grid. The children to this as also pulled out of the lid so can be used to build
 
     include <boardgame_toolkit.scad>
     SlidingLidWithLabelForHexBox(
-        cols = 3, rows = 4, tile_width = 29, lid_height = 3, text_width = 60,
-        text_length = 30, text_str = "Trains", label_rotated = false);
+        cols = 3, rows = 4, tile_width = 29, lid_thickness = 3, text_width = 60,
+        text_height = 30, text_str = "Trains", label_rotated = false);
 
 ---
 
@@ -1146,7 +1146,7 @@ do this with a difference after making this object.
 `length`             | length of the box (outside length)
 `height`             | height of the box (outside height)
 `wall_thickness`     | thickness of the walls (default 2)
-`lid_height`         | height of the lid (default 3)
+`lid_thickness`      | height of the lid (default 3)
 `floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
@@ -1182,7 +1182,7 @@ top.
 -------------------- | ------------
 `width`              | the width of the box (outside width)
 `length`             | the length of the box (outside length)
-`lid_height`         | height of the lid (default 2)
+`lid_thickness`      | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far the side is inset from the edge of the box (default 1)
 `lid_size_spacing`   | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
@@ -1216,7 +1216,7 @@ Makes an inset lid with the tabes on the side.
 -------------------- | ------------
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
-`lid_height`         | height of the lid (default 2)
+`lid_thickness`      | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far to inset the lid (default 1)
 `lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
@@ -1243,7 +1243,7 @@ Makes an inset lid with the tabes on the side.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabel(width = 100, length = 100, lid_height = 3, text_width = 60, text_length = 30, text_str
+- InsetLidTabbedWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30, text_str
 - = "Trains", label_rotated = false);
 
 **Description:** 
@@ -1259,9 +1259,9 @@ build more complicated lids.
 `width`              | width of the box (outside dimension)
 `length`             | length of the box (outside dimension)
 `text_width`         | width of the text section
-`text_length`        | length of the text section
+`text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_height`         | height of the lid (default 3)
+`lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -1286,8 +1286,8 @@ build more complicated lids.
 
     include <boardgame_toolkit.scad>
     InsetLidTabbedWithLabel(
-        width = 100, length = 100, lid_height = 3, text_width = 60,
-        text_length = 30, text_str = "Trains", label_rotated = false);
+        width = 100, length = 100, lid_thickness = 3, text_width = 60,
+        text_height = 30, text_str = "Trains", label_rotated = false);
 
 ---
 
@@ -1311,7 +1311,7 @@ the hex row/col set.
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_height`         | height of the lid (defaults to 3)
+`lid_thickness`      | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
 `spacing`            | spacing between the hexes
 `tab_height`         | height of the tabs (default 6)
@@ -1338,8 +1338,8 @@ the hex row/col set.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_height = 3, text_width = 60,
-- text_length = 30, text_str = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_thickness = 3, text_width = 60,
+- text_height = 30, text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -1354,13 +1354,13 @@ used to build more complicated lids.
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_height`         | height of the lid (defaults to 3)
+`lid_thickness`      | height of the lid (defaults to 3)
 `wall_thickness`     | thickness of the walls (defaults to 2)
 `spacing`            | spacing between the hexes
 `text_width`         | width of the text section
-`text_length`        | length of the text section
+`text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_height`         | height of the lid (default 3)
+`lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -1380,8 +1380,8 @@ used to build more complicated lids.
 
     include <boardgame_toolkit.scad>
     InsetLidTabbedWithLabelForHexBox(
-        cols = 3, rows = 4, tile_width = 29, lid_height = 3, text_width = 60,
-        text_length = 30, text_str = "Trains", label_rotated = false);
+        cols = 3, rows = 4, tile_width = 29, lid_thickness = 3, text_width = 60,
+        text_height = 30, text_str = "Trains", label_rotated = false);
 
 ---
 
@@ -1408,7 +1408,7 @@ of the box to make for easier arithmatic.
 `length`             | length of the box (outside length)
 `height`             | height of the box (outside height)
 `wall_thickness`     | how thick the walls are (default 2)
-`lid_height`         | how hight the lid is (default 2)
+`lid_thickness`      | how hight the lid is (default 2)
 `tab_height`         | how heigh to make the tabs (default 6)
 `inset`              | how far to inset the lid (default 1)
 `make_tab_width`     | make the tabs on the width (default false)
@@ -1452,7 +1452,7 @@ Makes a hex box with an inset lid, this is a useful combination box for 18xx sty
 `height`             | height of the box (outside height)
 `push_block_height`  | height of the push blocks
 `tile_width`         | the width of the files
-`lid_height`         | height of the lid (default 2)
+`lid_thickness`      | height of the lid (default 2)
 `floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
@@ -1521,6 +1521,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `width`              | width of the lid (outside width)
 `length`             | of the lid (outside length)
 `height`             | height of the lid (outside height)
+`lid_thickness`      | how thick the lid is (default 2)
 `wall_thickness`     | how thick the walls are (default 2)
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
@@ -1540,7 +1541,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 
 **Topics:** [SlipoverBox](Topics#slipoverbox)
 
-**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_width = 50, text\\_length = 20, text\\_str = "Marmoset", shape\\_type =
+**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_width = 50, text\\_height = 20, text\\_str = "Marmoset", shape\\_type =
 
 
 **Example 1:** 
@@ -1550,7 +1551,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_length = 20, text_str = "Marmoset",
+    SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_height = 20, text_str = "Marmoset",
        shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
 
 ---
@@ -1573,7 +1574,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `length`             | inside width of the box
 `height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
-`lid_height`         | thickness of the lid (default 1)
+`lid_thickness`      | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
 `floor_thickness`    | thickness of the floor (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
@@ -1610,7 +1611,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `width`              | outside width of the box
 `length`             | inside width of the box
 `cap_height`         | height of the cap on the box (default 10)
-`lid_height`         | thickness of the lid (default 1)
+`lid_thickness`      | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
@@ -1632,7 +1633,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLidWithLabel(100, 50, text\\_width = 70, text\\_length = 20, text\\_str = "Frog");
+**Usage:** CapBoxLidWithLabel(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
 
 
 **Description:** 
@@ -1648,7 +1649,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `height`             | outside height of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
-`lid_height`         | thickness of the lid (default 1)
+`lid_thickness`      | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
@@ -1670,7 +1671,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, text_width = 70, text_length = 20, text_str = "Frog");
+    CapBoxLidWithLabel(100, 50, text_width = 70, text_height = 20, text_str = "Frog");
 
 ---
 
