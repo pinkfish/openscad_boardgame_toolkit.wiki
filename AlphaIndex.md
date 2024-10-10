@@ -33,6 +33,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
 - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
+- [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
 - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
@@ -69,6 +70,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) Const
 - [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
+- [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
 - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
 - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod

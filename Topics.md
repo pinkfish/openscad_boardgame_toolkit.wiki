@@ -16,7 +16,7 @@ An index of topics, with related functions, modules, and constants.
 
 **R**: [Recess](#recess), [Recess Grid](#recess-grid)
 
-**S**: [SlidingBox](#slidingbox), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
+**S**: [SlidingBox](#slidingbox), [SlidingCatch](#slidingcatch), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
 
@@ -82,6 +82,12 @@ An index of topics, with related functions, modules, and constants.
 - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
 - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
 - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+
+### SlidingCatch
+
+- [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
+- [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
+- [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
 
 ### SlidingLid
 

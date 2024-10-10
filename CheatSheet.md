@@ -34,8 +34,8 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 
 ### Section: Lid
 
-><code>[LidMeshDense](boardgame_toolkit.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2, shape\_edges =</code>  
-><code>6);</code>  
+><code>[LidMeshDense](boardgame_toolkit.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2,</code>  
+><code>shape\_edges = 6);</code>  
 
 ><code>[LidMeshHex](boardgame_toolkit.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
 
