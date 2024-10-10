@@ -16,7 +16,7 @@ An index of topics, with related functions, modules, and constants.
 
 **R**: [Recess](#recess), [Recess Grid](#recess-grid)
 
-**S**: [SlidingBox](#slidingbox), [SlidingCatch](#slidingcatch), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
+**S**: [Slicing](#slicing), [SlidingBox](#slidingbox), [SlidingCatch](#slidingcatch), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
 
@@ -72,6 +72,11 @@ An index of topics, with related functions, modules, and constants.
 ### Recess Grid
 
 - [`HexGridWithCutouts()`](boardgame_toolkit.scad#module-hexgridwithcutouts) Mod
+
+### Slicing
+
+- [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
+- [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
 
 ### SlidingBox
 

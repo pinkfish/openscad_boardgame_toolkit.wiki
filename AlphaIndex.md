@@ -44,6 +44,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
 - [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
 - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
+- [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
 - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
 - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
@@ -78,4 +79,5 @@ An index of Functions, Modules, and Constants by name.
 - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
 - [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
 - [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
+- [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
 

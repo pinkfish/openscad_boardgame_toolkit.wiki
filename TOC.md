@@ -85,4 +85,8 @@ Various modules to generate board game inserts.
 - [Curves](boardgame_toolkit.scad#section-curves)  
     - [`HilbertCurve()`](boardgame_toolkit.scad#module-hilbertcurve) Mod
     
+- [Slicing](boardgame_toolkit.scad#section-slicing)  
+    - [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
+    - [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
+    
 
