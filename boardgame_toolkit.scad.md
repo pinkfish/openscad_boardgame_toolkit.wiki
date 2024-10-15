@@ -37,6 +37,7 @@ To use, add the following lines to the beginning of your file:
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
     - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
+    - [`FingerHoleBase()`](#module-fingerholebase)
 
 4. [Section: Lid](#section-lid)
     - [`LidMeshDense()`](#module-lidmeshdense)
@@ -545,6 +546,48 @@ grid in the background to keep the label in plave.
 
     include <boardgame_toolkit.scad>
     MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
+
+---
+
+### Module: FingerHoleBase()
+
+**Usage:** FingerHoldBase(10, 20);
+
+
+**Description:** 
+
+Creates a hole in the floor of the box with a rounding over at the top to allow for picking up of cards
+and other things.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the hole
+`height`             | height of the wall
+`wall_thickness`     | this is used as an offset to move in from the wall by this amount to cut through it (default 2)
+`rounding_radius`    | rounding radius at the top of the hole (default 3)
+`orient`             | orintation of the hole, from BSOL2 (default UP)
+`spin`               | spin of the hole, from BSOL2 (default 0)
+`anchor`             | location to anchor everything (from BSOL2)
+
+**Example 1:** 
+
+<img align="left" alt="FingerHoleBase() Example 1" src="images/boardgame_toolkit/fingerholebase.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    FingerHoleBase(10, 20);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="FingerHoleBase() Example 2" src="images/boardgame_toolkit/fingerholebase_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    FingerHoleBase(10, 20, rounding_radius = 7);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -1143,9 +1186,7 @@ Makes a box with a sliding lid, this just creates the box itself with the cutout
 sliding lid pieces.  The children to this will be removed from inside the box and how to add
 in the cutouts.
 
-This will make
-sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
-do this with a difference after making this object.
+The children all start from the edge inside the wall width and up from the floor in the box.
 
 **Arguments:** 
 

@@ -2,12 +2,16 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[C](#c)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)
+[C](#c)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)
 
 ## C
 
 - [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
+
+## F
+
+- [`FingerHoleBase()`](boardgame_toolkit.scad#module-fingerholebase) Mod
 
 ## H
 

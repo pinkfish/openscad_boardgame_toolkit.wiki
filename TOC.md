@@ -35,6 +35,7 @@ Various modules to generate board game inserts.
     - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
     - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
+    - [`FingerHoleBase()`](boardgame_toolkit.scad#module-fingerholebase) Mod
     
 - [Lid](boardgame_toolkit.scad#section-lid)  
     - [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
