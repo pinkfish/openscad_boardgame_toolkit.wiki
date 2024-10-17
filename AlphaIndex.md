@@ -36,7 +36,11 @@ An index of Functions, Modules, and Constants by name.
 ## M
 
 - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
+- [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
+- [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
 - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
+- [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
+- [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
 - [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod

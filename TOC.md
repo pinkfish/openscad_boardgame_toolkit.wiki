@@ -78,6 +78,12 @@ Various modules to generate board game inserts.
     - [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
     - [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
     
+- [MagneticLid](boardgame_toolkit.scad#section-magneticlid)  
+    - [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
+    - [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
+    - [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
+    - [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
+    
 - [Dividers](boardgame_toolkit.scad#section-dividers)  
     - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
     - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod

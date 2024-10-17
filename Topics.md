@@ -12,6 +12,8 @@ An index of topics, with related functions, modules, and constants.
 
 **L**: [Label](#label)
 
+**M**: [MagneticLid](#magneticlid)
+
 **P**: [PatternFill](#patternfill)
 
 **R**: [Recess](#recess), [Recess Grid](#recess-grid)
@@ -56,6 +58,12 @@ An index of topics, with related functions, modules, and constants.
 - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
 - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
 
+### MagneticLid
+
+- [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
+- [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
+- [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
+
 ### PatternFill
 
 - [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
@@ -90,6 +98,7 @@ An index of topics, with related functions, modules, and constants.
 
 ### SlidingCatch
 
+- [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
 - [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
 - [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
