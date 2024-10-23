@@ -62,7 +62,10 @@ To use, add the following lines to the beginning of your file:
     - [`InsetLidTabbedWithLabel()`](#module-insetlidtabbedwithlabel)
     - [`InsetLidTabbedForHexBox()`](#module-insetlidtabbedforhexbox)
     - [`InsetLidTabbedWithLabelForHexBox()`](#module-insetlidtabbedwithlabelforhexbox)
-    - [`MakeBoxWithTabsInsetLid()`](#module-makeboxwithtabsinsetlid)
+    - [`MakeBoxWithInsetLidTabbed()`](#module-makeboxwithinsetlidtabbed)
+    - [`InsetLidRabbitClip()`](#module-insetlidrabbitclip)
+    - [`InsetLidRabbitWithLabel()`](#module-insetlidrabbitwithlabel)
+    - [`MakeBoxWithInsetLidRabbitClip()`](#module-makeboxwithinsetlidrabbitclip)
     - [`MakeHexBoxWithInsetTabbedLid()`](#module-makehexboxwithinsettabbedlid)
 
 7. [Section: SlipBox](#section-slipbox)
@@ -97,6 +100,13 @@ To use, add the following lines to the beginning of your file:
 13. [Section: Slicing](#section-slicing)
     - [`SplitBox()`](#module-splitbox)
     - [`MakePuzzleJoin()`](#module-makepuzzlejoin)
+
+14. [Section: Hinges](#section-hinges)
+    - [`HingeCone()`](#module-hingecone)
+    - [`HingeLine()`](#module-hingeline)
+    - [`HingeLineWithSpacingAndNum()`](#module-hingelinewithspacingandnum)
+    - [`InsetHinge()`](#module-insethinge)
+    - [`MakeBoxWithInsetHinge()`](#module-makeboxwithinsethinge)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -940,12 +950,10 @@ at each of the specified offsets to make the tabs.
 -------------------- | ------------
 `box_width`          | width of the box (outside size)
 `box_length`         | length of the box (outside size)
-`wall_thickness`     | thickness of the walls to use (default = 2)
 `lid_thickness`      | the height of the lid (default = 2)
 `tab_length`         | how long the tab is (default = 10)
 `make_tab_width`     | make tabs on the width side (default false)
 `make_tab_length`    | make tabs on the length side (default true)
-`prism_width`        | width of the prism to take from the side of the box (default 0.75)
 
 **Example 1:** 
 
@@ -1442,13 +1450,13 @@ used to build more complicated lids.
 
 ---
 
-### Module: MakeBoxWithTabsInsetLid()
+### Module: MakeBoxWithInsetLidTabbed()
 
 **Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
 
 **Usage:** 
 
-- MakeBoxWithTabsInsetLid(width = 30, length = 100, height = 20);
+- MakeBoxWithInsetLidTabbed(width = 30, length = 100, height = 20);
 
 **Description:** 
 
@@ -1478,12 +1486,159 @@ of the box to make for easier arithmatic.
 
 **Example 1:** 
 
-<img align="left" alt="MakeBoxWithTabsInsetLid() Example 1" src="images/boardgame_toolkit/makeboxwithtabsinsetlid.png" width="320" height="240">
+<img align="left" alt="MakeBoxWithInsetLidTabbed() Example 1" src="images/boardgame_toolkit/makeboxwithinsetlidtabbed.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithTabsInsetLid(width = 30, length = 100, height = 20);
+    MakeBoxWithInsetLidTabbed(width = 30, length = 100, height = 20);
+
+---
+
+### Module: InsetLidRabbitClip()
+
+**Topics:** [RabbitClipBox](Topics#rabbitclipbox)
+
+**Usage:** 
+
+- InsetLidRabbitClip(30, 100);
+
+**Description:** 
+
+Makes an inset lid with the tabes on the side.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside width)
+`length`             | length of the box (outside length)
+`lid_thickness`      | height of the lid (default 2)
+`wall_thickness`     | thickness of the walls (default 2)
+`inset`              | how far to inset the lid (default 1)
+`lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`make_rabbit_width`  | makes tabes on thr width (default false)
+`make_rabbit_length` | makes tabs on the length (default true)
+`rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
+`rabbit_width`       | width of the rabbit piece (crosswise direction) (default 7)
+`rabbit_lock`        | if the rabbit should habe a locking piece on it (default false)
+`rabbit_compression` | how much sideway give on the rabbit (default 0.1)
+`rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
+`rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
+`rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
+
+**Example 1:** 
+
+<img align="left" alt="InsetLidRabbitClip() Example 1" src="images/boardgame_toolkit/insetlidrabbitclip.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    InsetLidRabbitClip(30, 100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: InsetLidRabbitWithLabel()
+
+**Topics:** [RabbitClipBox](Topics#rabbitclipbox)
+
+**Usage:** 
+
+- InsetLidRabbitWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30, text_str
+- = "Trains", label_rotated = false);
+
+**Description:** 
+
+This is a composite method that joins together the other pieces to make a simple inset tabbed lid with
+a label and a hex grid. The children to this as also pulled out of the lid so can be used to
+build more complicated lids.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside dimension)
+`length`             | length of the box (outside dimension)
+`text_width`         | width of the text section
+`text_height`        | length of the text section
+`text_str`           | The string to write
+`lid_thickness`      | height of the lid (default 3)
+`lid_boundary`       | how much boundary should be around the pattern (default 10)
+`label_radius`       | radius of the rounded corner for the label section (default 12)
+`border`             | how wide the border strip on the label should be (default 2)
+`offset`             | how far inside the border the label should be (degault 4)
+`label_rotated`      | if the label should be rotated, default to false
+`make_rabbit_width`  | makes tabes on thr width (default false)
+`make_rabbit_length` | makes tabs on the length (default true)
+`rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
+`rabbit_width`       | width of the rabbit piece (crosswise direction) (default 7)
+`rabbit_lock`        | if the rabbit should habe a locking piece on it (default false)
+`rabbit_compression` | how much sideway give on the rabbit (default 0.1)
+`rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
+`rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
+`rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
+`layout_width`       | space in the grid for the layout (default 12)
+`shape_width`        | with of the shape in the grid (default 12)
+`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
+`shape_thickness`    | thickness of the shape in the mesh (default 2)
+
+**Example 1:** 
+
+<img align="left" alt="InsetLidRabbitWithLabel() Example 1" src="images/boardgame_toolkit/insetlidrabbitwithlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    InsetLidRabbitWithLabel(
+        width = 100, length = 100, lid_thickness = 3, text_width = 60,
+        text_height = 30, text_str = "Trains", label_rotated = false);
+
+---
+
+### Module: MakeBoxWithInsetLidRabbitClip()
+
+**Topics:** [RabbitClipBox](Topics#rabbitclipbox)
+
+**Usage:** 
+
+- MakeBoxWithInsetLidRabbitClip(width = 30, length = 100, height = 20);
+
+**Description:** 
+
+Makes a box with an inset lid.  Handles all the various pieces for making this with rabbit clips.
+The children are moved so 0,0,0 is the bottom inside of the box to make for easier arithmatic.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside width)
+`length`             | length of the box (outside length)
+`height`             | height of the box (outside height)
+`wall_thickness`     | how thick the walls are (default 2)
+`lid_thickness`      | how hight the lid is (default 2)
+`tab_height`         | how heigh to make the tabs (default 6)
+`inset`              | how far to inset the lid (default 1)
+`make_rabbit_width`  | makes tabes on thr width (default false)
+`make_rabbit_length` | makes tabs on the length (default true)
+`rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
+`rabbit_width`       | width of the rabbit piece (crosswise direction) (default 7)
+`rabbit_lock`        | if the rabbit should habe a locking piece on it (default false)
+`rabbit_compression` | how much sideway give on the rabbit (default 0.1)
+`rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
+`rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
+`rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
+`lid_size_spacing`   | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
+`floor_thickness`    | thickness of the floor (default 2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithInsetLidRabbitClip() Example 1" src="images/boardgame_toolkit/makeboxwithinsetlidrabbitclip.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithInsetLidRabbitClip(width = 30, length = 100, height = 20);
 
 ---
 
@@ -1673,7 +1828,6 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 
 **Example 1:** 
@@ -1711,7 +1865,6 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `label_radius`       | radius of the label corners (default 12)
 `border`             | border of the item (default 2)
@@ -1820,7 +1973,6 @@ Lid for a sliding catch with a label on top of it.
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `label_radius`       | radius of the label corners (default 12)
 `border`             | border of the item (default 2)
@@ -1989,7 +2141,6 @@ Lid for a sliding catch with a label on top of it.
 `wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `label_radius`       | radius of the label corners (default 12)
 `border`             | border of the item (default 2)
@@ -2318,6 +2469,163 @@ line using the puzzle piece shape.
 
     include <boardgame_toolkit.scad>
     MakePuzzleJoin(height = 20, width = 5, base = 10, stem = 5);
+
+<br clear="all" /><br/>
+
+---
+
+## Section: Hinges
+
+
+### Module: HingeCone()
+
+**Topics:** [Hinges](Topics#hinges)
+
+**Usage:** HingeCone(6, 0.5)
+
+
+**Description:** 
+
+Makes the hinge cone for use in hinges, this makes a 45 degree cone with an inner/outer that
+can be joined with other pieces to make a hinge.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`r`                  | radius of the cone
+`offset`             | how far inside the cone to leave space
+
+**Example 1:** 
+
+<img align="left" alt="HingeCone() Example 1" src="images/boardgame_toolkit/hingecone.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HingeCone(6, 0.5);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: HingeLine()
+
+**Topics:** [Hinges](Topics#hinges)
+
+**Description:** 
+
+Makes a hinge setup in a straight line, has pieces that stick out each side wide enough to hook onto
+edges within 0.5 of the side.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the line to hinge
+`diameter`           | diameter of the hinge itself
+`offset`             | how much of a space to leave on the conical holes for the hinge
+`spin`               | how much to rotate one of the legs (default 0)
+
+**Example 1:** 
+
+<img align="left" alt="HingeLine() Example 1" src="images/boardgame_toolkit/hingeline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HingeLine(length = 60, diameter = 6, offset = 0.5);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: HingeLineWithSpacingAndNum()
+
+**Topics:** [Hinges](Topics#hinges)
+
+**Description:** 
+
+Makes a hinge setup in a straight line, has pieces that stick out each side wide enough to hook onto
+edges within 0.5 of the side.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`num`                | number of hinge locations
+`spacing`            | spacing between hinge spots
+`diameter`           | diameter of the hinge itself
+`offset`             | how much of a space to leave on the conical holes for the hinge
+`spin`               | how much to rotate one of the legs (default 0)
+
+**Example 1:** 
+
+<img align="left" alt="HingeLineWithSpacingAndNum() Example 1" src="images/boardgame_toolkit/hingelinewithspacingandnum.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    HingeLineWithSpacingAndNum(num = 10, spacing = 6, diameter = 6, offset = 0.5);
+
+---
+
+### Module: InsetHinge()
+
+**Topics:** [Hinges](Topics#hinges)
+
+**Usage:** InsetHinge(100, 20, 6, 0.5);
+
+
+**Description:** 
+
+Create a hinge that works and moves in the middle.  Centers the pices back on the line with the
+middle being the length/2, width2/2 and the diameter/2, the legs stick down a little to make it
+easier to join onto other parts of the system.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the hinge (outside)
+`width`              | width of the middle pice (outside)
+`diameter`           | diameter of the round piece in the middle.
+`offset`             | how much to offset the middle sections, 0.5 is usually good for this
+
+**Example 1:** 
+
+<img align="left" alt="InsetHinge() Example 1" src="images/boardgame_toolkit/insethinge.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    InsetHinge(length = 100, width = 20, diameter = 6, offset = 0.5);
+
+---
+
+### Module: MakeBoxWithInsetHinge()
+
+**Topics:** [Hinges](Topics#hinges), [HingeBox](Topics#hingebox)
+
+**Usage:** MakeBoxAndLidWithInsetHinge(100, 50, 20);
+
+
+**Description:** 
+
+Makes a box with an inset hinge on the side, this is a print in place box with a hinge that will
+make lid hinge onto the top, it is the same height on both sides, child 1 is in the base, child 2
+is in the lid and child 3+ are lid pieces.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside with of the box
+`length`             | outside length of the box
+`height`             | outside height of the box
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithInsetHinge() Example 1" src="images/boardgame_toolkit/makeboxwithinsethinge.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeBoxAndLidWithInsetHinge(100, 50, 20);
 
 <br clear="all" /><br/>
 

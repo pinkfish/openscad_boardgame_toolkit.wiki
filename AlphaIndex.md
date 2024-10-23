@@ -17,10 +17,16 @@ An index of Functions, Modules, and Constants by name.
 
 - [`HexGridWithCutouts()`](boardgame_toolkit.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](boardgame_toolkit.scad#module-hilbertcurve) Mod
+- [`HingeCone()`](boardgame_toolkit.scad#module-hingecone) Mod
+- [`HingeLine()`](boardgame_toolkit.scad#module-hingeline) Mod
+- [`HingeLineWithSpacingAndNum()`](boardgame_toolkit.scad#module-hingelinewithspacingandnum) Mod
 
 ## I
 
+- [`InsetHinge()`](boardgame_toolkit.scad#module-insethinge) Mod
 - [`InsetLid()`](boardgame_toolkit.scad#module-insetlid) Mod
+- [`InsetLidRabbitClip()`](boardgame_toolkit.scad#module-insetlidrabbitclip) Mod
+- [`InsetLidRabbitWithLabel()`](boardgame_toolkit.scad#module-insetlidrabbitwithlabel) Mod
 - [`InsetLidTabbed()`](boardgame_toolkit.scad#module-insetlidtabbed) Mod
 - [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
@@ -39,12 +45,14 @@ An index of Functions, Modules, and Constants by name.
 - [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
 - [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
 - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
+- [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+- [`MakeBoxWithInsetLidRabbitClip()`](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip) Mod
+- [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
 - [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
 - [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
 - [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
-- [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
 - [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
 - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod

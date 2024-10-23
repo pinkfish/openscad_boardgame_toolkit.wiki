@@ -60,7 +60,10 @@ Various modules to generate board game inserts.
     - [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
     - [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
     - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-    - [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
+    - [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
+    - [`InsetLidRabbitClip()`](boardgame_toolkit.scad#module-insetlidrabbitclip) Mod
+    - [`InsetLidRabbitWithLabel()`](boardgame_toolkit.scad#module-insetlidrabbitwithlabel) Mod
+    - [`MakeBoxWithInsetLidRabbitClip()`](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip) Mod
     - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
     
 - [SlipBox](boardgame_toolkit.scad#section-slipbox)  
@@ -95,5 +98,12 @@ Various modules to generate board game inserts.
 - [Slicing](boardgame_toolkit.scad#section-slicing)  
     - [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
     - [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
+    
+- [Hinges](boardgame_toolkit.scad#section-hinges)  
+    - [`HingeCone()`](boardgame_toolkit.scad#module-hingecone) Mod
+    - [`HingeLine()`](boardgame_toolkit.scad#module-hingeline) Mod
+    - [`HingeLineWithSpacingAndNum()`](boardgame_toolkit.scad#module-hingelinewithspacingandnum) Mod
+    - [`InsetHinge()`](boardgame_toolkit.scad#module-insethinge) Mod
+    - [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
     
 

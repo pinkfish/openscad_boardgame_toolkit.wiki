@@ -79,7 +79,14 @@ Constants: [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggl
 ><code>[InsetLidTabbedWithLabelForHexBox](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_thickness = 3, text\_width = 60,</code>  
 ><code>text\_height = 30, text\_str = "Trains", label\_rotated = false);</code>  
 
-><code>[MakeBoxWithTabsInsetLid](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid)(width = 30, length = 100, height = 20);</code>  
+><code>[MakeBoxWithInsetLidTabbed](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed)(width = 30, length = 100, height = 20);</code>  
+
+><code>[InsetLidRabbitClip](boardgame_toolkit.scad#module-insetlidrabbitclip)(30, 100);</code>  
+
+><code>[InsetLidRabbitWithLabel](boardgame_toolkit.scad#module-insetlidrabbitwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
+><code>= "Trains", label\_rotated = false);</code>  
+
+><code>[MakeBoxWithInsetLidRabbitClip](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip)(width = 30, length = 100, height = 20);</code>  
 
 ><code>MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push\_block\_height = 1, tile\_width =</code>  
 ><code>29);</code>  

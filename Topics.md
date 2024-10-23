@@ -8,7 +8,7 @@ An index of topics, with related functions, modules, and constants.
 
 **G**: [Grid](#grid)
 
-**H**: [Hex](#hex)
+**H**: [Hex](#hex), [HingeBox](#hingebox), [Hinges](#hinges)
 
 **L**: [Label](#label)
 
@@ -16,7 +16,7 @@ An index of topics, with related functions, modules, and constants.
 
 **P**: [PatternFill](#patternfill)
 
-**R**: [Recess](#recess), [Recess Grid](#recess-grid)
+**R**: [RabbitClipBox](#rabbitclipbox), [Recess](#recess), [Recess Grid](#recess-grid)
 
 **S**: [Slicing](#slicing), [SlidingBox](#slidingbox), [SlidingCatch](#slidingcatch), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
@@ -52,6 +52,18 @@ An index of topics, with related functions, modules, and constants.
 - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
 - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
 
+### HingeBox
+
+- [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+
+### Hinges
+
+- [`HingeCone()`](boardgame_toolkit.scad#module-hingecone) Mod
+- [`HingeLine()`](boardgame_toolkit.scad#module-hingeline) Mod
+- [`HingeLineWithSpacingAndNum()`](boardgame_toolkit.scad#module-hingelinewithspacingandnum) Mod
+- [`InsetHinge()`](boardgame_toolkit.scad#module-insethinge) Mod
+- [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+
 ### Label
 
 - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
@@ -69,6 +81,12 @@ An index of topics, with related functions, modules, and constants.
 - [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+
+### RabbitClipBox
+
+- [`InsetLidRabbitClip()`](boardgame_toolkit.scad#module-insetlidrabbitclip) Mod
+- [`InsetLidRabbitWithLabel()`](boardgame_toolkit.scad#module-insetlidrabbitwithlabel) Mod
+- [`MakeBoxWithInsetLidRabbitClip()`](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip) Mod
 
 ### Recess
 
@@ -125,7 +143,7 @@ An index of topics, with related functions, modules, and constants.
 - [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
+- [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
 - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
 - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
 - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
@@ -136,7 +154,7 @@ An index of topics, with related functions, modules, and constants.
 - [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeBoxWithTabsInsetLid()`](boardgame_toolkit.scad#module-makeboxwithtabsinsetlid) Mod
+- [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
 - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
 - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
 - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
