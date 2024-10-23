@@ -100,7 +100,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 
     include <boardgame_toolkit.scad>
     SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_height = 20, text_str = "Marmoset",
-       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
+       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14, label_rotated = true);
 
 ---
 
