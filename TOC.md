@@ -23,6 +23,13 @@ Slipover box pieces for the slipover boxes.
 
 - [base\_bgtk.scad](#3-base_bgtkscad) ([docs](base_bgtk.scad))
 Basic pieces of the board game insert system.
+- [components.scad](#4-componentsscad) ([docs](components.scad))
+Various modules to generate board game inserts.
+
+**Dividers:** 
+
+- [dividers.scad](#5-dividersscad) ([docs](dividers.scad))
+Divider pieces for the dividers.
 
 **Basic:** 
 
@@ -40,10 +47,6 @@ Pieces for slicing a model into sections to print on smaller print areas.
 
 - [boardgame\_toolkit.scad](#1-boardgame_toolkitscad) ([docs](boardgame_toolkit.scad))
 Various modules to generate board game inserts.
-- [components.scad](#4-componentsscad) ([docs](components.scad))
-Various modules to generate board game inserts.
-- [dividers.scad](#5-dividersscad) ([docs](dividers.scad))
-Divider pieces for the dividers.
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
 

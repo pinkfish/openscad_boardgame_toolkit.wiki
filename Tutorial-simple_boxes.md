@@ -15,6 +15,7 @@
     - [Slipover box](#slipover-box)
     - [Sliding Catch box](#sliding-catch-box)
     - [Magnetic box](#magnetic-box)
+    - [Rabbit Clip box](#rabbit-clip-box)
 
 
 ## Sliding boxes
@@ -351,3 +352,26 @@ MakeBoxWithMagneticLid(width = canvas_piece_box_width, length = canvas_piece_box
 }
 ```
 ![Figure 11](images/tutorials/simple_boxes_11.png)
+
+### Rabbit Clip box
+
+
+Make a lid and base for a rabbit clip box.
+
+```openscad
+include <boardgame_toolkit.scad>
+
+canvas_piece_box_width = 41;
+canvas_piece_box_length = 73;
+canvas_piece_box_height = 29;
+wall_thickness = 3;
+
+
+MakeBoxWithInsetLidRabbitClip(width = canvas_piece_box_width, length = canvas_piece_box_length,
+                    height = canvas_piece_box_height, wall_thickness = wall_thickness, lid_thickness = 2) {
+    RoundedBoxAllSides(width = canvas_piece_box_width - wall_thickness * 2,
+                        length = canvas_piece_box_length - wall_thickness * 2, height = canvas_piece_box_height,
+                        radius = 5);
+}
+```
+![Figure 12](images/tutorials/simple_boxes_12.png)

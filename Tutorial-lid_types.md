@@ -62,7 +62,7 @@ SlidingBoxLidWithLabel(
 ```
 ![Figure 5](images/tutorials/lid_types_5.png)
 
-### Capped box lid with label
+## Capped box lid with label
 
 
 Make a lid and base for a capped box.
@@ -86,7 +86,7 @@ MakeLid("Red");
 ```
 ![Figure 6](images/tutorials/lid_types_6.png)
 
-### Slipover box lid with label
+## Slipover box lid with label
 
 Make a lid and base for a slipover box.
 
@@ -111,7 +111,7 @@ MakeLid("Red");
 ![Figure 7](images/tutorials/lid_types_7.png)
 
 
-### Magnetic box lid with label
+## Magnetic box lid with label
 
 
 Make a lid with label with a magnetic lid.
@@ -135,7 +135,7 @@ MakeLid("Red");
 ```
 ![Figure 8](images/tutorials/lid_types_8.png)
 
-### Sliding catch box lid with label
+## Sliding catch box lid with label
 
 
 Make a lid with label with a sliding catch lid.
@@ -158,3 +158,28 @@ module MakeLid(str)
 MakeLid("Red");
 ```
 ![Figure 9](images/tutorials/lid_types_9.png)
+
+### Rabbit Clip lid
+
+
+Make a lid and base for a rabbit clip box.
+
+```openscad
+include <boardgame_toolkit.scad>
+
+canvas_piece_box_width = 41;
+canvas_piece_box_length = 73;
+canvas_piece_box_height = 29;
+wall_thickness = 3;
+
+
+module MakeLid(str)
+{
+    InsetLidRabbitWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length,
+                        text_width = len(str) * 10 + 5, text_height = 15, text_str = str, 
+                        label_rotated = true, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
+                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+}
+MakeLid("Red");
+```
+![Figure 10](images/tutorials/lid_types_10.png)
