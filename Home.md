@@ -11,25 +11,25 @@ and using normal difference/union/intersection operations on them.
 
 ### Boxes
 
-[cap_box.scad](cap_box.scad)
-[hinge_box.scad](hinge_box.scad)
-[inset_box.scad](inset_box.scad)
-[magnetic_box.scad](magnetic_box.scad)
-[sliding_box.scad](sliding_box.scad)
-[sliding_catch_box.scad](sliding_box.scad)
-[slipover_box.scad](sliding_box.scad)
+* [cap_box.scad](cap_box.scad)
+* [hinge_box.scad](hinge_box.scad)
+* [inset_box.scad](inset_box.scad)
+* [magnetic_box.scad](magnetic_box.scad)
+* [sliding_box.scad](sliding_box.scad)
+* [sliding_catch_box.scad](sliding_box.scad)
+* [slipover_box.scad](sliding_box.scad)
 
 ### Dividers
 
-[dividers.scad](dividers.scad)
+* [dividers.scad](dividers.scad)
 
 ### Building Blocks
 
-[base_bgtk.scad](base_bgtk.scad)
-[components.scad](components.scad)
-[labels.scad](labels.scad)
-[lids_base.scad](lids_base.scad)
-[slicing.scad](slicing.scad)
+* [base_bgtk.scad](base_bgtk.scad)
+* [components.scad](components.scad)
+* [labels.scad](labels.scad)
+* [lids_base.scad](lids_base.scad)
+* [slicing.scad](slicing.scad) - divides a model up into sections and applies a join for it.
 
 ## Tutorials
 
