@@ -25,18 +25,15 @@ Slipover box pieces for the slipover boxes.
 Basic pieces of the board game insert system.
 - [components.scad](#4-componentsscad) ([docs](components.scad))
 Various modules to generate board game inserts.
+- [labels.scad](#8-labelsscad) ([docs](labels.scad))
+Shared label pieces.
+- [lids\_base.scad](#9-lids_basescad) ([docs](lids_base.scad))
+Shared lid pieces for making lids.
 
 **Dividers:** 
 
 - [dividers.scad](#5-dividersscad) ([docs](dividers.scad))
 Divider pieces for the dividers.
-
-**Basic:** 
-
-- [labels.scad](#8-labelsscad) ([docs](labels.scad))
-Shared label pieces.
-- [lids\_base.scad](#9-lids_basescad) ([docs](lids_base.scad))
-Shared lid pieces for making lids.
 
 **Slicing:** 
 

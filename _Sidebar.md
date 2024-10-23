@@ -22,15 +22,12 @@
 
 - [base\_bgtk.scad](base_bgtk.scad)
 - [components.scad](components.scad)
+- [labels.scad](labels.scad)
+- [lids\_base.scad](lids_base.scad)
 
 **Dividers:** 
 
 - [dividers.scad](dividers.scad)
-
-**Basic:** 
-
-- [labels.scad](labels.scad)
-- [lids\_base.scad](lids_base.scad)
 
 **Slicing:** 
 
