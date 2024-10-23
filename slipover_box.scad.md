@@ -1,0 +1,106 @@
+# LibFile: slipover\_box.scad
+
+This file has all the modules needed to generate a slipover box.
+
+To use, add the following lines to the beginning of your file:
+
+    include <boardgame_toolkit.scad>
+
+## File Contents
+
+1. [Section: SlipBox](#section-slipbox)
+    - [`MakeBoxWithSlipoverLid()`](#module-makeboxwithslipoverlid)
+    - [`SlipoverBoxLid()`](#module-slipoverboxlid)
+    - [`SlipoverLidWithLabel()`](#module-slipoverlidwithlabel)
+
+
+## Section: SlipBox
+
+
+### Module: MakeBoxWithSlipoverLid()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** MakeBoxWithSlipoverLid(100, 50, 10);
+
+
+**Description:** 
+
+Makes the inside of the slip box, this will take a second lid that slides over the outside of the box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`height`             | outside height of the box
+`wall_thickness`     | thickness of the walls (default 2)
+`foot`               | how big the foot should be around the bottom of the box (default 0)
+`size_spacing`       | amount of wiggle room to put into the model when making it (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`wall_height`        | height of the wall if not set (default height - wall_thickness*2 - size_spacing*2)
+`floor_thickness`    | thickness of the floor (default 2)
+
+**Example 1:** 
+
+<img align="left" alt="MakeBoxWithSlipoverLid() Example 1" src="images/slipover_box/makeboxwithslipoverlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlipoverLid(100, 50, 10);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SlipoverBoxLid()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** SlipBoxLid(100, 50, 10);
+
+
+**Description:** 
+
+Make a box with a slip lid, a lid that slips over the outside of a box.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the lid (outside width)
+`length`             | of the lid (outside length)
+`height`             | height of the lid (outside height)
+`lid_thickness`      | how thick the lid is (default 2)
+`wall_thickness`     | how thick the walls are (default 2)
+`size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`foot`               | size of the foot on the box.
+
+**Example 1:** 
+
+<img align="left" alt="SlipoverBoxLid() Example 1" src="images/slipover_box/slipoverboxlid.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SlipoverBoxLid(100, 50, 10);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SlipoverLidWithLabel()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_width = 50, text\\_height = 20, text\\_str = "Marmoset", shape\\_type =
+
+
+**Example 1:** 
+
+<img align="left" alt="SlipoverLidWithLabel() Example 1" src="images/slipover_box/slipoverlidwithlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_height = 20, text_str = "Marmoset",
+       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
+
+---
+

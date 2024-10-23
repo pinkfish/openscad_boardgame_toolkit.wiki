@@ -24,138 +24,138 @@ An index of topics, with related functions, modules, and constants.
 
 ### CapBox
 
-- [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
-- [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
+- [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
+- [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 
 ### CapLid
 
-- [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
+- [`MakeCapLidBox()`](cap_box.scad#module-makecaplidbox) Mod
 
 ### Dividers
 
-- [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
-- [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
-- [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
+- [`MakeDivider()`](dividers.scad#module-makedivider) Mod
+- [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
+- [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
 
 ### Grid
 
-- [`RegularPolygonGrid()`](boardgame_toolkit.scad#module-regularpolygongrid) Mod
-- [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
-- [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
+- [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
+- [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
+- [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
 
 ### Hex
 
-- [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
-- [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
-- [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
+- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
+- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
+- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
+- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 
 ### HingeBox
 
-- [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+- [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 
 ### Hinges
 
-- [`HingeCone()`](boardgame_toolkit.scad#module-hingecone) Mod
-- [`HingeLine()`](boardgame_toolkit.scad#module-hingeline) Mod
-- [`HingeLineWithSpacingAndNum()`](boardgame_toolkit.scad#module-hingelinewithspacingandnum) Mod
-- [`InsetHinge()`](boardgame_toolkit.scad#module-insethinge) Mod
-- [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+- [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
+- [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
+- [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
+- [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
+- [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 
 ### Label
 
-- [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
-- [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
-- [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
+- [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+- [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
+- [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
 
 ### MagneticLid
 
-- [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
-- [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
-- [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
+- [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
+- [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
+- [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
 
 ### PatternFill
 
-- [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
-- [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
-- [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
+- [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
+- [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
+- [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
 
 ### RabbitClipBox
 
-- [`InsetLidRabbitClip()`](boardgame_toolkit.scad#module-insetlidrabbitclip) Mod
-- [`InsetLidRabbitWithLabel()`](boardgame_toolkit.scad#module-insetlidrabbitwithlabel) Mod
-- [`MakeBoxWithInsetLidRabbitClip()`](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip) Mod
+- [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
+- [`InsetLidRabbitWithLabel()`](inset_box.scad#module-insetlidrabbitwithlabel) Mod
+- [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
 
 ### Recess
 
-- [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
-- [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
-- [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
-- [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
+- [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
+- [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
+- [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
+- [`RoundedBoxOnLength()`](components.scad#module-roundedboxonlength) Mod
 
 ### Recess Grid
 
-- [`HexGridWithCutouts()`](boardgame_toolkit.scad#module-hexgridwithcutouts) Mod
+- [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 
 ### Slicing
 
-- [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
-- [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
+- [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
+- [`SplitBox()`](slicing.scad#module-splitbox) Mod
 
 ### SlidingBox
 
-- [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
-- [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
-- [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
-- [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
-- [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
-- [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+- [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
+- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
+- [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
+- [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
+- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
+- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 
 ### SlidingCatch
 
-- [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
-- [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
-- [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
-- [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
+- [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
+- [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
+- [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
+- [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
 
 ### SlidingLid
 
-- [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
-- [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
-- [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
-- [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
-- [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
+- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
+- [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
+- [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
+- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
+- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 
 ### SlipoverBox
 
-- [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
-- [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
-- [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
+- [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
+- [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
+- [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
 
 ### TabbedBox
 
-- [`InsetLid()`](boardgame_toolkit.scad#module-insetlid) Mod
-- [`InsetLidTabbed()`](boardgame_toolkit.scad#module-insetlidtabbed) Mod
-- [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
-- [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
-- [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
-- [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
+- [`InsetLid()`](inset_box.scad#module-insetlid) Mod
+- [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
+- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
+- [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
+- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
+- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
+- [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
+- [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 
 ### TabbedLid
 
-- [`InsetLidTabbed()`](boardgame_toolkit.scad#module-insetlidtabbed) Mod
-- [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
-- [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
-- [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
-- [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
+- [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
+- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
+- [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
+- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
+- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
+- [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
+- [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 

@@ -1,0 +1,115 @@
+# LibFile: base\_bgtk.scad
+
+This file has all the modules needed to generate varioius inserts
+for board games.  It makes the generation of the inserts simpler by
+creating a number of useful base modules for making boxes and lids
+of various types specific to board game inserts.  Specifically it
+makes tabbed lids and sliding lids easily.
+
+To use, add the following lines to the beginning of your file:
+
+    include <boardgame_toolkit.scad>
+
+## File Contents
+
+- [`m_piece_wiggle_room`](#constant-m_piece_wiggle_room)
+- [`SHAPE_TYPE_DENSE_HEX`](#constant-shape_type_dense_hex)
+- [`SHAPE_TYPE_DENSE_TRIANGLE`](#constant-shape_type_dense_triangle)
+- [`SHAPE_TYPE_CIRCLE`](#constant-shape_type_circle)
+- [`SHAPE_TYPE_HEX`](#constant-shape_type_hex)
+- [`SHAPE_TYPE_OCTOGON`](#constant-shape_type_octogon)
+- [`SHAPE_TYPE_TRIANGLE`](#constant-shape_type_triangle)
+- [`SHAPE_TYPE_NONE`](#constant-shape_type_none)
+- [`SHAPE_TYPE_SQUARE`](#constant-shape_type_square)
+- [`SHAPE_TYPE_ROUNDED_SQUARE`](#constant-shape_type_rounded_square)
+- [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
+
+
+### Constant: m\_piece\_wiggle\_room
+
+**Description:** 
+
+How many mm to use as gaps for when things join.
+
+---
+
+### Constant: SHAPE\_TYPE\_DENSE\_HEX
+
+**Description:** 
+
+Creates a shape with a dense hexes, so they overlap.
+
+---
+
+### Constant: SHAPE\_TYPE\_DENSE\_TRIANGLE
+
+**Description:** 
+
+Creates a shape with a dense triangles, so they overlap.
+
+---
+
+### Constant: SHAPE\_TYPE\_CIRCLE
+
+**Description:** 
+
+Creates a shape with a circles.
+
+---
+
+### Constant: SHAPE\_TYPE\_HEX
+
+**Description:** 
+
+Creates a shape with a hexes.
+
+---
+
+### Constant: SHAPE\_TYPE\_OCTOGON
+
+**Description:** 
+
+Creates a shape with a octogons.
+
+---
+
+### Constant: SHAPE\_TYPE\_TRIANGLE
+
+**Description:** 
+
+Creates a shape with a triangle.
+
+---
+
+### Constant: SHAPE\_TYPE\_NONE
+
+**Description:** 
+
+Empty shape, no space filling.
+
+---
+
+### Constant: SHAPE\_TYPE\_SQUARE
+
+**Description:** 
+
+Layout a nice set of squares.
+
+---
+
+### Constant: SHAPE\_TYPE\_ROUNDED\_SQUARE
+
+**Description:** 
+
+Layout a nice set of rounded squares.
+
+---
+
+### Constant: SHAPE\_TYPE\_HILBERT
+
+**Description:** 
+
+Layout a nice hilbert curve.
+
+---
+

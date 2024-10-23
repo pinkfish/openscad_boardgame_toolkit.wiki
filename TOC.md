@@ -2,108 +2,198 @@
 
 ## List of Files
 
+**Boxes:** 
+
+- [cap\_box.scad](#2-cap_boxscad) ([docs](cap_box.scad))
+Cap box pieces for the cap boxes.
+- [hinge\_box.scad](#6-hinge_boxscad) ([docs](hinge_box.scad))
+Hinge box pieces for the hinge boxes.
+- [inset\_box.scad](#7-inset_boxscad) ([docs](inset_box.scad))
+Various modules to generate board game inserts.
+- [magnetic\_box.scad](#10-magnetic_boxscad) ([docs](magnetic_box.scad))
+Magnetic box pieces for the magnetic boxes.
+- [sliding\_box.scad](#12-sliding_boxscad) ([docs](sliding_box.scad))
+Sliding box pieces for the sliding boxes.
+- [sliding\_catch\_box.scad](#13-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
+Sliding catch box pieces for the sliding catch boxes.
+- [slipover\_box.scad](#14-slipover_boxscad) ([docs](slipover_box.scad))
+Slipover box pieces for the slipover boxes.
+
+**Basics:** 
+
+- [base\_bgtk.scad](#3-base_bgtkscad) ([docs](base_bgtk.scad))
+Basic pieces of the board game insert system.
+
+**Basic:** 
+
+- [labels.scad](#8-labelsscad) ([docs](labels.scad))
+Shared label pieces.
+- [lids\_base.scad](#9-lids_basescad) ([docs](lids_base.scad))
+Shared lid pieces for making lids.
+
+**Slicing:** 
+
+- [slicing.scad](#11-slicingscad) ([docs](slicing.scad))
+Pieces for slicing a model into sections to print on smaller print areas.
+
 **Miscellaneous:** 
 
 - [boardgame\_toolkit.scad](#1-boardgame_toolkitscad) ([docs](boardgame_toolkit.scad))
 Various modules to generate board game inserts.
+- [components.scad](#4-componentsscad) ([docs](components.scad))
+Various modules to generate board game inserts.
+- [dividers.scad](#5-dividersscad) ([docs](dividers.scad))
+Divider pieces for the dividers.
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
 
 Various modules to generate board game inserts.  
-    - [`m_piece_wiggle_room`](boardgame_toolkit.scad#constant-m_piece_wiggle_room) Const
-    - [`SHAPE_TYPE_DENSE_HEX`](boardgame_toolkit.scad#constant-shape_type_dense_hex) Const
-    - [`SHAPE_TYPE_DENSE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_dense_triangle) Const
-    - [`SHAPE_TYPE_CIRCLE`](boardgame_toolkit.scad#constant-shape_type_circle) Const
-    - [`SHAPE_TYPE_HEX`](boardgame_toolkit.scad#constant-shape_type_hex) Const
-    - [`SHAPE_TYPE_OCTOGON`](boardgame_toolkit.scad#constant-shape_type_octogon) Const
-    - [`SHAPE_TYPE_TRIANGLE`](boardgame_toolkit.scad#constant-shape_type_triangle) Const
-    - [`SHAPE_TYPE_NONE`](boardgame_toolkit.scad#constant-shape_type_none) Const
-    - [`SHAPE_TYPE_SQUARE`](boardgame_toolkit.scad#constant-shape_type_square) Const
-    - [`SHAPE_TYPE_ROUNDED_SQUARE`](boardgame_toolkit.scad#constant-shape_type_rounded_square) Const
-    - [`SHAPE_TYPE_HILBERT`](boardgame_toolkit.scad#constant-shape_type_hilbert) Const
+
+## 2. [cap\_box.scad](cap_box.scad)
+
+Cap box pieces for the cap boxes.  
+- [CapLid](cap_box.scad#section-caplid)  
+    - [`MakeCapLidBox()`](cap_box.scad#module-makecaplidbox) Mod
+    - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
+    - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
     
-- [Components](boardgame_toolkit.scad#section-components)  
-    - [`RoundedBoxOnLength()`](boardgame_toolkit.scad#module-roundedboxonlength) Mod
-    - [`RoundedBoxAllSides()`](boardgame_toolkit.scad#module-roundedboxallsides) Mod
-    - [`RoundedBoxGrid()`](boardgame_toolkit.scad#module-roundedboxgrid) Mod
-    - [`RegularPolygon()`](boardgame_toolkit.scad#module-regularpolygon) Mod
-    - [`RegularPolygonGrid()`](boardgame_toolkit.scad#module-regularpolygongrid) Mod
-    - [`RegularPolygonGridDense()`](boardgame_toolkit.scad#module-regularpolygongriddense) Mod
-    - [`HexGridWithCutouts()`](boardgame_toolkit.scad#module-hexgridwithcutouts) Mod
+
+## 3. [base\_bgtk.scad](base_bgtk.scad)
+
+Basic pieces of the board game insert system.  
+    - [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) Const
+    - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
+    - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
+    - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
+    - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
+    - [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) Const
+    - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
+    - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
+    - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
+    - [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
+    - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
     
-- [Labels](boardgame_toolkit.scad#section-labels)  
-    - [`MakeStripedGrid()`](boardgame_toolkit.scad#module-makestripedgrid) Mod
-    - [`Make3dStripedGrid()`](boardgame_toolkit.scad#module-make3dstripedgrid) Mod
-    - [`MakeStripedLidLabel()`](boardgame_toolkit.scad#module-makestripedlidlabel) Mod
-    - [`FingerHoleBase()`](boardgame_toolkit.scad#module-fingerholebase) Mod
+
+## 4. [components.scad](components.scad)
+
+Various modules to generate board game inserts.  
+- [Components](components.scad#section-components)  
+    - [`RoundedBoxOnLength()`](components.scad#module-roundedboxonlength) Mod
+    - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
+    - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
+    - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
+    - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
+    - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
+    - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
     
-- [Lid](boardgame_toolkit.scad#section-lid)  
-    - [`LidMeshDense()`](boardgame_toolkit.scad#module-lidmeshdense) Mod
-    - [`LidMeshHex()`](boardgame_toolkit.scad#module-lidmeshhex) Mod
-    - [`LidMeshRepeating()`](boardgame_toolkit.scad#module-lidmeshrepeating) Mod
-    - [`LidMeshBasic()`](boardgame_toolkit.scad#module-lidmeshbasic) Mod
-    - [`SlidingLidFingernail()`](boardgame_toolkit.scad#module-slidinglidfingernail) Mod
-    - [`MakeLidTab()`](boardgame_toolkit.scad#module-makelidtab) Mod
-    - [`MakeTabs()`](boardgame_toolkit.scad#module-maketabs) Mod
+- [Curves](components.scad#section-curves)  
+    - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
     
-- [SlidingBox](boardgame_toolkit.scad#section-slidingbox)  
-    - [`SlidingLid()`](boardgame_toolkit.scad#module-slidinglid) Mod
-    - [`SlidingBoxLidWithLabel`](boardgame_toolkit.scad#module-slidingboxlidwithlabel) Mod
-    - [`MakeHexBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makehexboxwithslidinglid) Mod
-    - [`SlidingLidForHexBox()`](boardgame_toolkit.scad#module-slidinglidforhexbox) Mod
-    - [`SlidingLidWithLabelForHexBox()`](boardgame_toolkit.scad#module-slidinglidwithlabelforhexbox) Mod
-    - [`MakeBoxWithSlidingLid()`](boardgame_toolkit.scad#module-makeboxwithslidinglid) Mod
+
+## 5. [dividers.scad](dividers.scad)
+
+Divider pieces for the dividers.  
+- [Dividers](dividers.scad#section-dividers)  
+    - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
+    - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
+    - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
     
-- [TabbedBox](boardgame_toolkit.scad#section-tabbedbox)  
-    - [`InsetLid()`](boardgame_toolkit.scad#module-insetlid) Mod
-    - [`InsetLidTabbed()`](boardgame_toolkit.scad#module-insetlidtabbed) Mod
-    - [`InsetLidTabbedWithLabel()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabel) Mod
-    - [`InsetLidTabbedForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedforhexbox) Mod
-    - [`InsetLidTabbedWithLabelForHexBox()`](boardgame_toolkit.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-    - [`MakeBoxWithInsetLidTabbed()`](boardgame_toolkit.scad#module-makeboxwithinsetlidtabbed) Mod
-    - [`InsetLidRabbitClip()`](boardgame_toolkit.scad#module-insetlidrabbitclip) Mod
-    - [`InsetLidRabbitWithLabel()`](boardgame_toolkit.scad#module-insetlidrabbitwithlabel) Mod
-    - [`MakeBoxWithInsetLidRabbitClip()`](boardgame_toolkit.scad#module-makeboxwithinsetlidrabbitclip) Mod
-    - [`MakeHexBoxWithInsetTabbedLid()`](boardgame_toolkit.scad#module-makehexboxwithinsettabbedlid) Mod
+
+## 6. [hinge\_box.scad](hinge_box.scad)
+
+Hinge box pieces for the hinge boxes.  
+- [Hinges](hinge_box.scad#section-hinges)  
+    - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
+    - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
+    - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
+    - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
+    - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
     
-- [SlipBox](boardgame_toolkit.scad#section-slipbox)  
-    - [`MakeBoxWithSlipoverLid()`](boardgame_toolkit.scad#module-makeboxwithslipoverlid) Mod
-    - [`SlipoverBoxLid()`](boardgame_toolkit.scad#module-slipoverboxlid) Mod
-    - [`SlipoverLidWithLabel()`](boardgame_toolkit.scad#module-slipoverlidwithlabel) Mod
+
+## 7. [inset\_box.scad](inset_box.scad)
+
+Various modules to generate board game inserts.  
+- [TabbedBox](inset_box.scad#section-tabbedbox)  
+    - [`InsetLid()`](inset_box.scad#module-insetlid) Mod
+    - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
+    - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
+    - [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
+    - [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+    - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
+    - [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
+    - [`InsetLidRabbitWithLabel()`](inset_box.scad#module-insetlidrabbitwithlabel) Mod
+    - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
+    - [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
     
-- [CapLid](boardgame_toolkit.scad#section-caplid)  
-    - [`MakeCapLidBox()`](boardgame_toolkit.scad#module-makecaplidbox) Mod
-    - [`CapBoxLid()`](boardgame_toolkit.scad#module-capboxlid) Mod
-    - [`CapBoxLidWithLabel()`](boardgame_toolkit.scad#module-capboxlidwithlabel) Mod
+
+## 8. [labels.scad](labels.scad)
+
+Shared label pieces.  
+- [Labels](labels.scad#section-labels)  
+    - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
+    - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+    - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
+    - [`FingerHoleBase()`](labels.scad#module-fingerholebase) Mod
     
-- [SlidingCatch](boardgame_toolkit.scad#section-slidingcatch)  
-    - [`MakeBoxWithSlidingCatchLid()`](boardgame_toolkit.scad#module-makeboxwithslidingcatchlid) Mod
-    - [`SlidingCatchBoxLid()`](boardgame_toolkit.scad#module-slidingcatchboxlid) Mod
-    - [`SlidingCatchBoxLidWithLabel()`](boardgame_toolkit.scad#module-slidingcatchboxlidwithlabel) Mod
+
+## 9. [lids\_base.scad](lids_base.scad)
+
+Shared lid pieces for making lids.  
+- [Lid](lids_base.scad#section-lid)  
+    - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
+    - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
+    - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
+    - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
+    - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
+    - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
+    - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
     
-- [MagneticLid](boardgame_toolkit.scad#section-magneticlid)  
-    - [`MakeBoxWithMagneticLid`](boardgame_toolkit.scad#module-makeboxwithmagneticlid) Mod
-    - [`MakeBoxWithMagneticLidInsideSpace()`](boardgame_toolkit.scad#module-makeboxwithmagneticlidinsidespace) Mod
-    - [`MagneticBoxLid()`](boardgame_toolkit.scad#module-magneticboxlid) Mod
-    - [`MagneticBoxLidWithLabel()`](boardgame_toolkit.scad#module-magneticboxlidwithlabel) Mod
+
+## 10. [magnetic\_box.scad](magnetic_box.scad)
+
+Magnetic box pieces for the magnetic boxes.  
+- [MagneticLid](magnetic_box.scad#section-magneticlid)  
+    - [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
+    - [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
+    - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
+    - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
     
-- [Dividers](boardgame_toolkit.scad#section-dividers)  
-    - [`MakeDividerTab()`](boardgame_toolkit.scad#module-makedividertab) Mod
-    - [`MakeDivider()`](boardgame_toolkit.scad#module-makedivider) Mod
-    - [`MakeDividerWithText()`](boardgame_toolkit.scad#module-makedividerwithtext) Mod
+
+## 11. [slicing.scad](slicing.scad)
+
+Pieces for slicing a model into sections to print on smaller print areas.  
+- [Slicing](slicing.scad#section-slicing)  
+    - [`SplitBox()`](slicing.scad#module-splitbox) Mod
+    - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
     
-- [Curves](boardgame_toolkit.scad#section-curves)  
-    - [`HilbertCurve()`](boardgame_toolkit.scad#module-hilbertcurve) Mod
+
+## 12. [sliding\_box.scad](sliding_box.scad)
+
+Sliding box pieces for the sliding boxes.  
+- [SlidingBox](sliding_box.scad#section-slidingbox)  
+    - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
+    - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+    - [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
+    - [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
+    - [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
+    - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
-- [Slicing](boardgame_toolkit.scad#section-slicing)  
-    - [`SplitBox()`](boardgame_toolkit.scad#module-splitbox) Mod
-    - [`MakePuzzleJoin()`](boardgame_toolkit.scad#module-makepuzzlejoin) Mod
+
+## 13. [sliding\_catch\_box.scad](sliding_catch_box.scad)
+
+Sliding catch box pieces for the sliding catch boxes.  
+- [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
+    - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
+    - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
+    - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
-- [Hinges](boardgame_toolkit.scad#section-hinges)  
-    - [`HingeCone()`](boardgame_toolkit.scad#module-hingecone) Mod
-    - [`HingeLine()`](boardgame_toolkit.scad#module-hingeline) Mod
-    - [`HingeLineWithSpacingAndNum()`](boardgame_toolkit.scad#module-hingelinewithspacingandnum) Mod
-    - [`InsetHinge()`](boardgame_toolkit.scad#module-insethinge) Mod
-    - [`MakeBoxWithInsetHinge()`](boardgame_toolkit.scad#module-makeboxwithinsethinge) Mod
+
+## 14. [slipover\_box.scad](slipover_box.scad)
+
+Slipover box pieces for the slipover boxes.  
+- [SlipBox](slipover_box.scad#section-slipbox)  
+    - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
+    - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
+    - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
     
 
