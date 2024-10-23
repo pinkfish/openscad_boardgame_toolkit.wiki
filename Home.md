@@ -16,7 +16,7 @@ and using normal difference/union/intersection operations on them.
 * [inset_box.scad](inset_box.scad)
 * [magnetic_box.scad](magnetic_box.scad)
 * [sliding_box.scad](sliding_box.scad)
-* [sliding_catch_box.scad](sliding_box.scad)
+* [sliding_catch_box.scad](sliding_catch_box.scad)
 * [slipover_box.scad](sliding_box.scad)
 
 ### Dividers
