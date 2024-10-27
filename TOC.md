@@ -53,7 +53,7 @@ Various modules to generate board game inserts.
 
 Cap box pieces for the cap boxes.  
 - [CapLid](cap_box.scad#section-caplid)  
-    - [`MakeCapLidBox()`](cap_box.scad#module-makecaplidbox) Mod
+    - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
     - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
     - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
     
@@ -85,6 +85,7 @@ Various modules to generate board game inserts.
     - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
     - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
     - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
+    - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
     
 - [Curves](components.scad#section-curves)  
     - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
@@ -133,7 +134,6 @@ Shared label pieces.
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
     - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
-    - [`FingerHoleBase()`](labels.scad#module-fingerholebase) Mod
     
 
 ## 9. [lids\_base.scad](lids_base.scad)

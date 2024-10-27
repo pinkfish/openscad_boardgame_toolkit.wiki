@@ -9,7 +9,7 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: CapLid](#section-caplid)
-    - [`MakeCapLidBox()`](#module-makecaplidbox)
+    - [`MakeBoxWithCapLid()`](#module-makeboxwithcaplid)
     - [`CapBoxLid()`](#module-capboxlid)
     - [`CapBoxLidWithLabel()`](#module-capboxlidwithlabel)
 
@@ -17,7 +17,7 @@ To use, add the following lines to the beginning of your file:
 ## Section: CapLid
 
 
-### Module: MakeCapLidBox()
+### Module: MakeBoxWithCapLid()
 
 **Topics:** [CapLid](Topics#caplid)
 
@@ -42,7 +42,7 @@ To use, add the following lines to the beginning of your file:
 
 **Example 1:** 
 
-<img align="left" alt="MakeCapLidBox() Example 1" src="images/cap_box/makecaplidbox.png" width="320" height="240">
+<img align="left" alt="MakeBoxWithCapLid() Example 1" src="images/cap_box/makeboxwithcaplid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
     MakeBoxWithCapLid(100, 50, 20);

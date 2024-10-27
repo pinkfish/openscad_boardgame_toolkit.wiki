@@ -11,7 +11,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## F
 
-- [`FingerHoleBase()`](labels.scad#module-fingerholebase) Mod
+- [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 
 ## H
 
@@ -45,6 +45,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
 - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+- [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
@@ -53,7 +54,6 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
-- [`MakeCapLidBox()`](cap_box.scad#module-makecaplidbox) Mod
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod

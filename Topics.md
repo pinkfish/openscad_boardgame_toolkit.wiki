@@ -6,6 +6,8 @@ An index of topics, with related functions, modules, and constants.
 
 **D**: [Dividers](#dividers)
 
+**F**: [FingerHole](#fingerhole)
+
 **G**: [Grid](#grid)
 
 **H**: [Hex](#hex), [HingeBox](#hingebox), [Hinges](#hinges)
@@ -29,13 +31,17 @@ An index of topics, with related functions, modules, and constants.
 
 ### CapLid
 
-- [`MakeCapLidBox()`](cap_box.scad#module-makecaplidbox) Mod
+- [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
 
 ### Dividers
 
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
+
+### FingerHole
+
+- [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 
 ### Grid
 
