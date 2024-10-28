@@ -53,6 +53,10 @@ Various modules to generate board game inserts.
 
 Cap box pieces for the cap boxes.  
 - [CapLid](cap_box.scad#section-caplid)  
+    - [`CapBoxDefaultCapHeight()`](cap_box.scad#function-capboxdefaultcapheight) Func
+    - [`CapBoxDefaultFingerHoldHeight()`](cap_box.scad#function-capboxdefaultfingerholdheight) Func
+    - [`CapBoxDefaultFingerHoldLen()`](cap_box.scad#function-capboxdefaultfingerholdlen) Func
+    - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
     - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
     - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
     - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod

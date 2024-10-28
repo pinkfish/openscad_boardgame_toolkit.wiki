@@ -6,6 +6,10 @@ An index of Functions, Modules, and Constants by name.
 
 ## C
 
+- [`CapBoxDefaultCapHeight()`](cap_box.scad#function-capboxdefaultcapheight) Func
+- [`CapBoxDefaultFingerHoldHeight()`](cap_box.scad#function-capboxdefaultfingerholdheight) Func
+- [`CapBoxDefaultFingerHoldLen()`](cap_box.scad#function-capboxdefaultfingerholdlen) Func
+- [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 

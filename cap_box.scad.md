@@ -9,6 +9,10 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: CapLid](#section-caplid)
+    - [`CapBoxDefaultCapHeight()`](#function-capboxdefaultcapheight)
+    - [`CapBoxDefaultFingerHoldHeight()`](#function-capboxdefaultfingerholdheight)
+    - [`CapBoxDefaultFingerHoldLen()`](#function-capboxdefaultfingerholdlen)
+    - [`CapBoxDefaultLidWallThickness()`](#function-capboxdefaultlidwallthickness)
     - [`MakeBoxWithCapLid()`](#module-makeboxwithcaplid)
     - [`CapBoxLid()`](#module-capboxlid)
     - [`CapBoxLidWithLabel()`](#module-capboxlidwithlabel)
@@ -16,6 +20,62 @@ To use, add the following lines to the beginning of your file:
 
 ## Section: CapLid
 
+
+### Function: CapBoxDefaultCapHeight()
+
+**Description:** 
+
+Works out the default value for the cap box height.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`height`             | the height of the box.
+
+---
+
+### Function: CapBoxDefaultFingerHoldHeight()
+
+**Description:** 
+
+Works out the default value for the cap box finger hold height.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`height`             | the height of the box.
+
+---
+
+### Function: CapBoxDefaultFingerHoldLen()
+
+**Description:** 
+
+Works out the default value for the cap box finger hold length.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`height`             | the height of the box.
+
+---
+
+### Function: CapBoxDefaultLidWallThickness()
+
+**Description:** 
+
+Works out the default value for the cap box wall thickness.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`wall_thickness`     | the wall thickness of the box.
+
+---
 
 ### Module: MakeBoxWithCapLid()
 
@@ -49,6 +109,24 @@ To use, add the following lines to the beginning of your file:
 
 <br clear="all" /><br/>
 
+**Example 2:** 
+
+<img align="left" alt="MakeBoxWithCapLid() Example 2" src="images/cap_box/makeboxwithcaplid_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithCapLid(100, 50, 10, lid_finger_hold_len = 4);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="MakeBoxWithCapLid() Example 3" src="images/cap_box/makeboxwithcaplid_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithCapLid(100, 50, 5, cap_height = 2, finger_hold_height = 1);
+
 ---
 
 ### Module: CapBoxLid()
@@ -68,6 +146,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 -------------------- | ------------
 `width`              | outside width of the box
 `length`             | inside width of the box
+`height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
@@ -80,7 +159,25 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLid() Example 1" src="images/cap_box/capboxlid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLid(100, 50, 20);
+    CapBoxLid(100, 50, 30);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="CapBoxLid() Example 2" src="images/cap_box/capboxlid_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CapBoxLid(100, 50, 10);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="CapBoxLid() Example 3" src="images/cap_box/capboxlid_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CapBoxLid(100, 50, 10, cap_height = 3);
 
 <br clear="all" /><br/>
 
@@ -127,7 +224,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, text_width = 70, text_height = 20, text_str = "Frog");
+    CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog");
 
 ---
 
