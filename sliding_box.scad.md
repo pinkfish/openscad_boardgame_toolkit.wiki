@@ -84,6 +84,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `text_height`        | length of the text section
 `text_str`           | The string to write
 `lid_thickness`      | height of the lid (default 3)
+`wall_thickness`     | thickness of the walls (default 2)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -93,6 +94,8 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `shape_width`        | with of the shape in the grid (default 12)
 `shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
 `shape_thickness`    | thickness of the shape in the mesh (default 2)
+`lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to
+`[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
 
 **Example 1:** 
 
