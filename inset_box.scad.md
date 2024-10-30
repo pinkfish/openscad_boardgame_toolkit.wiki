@@ -46,6 +46,7 @@ top.
 `lid_thickness`      | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far the side is inset from the edge of the box (default 1)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_size_spacing`   | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
@@ -86,6 +87,7 @@ Makes an inset lid with the tabes on the side.
 `prism_width`        | width of the prism in the tab. (default 0.75)
 `tab_length`         | length of the tab (default 10)
 `tab_height`         | height of the tab (default 6)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 
@@ -138,6 +140,7 @@ build more complicated lids.
 `shape_width`        | with of the shape in the grid (default 12)
 `shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
 `shape_thickness`    | thickness of the shape in the mesh (default 2)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 
@@ -181,6 +184,7 @@ the hex row/col set.
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 
@@ -232,6 +236,7 @@ used to build more complicated lids.
 `shape_width`        | with of the shape in the grid (default 12)
 `shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
 `shape_thickness`    | thickness of the shape in the mesh (default 2)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 
@@ -322,6 +327,7 @@ Makes an inset lid with the tabes on the side.
 `rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 
@@ -377,6 +383,7 @@ build more complicated lids.
 `shape_width`        | with of the shape in the grid (default 12)
 `shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
 `shape_thickness`    | thickness of the shape in the mesh (default 2)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
 

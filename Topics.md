@@ -6,7 +6,7 @@ An index of topics, with related functions, modules, and constants.
 
 **D**: [Dividers](#dividers)
 
-**F**: [FingerHole](#fingerhole)
+**F**: [FingerHole](#fingerhole), [Flags](#flags)
 
 **G**: [Grid](#grid)
 
@@ -42,6 +42,15 @@ An index of topics, with related functions, modules, and constants.
 ### FingerHole
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
+
+### Flags
+
+- [`AustralianFlag()`](flags.scad#module-australianflag) Mod
+- [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
+- [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
+- [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
+- [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
+- [`UnionJack()`](flags.scad#module-unionjack) Mod
 
 ### Grid
 

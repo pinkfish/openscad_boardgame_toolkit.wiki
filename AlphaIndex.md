@@ -2,7 +2,11 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[C](#c)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)
+[A](#a)  [C](#c)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [U](#u)
+
+## A
+
+- [`AustralianFlag()`](flags.scad#module-australianflag) Mod
 
 ## C
 
@@ -100,4 +104,12 @@ An index of Functions, Modules, and Constants by name.
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
 - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
+- [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
+- [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
+- [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
+- [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
+
+## U
+
+- [`UnionJack()`](flags.scad#module-unionjack) Mod
 

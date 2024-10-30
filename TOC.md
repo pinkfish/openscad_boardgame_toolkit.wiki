@@ -6,17 +6,17 @@
 
 - [cap\_box.scad](#2-cap_boxscad) ([docs](cap_box.scad))
 Cap box pieces for the cap boxes.
-- [hinge\_box.scad](#6-hinge_boxscad) ([docs](hinge_box.scad))
+- [hinge\_box.scad](#7-hinge_boxscad) ([docs](hinge_box.scad))
 Hinge box pieces for the hinge boxes.
-- [inset\_box.scad](#7-inset_boxscad) ([docs](inset_box.scad))
+- [inset\_box.scad](#8-inset_boxscad) ([docs](inset_box.scad))
 Various modules to generate board game inserts.
-- [magnetic\_box.scad](#10-magnetic_boxscad) ([docs](magnetic_box.scad))
+- [magnetic\_box.scad](#11-magnetic_boxscad) ([docs](magnetic_box.scad))
 Magnetic box pieces for the magnetic boxes.
-- [sliding\_box.scad](#12-sliding_boxscad) ([docs](sliding_box.scad))
+- [sliding\_box.scad](#13-sliding_boxscad) ([docs](sliding_box.scad))
 Sliding box pieces for the sliding boxes.
-- [sliding\_catch\_box.scad](#13-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
+- [sliding\_catch\_box.scad](#14-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
 Sliding catch box pieces for the sliding catch boxes.
-- [slipover\_box.scad](#14-slipover_boxscad) ([docs](slipover_box.scad))
+- [slipover\_box.scad](#15-slipover_boxscad) ([docs](slipover_box.scad))
 Slipover box pieces for the slipover boxes.
 
 **Basics:** 
@@ -25,19 +25,24 @@ Slipover box pieces for the slipover boxes.
 Basic pieces of the board game insert system.
 - [components.scad](#4-componentsscad) ([docs](components.scad))
 Various modules to generate board game inserts.
-- [labels.scad](#8-labelsscad) ([docs](labels.scad))
+- [labels.scad](#9-labelsscad) ([docs](labels.scad))
 Shared label pieces.
-- [lids\_base.scad](#9-lids_basescad) ([docs](lids_base.scad))
+- [lids\_base.scad](#10-lids_basescad) ([docs](lids_base.scad))
 Shared lid pieces for making lids.
+
+**Flags:** 
+
+- [flags.scad](#5-flagsscad) ([docs](flags.scad))
+Flags for a selection of countries.
 
 **Dividers:** 
 
-- [dividers.scad](#5-dividersscad) ([docs](dividers.scad))
+- [dividers.scad](#6-dividersscad) ([docs](dividers.scad))
 Divider pieces for the dividers.
 
 **Slicing:** 
 
-- [slicing.scad](#11-slicingscad) ([docs](slicing.scad))
+- [slicing.scad](#12-slicingscad) ([docs](slicing.scad))
 Pieces for slicing a model into sections to print on smaller print areas.
 
 **Miscellaneous:** 
@@ -95,7 +100,19 @@ Various modules to generate board game inserts.
     - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
     
 
-## 5. [dividers.scad](dividers.scad)
+## 5. [flags.scad](flags.scad)
+
+Flags for a selection of countries.  
+- [Flags](flags.scad#section-flags)  
+    - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
+    - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
+    - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
+    - [`UnionJack()`](flags.scad#module-unionjack) Mod
+    - [`AustralianFlag()`](flags.scad#module-australianflag) Mod
+    - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
+    
+
+## 6. [dividers.scad](dividers.scad)
 
 Divider pieces for the dividers.  
 - [Dividers](dividers.scad#section-dividers)  
@@ -104,7 +121,7 @@ Divider pieces for the dividers.
     - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
     
 
-## 6. [hinge\_box.scad](hinge_box.scad)
+## 7. [hinge\_box.scad](hinge_box.scad)
 
 Hinge box pieces for the hinge boxes.  
 - [Hinges](hinge_box.scad#section-hinges)  
@@ -115,7 +132,7 @@ Hinge box pieces for the hinge boxes.
     - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
     
 
-## 7. [inset\_box.scad](inset_box.scad)
+## 8. [inset\_box.scad](inset_box.scad)
 
 Various modules to generate board game inserts.  
 - [TabbedBox](inset_box.scad#section-tabbedbox)  
@@ -131,7 +148,7 @@ Various modules to generate board game inserts.
     - [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
     
 
-## 8. [labels.scad](labels.scad)
+## 9. [labels.scad](labels.scad)
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
@@ -140,7 +157,7 @@ Shared label pieces.
     - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
     
 
-## 9. [lids\_base.scad](lids_base.scad)
+## 10. [lids\_base.scad](lids_base.scad)
 
 Shared lid pieces for making lids.  
 - [Lid](lids_base.scad#section-lid)  
@@ -153,7 +170,7 @@ Shared lid pieces for making lids.
     - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
     
 
-## 10. [magnetic\_box.scad](magnetic_box.scad)
+## 11. [magnetic\_box.scad](magnetic_box.scad)
 
 Magnetic box pieces for the magnetic boxes.  
 - [MagneticLid](magnetic_box.scad#section-magneticlid)  
@@ -163,7 +180,7 @@ Magnetic box pieces for the magnetic boxes.
     - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
     
 
-## 11. [slicing.scad](slicing.scad)
+## 12. [slicing.scad](slicing.scad)
 
 Pieces for slicing a model into sections to print on smaller print areas.  
 - [Slicing](slicing.scad#section-slicing)  
@@ -171,7 +188,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
     - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
     
 
-## 12. [sliding\_box.scad](sliding_box.scad)
+## 13. [sliding\_box.scad](sliding_box.scad)
 
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
@@ -183,7 +200,7 @@ Sliding box pieces for the sliding boxes.
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 
-## 13. [sliding\_catch\_box.scad](sliding_catch_box.scad)
+## 14. [sliding\_catch\_box.scad](sliding_catch_box.scad)
 
 Sliding catch box pieces for the sliding catch boxes.  
 - [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
@@ -192,7 +209,7 @@ Sliding catch box pieces for the sliding catch boxes.
     - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
 
-## 14. [slipover\_box.scad](slipover_box.scad)
+## 15. [slipover\_box.scad](slipover_box.scad)
 
 Slipover box pieces for the slipover boxes.  
 - [SlipBox](slipover_box.scad#section-slipbox)  

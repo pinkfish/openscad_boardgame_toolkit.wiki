@@ -64,7 +64,6 @@ SlidingBoxLidWithLabel(
 
 ## Capped box lid with label
 
-
 Make a lid and base for a capped box.
 
 ```openscad
@@ -87,6 +86,7 @@ MakeLid("Red");
 ![Figure 6](images/tutorials/lid_types_6.png)
 
 ## Slipover box lid with label
+
 
 Make a lid and base for a slipover box.
 
