@@ -9,6 +9,13 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Lid](#section-lid)
+    - [`default_lid_shape_width`](#constant-default_lid_shape_width)
+    - [`default_lid_layout_width`](#constant-default_lid_layout_width)
+    - [`default_lid_aspect_ratio`](#constant-default_lid_aspect_ratio)
+    - [`default_lid_shape_thickness`](#constant-default_lid_shape_thickness)
+    - [`default_lid_shape_type`](#constant-default_lid_shape_type)
+    - [`DefaultValue()`](#function-defaultvalue)
+    - [`CloudShape()`](#module-cloudshape)
     - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
@@ -21,6 +28,87 @@ To use, add the following lines to the beginning of your file:
 ## Section: Lid
 
 Building blocks for making various kinds of lids and labels.
+
+### Constant: default\_lid\_shape\_width
+
+**Description:** 
+
+Set this at the top of the file to change the default shape width of the box lid.
+
+---
+
+### Constant: default\_lid\_layout\_width
+
+**Description:** 
+
+Set this at the top of the file to change the default layout width of the box lid.
+
+---
+
+### Constant: default\_lid\_aspect\_ratio
+
+**Description:** 
+
+Set this at the top of the file to change the default aspect ratio of the box lid.
+
+---
+
+### Constant: default\_lid\_shape\_thickness
+
+**Description:** 
+
+Set this at the top of the file to change the default shape_thickness of the box lid.
+
+---
+
+### Constant: default\_lid\_shape\_type
+
+**Description:** 
+
+Set this at the top of the file to change the default shape type of the box lid.
+
+---
+
+### Function: DefaultValue()
+
+**Description:** 
+
+Figures out the value, uses the input if it is not undefined, default if it is undefined.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`input`              | input value to check, only used if not undefined
+`default`            | default value to use, only used if the input is undefined.
+
+---
+
+### Module: CloudShape()
+
+**Description:** 
+
+Makes a cloud object.  This object was made by Twanne on thingiverse:
+https://www.thingiverse.com/thing:641665/files
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | The width of the cloud. This also determine the height, because the height is half the width.
+`height`             | Height of the object.
+`line_width`         | width of the outside line (0 if no line)
+
+**Example 1:** 
+
+<img align="left" alt="CloudShape() Example 1" src="images/lids_base/cloudshape.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CloudShape(100);
+
+<br clear="all" /><br/>
+
+---
 
 ### Module: LidMeshDense()
 
@@ -271,6 +359,16 @@ non-dense layouts.
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_ROUNDED_SQUARE, shape_thickness = 2, shape_width = 11);
+
+**Example 13:** 
+
+<img align="left" alt="LidMeshBasic() Example 13" src="images/lids_base/lidmeshbasic_13.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = 11);
 
 ---
 

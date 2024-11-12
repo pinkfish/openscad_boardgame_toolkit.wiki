@@ -81,6 +81,7 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
     - [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
     - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
+    - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
     
 
 ## 4. [components.scad](components.scad)
@@ -104,12 +105,14 @@ Various modules to generate board game inserts.
 
 Flags for a selection of countries.  
 - [Flags](flags.scad#section-flags)  
+    - [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
     - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
     - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
     - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
     - [`UnionJack()`](flags.scad#module-unionjack) Mod
     - [`AustralianFlag()`](flags.scad#module-australianflag) Mod
     - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
+    - [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
     
 
 ## 6. [dividers.scad](dividers.scad)
@@ -161,6 +164,13 @@ Shared label pieces.
 
 Shared lid pieces for making lids.  
 - [Lid](lids_base.scad#section-lid)  
+    - [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
+    - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
+    - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
+    - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
+    - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
+    - [`DefaultValue()`](lids_base.scad#function-defaultvalue) Func
+    - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod

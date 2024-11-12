@@ -23,6 +23,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_SQUARE`](#constant-shape_type_square)
 - [`SHAPE_TYPE_ROUNDED_SQUARE`](#constant-shape_type_rounded_square)
 - [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
+- [`SHAPE_TYPE_CLOUD`](#constant-shape_type_cloud)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -110,6 +111,14 @@ Layout a nice set of rounded squares.
 **Description:** 
 
 Layout a nice hilbert curve.
+
+---
+
+### Constant: SHAPE\_TYPE\_CLOUD
+
+**Description:** 
+
+Makes a nice cloud shape.
 
 ---
 

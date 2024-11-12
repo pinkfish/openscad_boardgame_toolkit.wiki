@@ -90,10 +90,10 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `border`             | how wide the border strip on the label should be (default 2)
 `offset`             | how far inside the border the label should be (default 4)
 `label_rotated`      | if the label should be rotated (default false)
-`layout_width`       | space in the grid for the layout (default 12)
-`shape_width`        | with of the shape in the grid (default 12)
-`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
-`shape_thickness`    | thickness of the shape in the mesh (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
 
@@ -222,10 +222,10 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `offset`             | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated (default false)
 `wall_thickness`     | how wide the walls are (default 2)
-`layout_width`       | space in the grid for the layout (default 12)
-`shape_width`        | with of the shape in the grid (default 12)
-`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
-`shape_thickness`    | thickness of the shape in the mesh (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 
 **Example 1:** 
 

@@ -136,10 +136,10 @@ build more complicated lids.
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
-`layout_width`       | space in the grid for the layout (default 12)
-`shape_width`        | with of the shape in the grid (default 12)
-`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
-`shape_thickness`    | thickness of the shape in the mesh (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
@@ -232,10 +232,10 @@ used to build more complicated lids.
 `offset`             | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated (default false)
 `wall_thickness`     | how wide the walls are (default 2)
-`layout_width`       | space in the grid for the layout (default 12)
-`shape_width`        | with of the shape in the grid (default 12)
-`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
-`shape_thickness`    | thickness of the shape in the mesh (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 
@@ -379,10 +379,10 @@ build more complicated lids.
 `rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
-`layout_width`       | space in the grid for the layout (default 12)
-`shape_width`        | with of the shape in the grid (default 12)
-`shape_type`         | type of the shape to generate on the lid (default SHAPE_TYPE_DENSE_HEX)
-`shape_thickness`    | thickness of the shape in the mesh (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 
 **Example 1:** 

@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [C](#c)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [U](#u)
+[A](#a)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [U](#u)
 
 ## A
 
@@ -16,10 +16,21 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
+- [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
+
+## D
+
+- [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
+- [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
+- [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
+- [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
+- [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
+- [`DefaultValue()`](lids_base.scad#function-defaultvalue) Func
 
 ## F
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
+- [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
 
 ## H
 
@@ -85,6 +96,7 @@ An index of Functions, Modules, and Constants by name.
 ## S
 
 - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
+- [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
@@ -112,4 +124,5 @@ An index of Functions, Modules, and Constants by name.
 ## U
 
 - [`UnionJack()`](flags.scad#module-unionjack) Mod
+- [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
 

@@ -4,7 +4,7 @@
 
 ### Section: 
 
-Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert)
+Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud)
 
 ## LibFile: components.scad
 
@@ -69,6 +69,7 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ### Section: Lid
 
+Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type)
 ><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2,</code>  
 ><code>shape\_edges = 6);</code>  
 

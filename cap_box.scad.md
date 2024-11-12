@@ -94,7 +94,7 @@ Works out the default value for the cap box wall thickness.
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default 1)
 `wall_thickness`     | thickness of the walls (default 2)
-`floor_thickness`    | thickness of the floor (default 2)
+`floor_thickness`    | thickness of the floor (default wall_thickness)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
@@ -212,9 +212,10 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `border`             | border of the item (default 2)
 `offset`             | offset in from the edge for the label (default 4)
 `label_rotated`      | if the label is rotated (default false)
-`layout_width`       | the width of the layout pieces (default 12)
-`shape_width`        | width of the shape (default layout_width)
-`shape_thickness`    | how wide the pieces are (default 2)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 

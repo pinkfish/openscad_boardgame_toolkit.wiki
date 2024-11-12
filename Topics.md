@@ -51,6 +51,7 @@ An index of topics, with related functions, modules, and constants.
 - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
 - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
 - [`UnionJack()`](flags.scad#module-unionjack) Mod
+- [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
 
 ### Grid
 

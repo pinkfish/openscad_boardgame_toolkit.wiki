@@ -9,16 +9,29 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Flags](#section-flags)
+    - [`FlagBackgroundAndBorder()`](#module-flagbackgroundandborder)
     - [`StAndrewsCross()`](#module-standrewscross)
     - [`StPatricksCross()`](#module-stpatrickscross)
     - [`StGeorgesCross()`](#module-stgeorgescross)
     - [`UnionJack()`](#module-unionjack)
     - [`AustralianFlag()`](#module-australianflag)
     - [`SwedenFlag()`](#module-swedenflag)
+    - [`UnitedStatesFlag()`](#module-unitedstatesflag)
 
 
 ## Section: Flags
 
+
+### Module: FlagBackgroundAndBorder()
+
+**Description:** 
+
+Makes a background to the flag with the specified border.  The first child is used to subtract
+from the background while the second child renders the inside of the flag.
+
+**Arguments:** 
+
+---
 
 ### Module: StAndrewsCross()
 
@@ -285,6 +298,51 @@ Flag of Sweden to use for anything.
 
     include <boardgame_toolkit.scad>
     SwedenFlag(100, 4, background = false);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: UnitedStatesFlag()
+
+**Topics:** [Flags](Topics#flags)
+
+**Description:** 
+
+Flag of the united states to use for anything.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the flag
+`white_height`       | height of the white parts
+`red_height`         | height of the red parts
+
+**Example 1:** 
+
+<img align="left" alt="UnitedStatesFlag() Example 1" src="images/flags/unitedstatesflag.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    UnitedStatesFlag(100, 4, 2);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="UnitedStatesFlag() Example 2" src="images/flags/unitedstatesflag_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    UnitedStatesFlag(100, 4, 2, border = 1);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="UnitedStatesFlag() Example 3" src="images/flags/unitedstatesflag_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    UnitedStatesFlag(100, 4, 2, background = false);
 
 <br clear="all" /><br/>
 
