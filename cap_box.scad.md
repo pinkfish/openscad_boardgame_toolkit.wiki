@@ -92,9 +92,9 @@ Works out the default value for the cap box wall thickness.
 `length`             | inside width of the box
 `height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
-`floor_thickness`    | thickness of the floor (default wall_thickness)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
@@ -148,8 +148,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `length`             | inside width of the box
 `height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
@@ -203,8 +203,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `height`             | outside height of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)

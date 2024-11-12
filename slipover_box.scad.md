@@ -34,11 +34,12 @@ Makes the inside of the slip box, this will take a second lid that slides over t
 -------------------- | ------------
 `width`              | outside width of the box
 `height`             | outside height of the box
-`wall_thickness`     | thickness of the walls (default 2)
 `foot`               | how big the foot should be around the bottom of the box (default 0)
 `size_spacing`       | amount of wiggle room to put into the model when making it (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `wall_height`        | height of the wall if not set (default height - wall_thickness*2 - size_spacing*2)
-`floor_thickness`    | thickness of the floor (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 
 **Example 1:** 
 
@@ -69,8 +70,9 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `width`              | width of the lid (outside width)
 `length`             | of the lid (outside length)
 `height`             | height of the lid (outside height)
-`lid_thickness`      | how thick the lid is (default 2)
-`wall_thickness`     | how thick the walls are (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
 

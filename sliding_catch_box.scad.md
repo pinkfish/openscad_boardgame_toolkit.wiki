@@ -31,9 +31,9 @@ To use, add the following lines to the beginning of your file:
 `width`              | outside width of the box
 `length`             | inside width of the box
 `height`             | outside height of the box
-`lid_thickness`      | thickness of the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
-`floor_thickness`    | thickness of the floor (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
 
@@ -61,9 +61,8 @@ To use, add the following lines to the beginning of your file:
 -------------------- | ------------
 `width`              | outside width of the box
 `length`             | inside width of the box
-`lid_thickness`      | thickness of the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
-`floor_thickness`    | thickness of the floor (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
 
@@ -96,9 +95,9 @@ Lid for a sliding catch with a label on top of it.
 `width`              | outside width of the box
 `length`             | inside width of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default 1)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `top_thickness`      | thickness of the top above the lid (default 1)
-`wall_thickness`     | thickness of the walls (default 2)
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)

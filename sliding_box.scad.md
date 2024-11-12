@@ -42,8 +42,8 @@ to insert.
 -------------------- | ------------
 `width`              | the width of the box itself
 `length`             | the length of the box itself
-`lid_thickness`      | the height of the lid (defaults to 3)
-`wall_thickness`     | how wide the side walls are (defaults to 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `lid_size_spacing`   | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
 
@@ -83,8 +83,9 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `text_width`         | width of the text section
 `text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_thickness`      | height of the lid (default 3)
-`wall_thickness`     | thickness of the walls (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)
@@ -137,8 +138,8 @@ do this with a difference after making this object.
 `cols`               | number of cols to generate
 `height`             | height of the box itsdle (outside height)
 `push_block_height`  | height of the raised bit in the middle to make removing easier
-`lid_thickness`      | height of the lid (defaults to 3)
-`wall_thickness`     | thickness of the walls (defaults to 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `spacing`            | spacing between the hexes
 
 **Example 1:** 
@@ -172,8 +173,8 @@ the hex row/col set.
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_thickness`      | height of the lid (defaults to 3)
-`wall_thickness`     | thickness of the walls (defaults to 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `spacing`            | spacing between the hexes
 
 **Example 1:** 
@@ -209,8 +210,8 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `tile_width`         | width of the tiles
-`lid_thickness`      | height of the lid (defaults to 3)
-`wall_thickness`     | thickness of the walls (defaults to 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `spacing`            | spacing between the hexes
 `text_width`         | width of the text section
 `text_height`        | length of the text section
@@ -263,9 +264,9 @@ The children all start from the edge inside the wall width and up from the floor
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
 `height`             | height of the box (outside height)
-`wall_thickness`     | thickness of the walls (default 2)
-`lid_thickness`      | height of the lid (default 3)
-`floor_thickness`    | thickness of the floor (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 
 **Example 1:** 
 

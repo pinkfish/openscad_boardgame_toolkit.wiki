@@ -43,8 +43,8 @@ top.
 -------------------- | ------------
 `width`              | the width of the box (outside width)
 `length`             | the length of the box (outside length)
-`lid_thickness`      | height of the lid (default 2)
-`wall_thickness`     | thickness of the walls (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far the side is inset from the edge of the box (default 1)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_size_spacing`   | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
@@ -78,8 +78,8 @@ Makes an inset lid with the tabes on the side.
 -------------------- | ------------
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
-`lid_thickness`      | height of the lid (default 2)
-`wall_thickness`     | thickness of the walls (default 2)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far to inset the lid (default 1)
 `lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_tab_width`     | makes tabes on thr width (default false)
@@ -124,7 +124,7 @@ build more complicated lids.
 `text_width`         | width of the text section
 `text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_thickness`      | height of the lid (default 3)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
 `border`             | how wide the border strip on the label should be (default 2)

@@ -161,6 +161,9 @@ is in the lid and child 3+ are lid pieces.
 `width`              | outside with of the box
 `length`             | outside length of the box
 `height`             | outside height of the box
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 
 **Example 1:** 
 

@@ -71,6 +71,9 @@ Cap box pieces for the cap boxes.
 
 Basic pieces of the board game insert system.  
     - [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) Const
+    - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
+    - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
+    - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
     - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
     - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
     - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const

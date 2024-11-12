@@ -20,11 +20,14 @@ An index of Functions, Modules, and Constants by name.
 
 ## D
 
+- [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
 - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
 - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
 - [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
+- [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
+- [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](lids_base.scad#function-defaultvalue) Func
 
 ## F
