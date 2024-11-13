@@ -12,11 +12,11 @@ Hinge box pieces for the hinge boxes.
 Various modules to generate board game inserts.
 - [magnetic\_box.scad](#11-magnetic_boxscad) ([docs](magnetic_box.scad))
 Magnetic box pieces for the magnetic boxes.
-- [sliding\_box.scad](#13-sliding_boxscad) ([docs](sliding_box.scad))
+- [sliding\_box.scad](#14-sliding_boxscad) ([docs](sliding_box.scad))
 Sliding box pieces for the sliding boxes.
-- [sliding\_catch\_box.scad](#14-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
+- [sliding\_catch\_box.scad](#15-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
 Sliding catch box pieces for the sliding catch boxes.
-- [slipover\_box.scad](#15-slipover_boxscad) ([docs](slipover_box.scad))
+- [slipover\_box.scad](#16-slipover_boxscad) ([docs](slipover_box.scad))
 Slipover box pieces for the slipover boxes.
 
 **Basics:** 
@@ -40,9 +40,14 @@ Flags for a selection of countries.
 - [dividers.scad](#6-dividersscad) ([docs](dividers.scad))
 Divider pieces for the dividers.
 
+**Shapes:** 
+
+- [shapes.scad](#12-shapesscad) ([docs](shapes.scad))
+Shapes for all sorts of things.
+
 **Slicing:** 
 
-- [slicing.scad](#12-slicingscad) ([docs](slicing.scad))
+- [slicing.scad](#13-slicingscad) ([docs](slicing.scad))
 Pieces for slicing a model into sections to print on smaller print areas.
 
 **Miscellaneous:** 
@@ -74,6 +79,7 @@ Basic pieces of the board game insert system.
     - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+    - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
     - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
     - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
     - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
@@ -172,7 +178,6 @@ Shared lid pieces for making lids.
     - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
     - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
     - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
-    - [`DefaultValue()`](lids_base.scad#function-defaultvalue) Func
     - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
@@ -193,7 +198,18 @@ Magnetic box pieces for the magnetic boxes.
     - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
     
 
-## 12. [slicing.scad](slicing.scad)
+## 12. [shapes.scad](shapes.scad)
+
+Shapes for all sorts of things.  
+- [Shapes](shapes.scad#section-shapes)  
+    - [`DifferenceWithOffset()`](shapes.scad#module-differencewithoffset) Mod
+    - [`Sword2d()`](shapes.scad#module-sword2d) Mod
+    - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
+    - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
+    - [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
+    
+
+## 13. [slicing.scad](slicing.scad)
 
 Pieces for slicing a model into sections to print on smaller print areas.  
 - [Slicing](slicing.scad#section-slicing)  
@@ -201,7 +217,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
     - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
     
 
-## 13. [sliding\_box.scad](sliding_box.scad)
+## 14. [sliding\_box.scad](sliding_box.scad)
 
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
@@ -213,7 +229,7 @@ Sliding box pieces for the sliding boxes.
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 
-## 14. [sliding\_catch\_box.scad](sliding_catch_box.scad)
+## 15. [sliding\_catch\_box.scad](sliding_catch_box.scad)
 
 Sliding catch box pieces for the sliding catch boxes.  
 - [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
@@ -222,7 +238,7 @@ Sliding catch box pieces for the sliding catch boxes.
     - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
 
-## 15. [slipover\_box.scad](slipover_box.scad)
+## 16. [slipover\_box.scad](slipover_box.scad)
 
 Slipover box pieces for the slipover boxes.  
 - [SlipBox](slipover_box.scad#section-slipbox)  

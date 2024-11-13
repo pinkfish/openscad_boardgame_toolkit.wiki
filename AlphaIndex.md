@@ -17,6 +17,8 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
+- [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
+- [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
 
 ## D
 
@@ -28,7 +30,8 @@ An index of Functions, Modules, and Constants by name.
 - [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
-- [`DefaultValue()`](lids_base.scad#function-defaultvalue) Func
+- [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
+- [`DifferenceWithOffset()`](shapes.scad#module-differencewithoffset) Mod
 
 ## F
 
@@ -123,6 +126,8 @@ An index of Functions, Modules, and Constants by name.
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
 - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
 - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
+- [`Sword2d()`](shapes.scad#module-sword2d) Mod
+- [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
 
 ## U
 

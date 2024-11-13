@@ -14,7 +14,6 @@ To use, add the following lines to the beginning of your file:
     - [`default_lid_aspect_ratio`](#constant-default_lid_aspect_ratio)
     - [`default_lid_shape_thickness`](#constant-default_lid_shape_thickness)
     - [`default_lid_shape_type`](#constant-default_lid_shape_type)
-    - [`DefaultValue()`](#function-defaultvalue)
     - [`CloudShape()`](#module-cloudshape)
     - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
@@ -66,21 +65,6 @@ Set this at the top of the file to change the default shape_thickness of the box
 **Description:** 
 
 Set this at the top of the file to change the default shape type of the box lid.
-
----
-
-### Function: DefaultValue()
-
-**Description:** 
-
-Figures out the value, uses the input if it is not undefined, default if it is undefined.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`input`              | input value to check, only used if not undefined
-`default`            | default value to use, only used if the input is undefined.
 
 ---
 
@@ -423,7 +407,7 @@ Makes a lid tab, a single lid lab, to use for boxes.
 -------------------- | ------------
 `length`             | the length of the tab
 `height`             | the height of the tab
-`lid_thickness`      | the height of the lid (defaults to default_lid_thickess)
+`lid_thickness`      | the height of the lid (defaults to [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `prism_width`        | the width of the prism (defaults to 0.75)
 `wall_thickness`     | the thickness of the walls (default 2)
 

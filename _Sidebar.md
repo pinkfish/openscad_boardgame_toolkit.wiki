@@ -33,6 +33,10 @@
 
 - [dividers.scad](dividers.scad)
 
+**Shapes:** 
+
+- [shapes.scad](shapes.scad)
+
 **Slicing:** 
 
 - [slicing.scad](slicing.scad)
