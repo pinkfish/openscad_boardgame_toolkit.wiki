@@ -207,6 +207,8 @@ Shapes for all sorts of things.
     - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
     - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
     - [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
+    - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
+    - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
     
 
 ## 13. [slicing.scad](slicing.scad)

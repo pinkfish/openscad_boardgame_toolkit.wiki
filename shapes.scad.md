@@ -14,6 +14,8 @@ To use, add the following lines to the beginning of your file:
     - [`Sword2dOutline()`](#module-sword2doutline)
     - [`Crossbow2d()`](#module-crossbow2d)
     - [`Crossbow2dOutline()`](#module-crossbow2doutline)
+    - [`Sledgehammer2d()`](#module-sledgehammer2d)
+    - [`Sledgehammer2dOutline()`](#module-sledgehammer2doutline)
 
 
 ## Section: Shapes
@@ -144,6 +146,64 @@ An outline of a 2d crossbow shape.
 
     include <boardgame_toolkit.scad>
     Crossbow2dOutline(70, 50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Sledgehammer2d()
+
+**Description:** 
+
+An outline of a 2d crossbow shape.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the cross bpw.
+`width`              | width of the cross bow
+`handle_width`       | width of the handle bit (default width/4)
+`head_lenght`        | length of the head (default length/3.5)
+`rounding_head`      | rounding amoubnt on the head (default 2)
+`rounding_handle`    | rounding amount on the handle (default 1)
+
+**Example 1:** 
+
+<img align="left" alt="Sledgehammer2d() Example 1" src="images/shapes/sledgehammer2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Sledgehammer2d(70, 50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Sledgehammer2dOutline()
+
+**Description:** 
+
+An outline of a 2d crossbow shape.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the cross bpw.
+`width`              | width of the cross bow
+`handle_width`       | width of the handle bit (default width/4)
+`head_lenght`        | length of the head (default length/3.5)
+`rounding_head`      | rounding amoubnt on the head (default 2)
+`rounding_handle`    | rounding amount on the handle (default 1)
+`line_width`         | width of the lione (default 1)
+`strap_width`        | width of the strap outline(default line_width*4)
+
+**Example 1:** 
+
+<img align="left" alt="Sledgehammer2dOutline() Example 1" src="images/shapes/sledgehammer2doutline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Sledgehammer2dOutline(70, 50);
 
 <br clear="all" /><br/>
 

@@ -112,6 +112,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
+- [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
+- [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
