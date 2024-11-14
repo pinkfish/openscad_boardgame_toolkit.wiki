@@ -145,6 +145,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## T
 
+- [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
 

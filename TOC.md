@@ -216,6 +216,7 @@ Shapes for all sorts of things.
     - [`Bag2dOutline()`](shapes.scad#module-bag2doutline) Mod
     - [`Torch2d()`](shapes.scad#module-torch2d) Mod
     - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
+    - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
     - [`australia_map_length`](shapes.scad#constant-australia_map_length) Const
     - [`australia_map_width`](shapes.scad#constant-australia_map_width) Const
     - [`AustraliaMapWidth()`](shapes.scad#function-australiamapwidth) Func

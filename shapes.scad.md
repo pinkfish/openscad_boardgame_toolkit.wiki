@@ -22,6 +22,7 @@ To use, add the following lines to the beginning of your file:
     - [`Bag2dOutline()`](#module-bag2doutline)
     - [`Torch2d()`](#module-torch2d)
     - [`Torch2dOutline()`](#module-torch2doutline)
+    - [`Teapot2d()`](#module-teapot2d)
     - [`australia_map_length`](#constant-australia_map_length)
     - [`australia_map_width`](#constant-australia_map_width)
     - [`AustraliaMapWidth()`](#function-australiamapwidth)
@@ -372,6 +373,38 @@ An nice 2d torch outline shape.
 
     include <boardgame_toolkit.scad>
     Torch2dOutline(100, 20);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Teapot2d()
+
+**Description:** 
+
+An nice 2d teapor shape.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the teapot
+`width`              | width of the teapot
+`top_width`          | top width of the teapot (default width*6/10)
+`top_length`         | length to the top part of the teapot.
+`top_circle_diameter` | circle of the top part of the teapot
+`handle_rounding`    | rounding amount to use int he top handle
+`handle_width`       | width of the top handle
+`spout_length`       | length of the spout
+`side_handle_length` | length of the side handle
+`side_handle_rounding` | rounding of the bottom part of the handle
+
+**Example 1:** 
+
+<img align="left" alt="Teapot2d() Example 1" src="images/shapes/teapot2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Teapot2d(100, 70);
 
 <br clear="all" /><br/>
 
