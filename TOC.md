@@ -79,6 +79,7 @@ Basic pieces of the board game insert system.
     - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+    - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
     - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
     - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
     - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
@@ -209,6 +210,16 @@ Shapes for all sorts of things.
     - [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
     - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
     - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
+    - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
+    - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
+    - [`Bag2d()`](shapes.scad#module-bag2d) Mod
+    - [`Bag2dOutline()`](shapes.scad#module-bag2doutline) Mod
+    - [`Torch2d()`](shapes.scad#module-torch2d) Mod
+    - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
+    - [`australia_map_length`](shapes.scad#constant-australia_map_length) Const
+    - [`australia_map_width`](shapes.scad#constant-australia_map_width) Const
+    - [`AustraliaMapWidth()`](shapes.scad#function-australiamapwidth) Func
+    - [`AustraliaMap2d()`](shapes.scad#module-australiamap2d) Mod
     
 
 ## 13. [slicing.scad](slicing.scad)

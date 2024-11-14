@@ -113,7 +113,7 @@ grid in the background to keep the label in plave.
 `label`              | the text of the label
 `border`             | how wide the border is around the label (default 2)
 `offset`             | how far in from the sides the text should be (default 4)
-`font`               | the font to use for the text (default "Stencil Std:style=Bold")
+`font`               | the font to use for the text (default [`default_label_font`](base_bgtk.scad#constant-default_label_font))
 `radius`             | the radius of the corners on the label section (default 5)
 `full_height`        | full height of the lid (default false)
 

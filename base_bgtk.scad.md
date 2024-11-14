@@ -16,6 +16,7 @@ To use, add the following lines to the beginning of your file:
 - [`default_lid_thickness`](#constant-default_lid_thickness)
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
+- [`default_label_font`](#constant-default_label_font)
 - [`DefaultValue()`](#function-defaultvalue)
 - [`SHAPE_TYPE_DENSE_HEX`](#constant-shape_type_dense_hex)
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](#constant-shape_type_dense_triangle)
@@ -59,6 +60,14 @@ The default wall thickness for all boxes.
 **Description:** 
 
 The default lid thickness for all boxes.
+
+---
+
+### Constant: default\_label\_font
+
+**Description:** 
+
+The default font to use for labels
 
 ---
 

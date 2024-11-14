@@ -2,11 +2,20 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [U](#u)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
 
 ## A
 
+- [`australia_map_length`](shapes.scad#constant-australia_map_length) Const
+- [`australia_map_width`](shapes.scad#constant-australia_map_width) Const
+- [`AustraliaMap2d()`](shapes.scad#module-australiamap2d) Mod
+- [`AustraliaMapWidth()`](shapes.scad#function-australiamapwidth) Func
 - [`AustralianFlag()`](flags.scad#module-australianflag) Mod
+
+## B
+
+- [`Bag2d()`](shapes.scad#module-bag2d) Mod
+- [`Bag2dOutline()`](shapes.scad#module-bag2doutline) Mod
 
 ## C
 
@@ -23,6 +32,7 @@ An index of Functions, Modules, and Constants by name.
 ## D
 
 - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+- [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
 - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
@@ -112,6 +122,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
+- [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
+- [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
@@ -130,6 +142,11 @@ An index of Functions, Modules, and Constants by name.
 - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
 - [`Sword2d()`](shapes.scad#module-sword2d) Mod
 - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
+
+## T
+
+- [`Torch2d()`](shapes.scad#module-torch2d) Mod
+- [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
 
 ## U
 

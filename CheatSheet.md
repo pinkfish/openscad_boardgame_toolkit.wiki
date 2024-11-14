@@ -4,7 +4,7 @@
 
 ### Section: 
 
-Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud)
+Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) [`default_label_font`](base_bgtk.scad#constant-default_label_font) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud)
 
 ## LibFile: components.scad
 
@@ -83,6 +83,12 @@ Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape
 
 ><code>[MakeTabs](lids_base.scad#module-maketabs)(50, 100, wall\_thickness = 2, lid\_thickness = 2);</code>  
 
+
+## LibFile: shapes.scad
+
+### Section: Shapes
+
+Constants: [`australia_map_length`](shapes.scad#constant-australia_map_length) [`australia_map_width`](shapes.scad#constant-australia_map_width)
 
 ## LibFile: sliding\_box.scad
 
