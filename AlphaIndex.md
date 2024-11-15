@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [O](#o)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
 
 ## A
 
@@ -70,6 +70,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## I
 
+- [`Icosahedron()`](shapes3d.scad#module-icosahedron) Mod
 - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
 - [`InsetLid()`](inset_box.scad#module-insetlid) Mod
 - [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
@@ -111,6 +112,10 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
+
+## O
+
+- [`Octahedron()`](shapes3d.scad#module-octahedron) Mod
 
 ## R
 
@@ -164,8 +169,10 @@ An index of Functions, Modules, and Constants by name.
 ## T
 
 - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
+- [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
+- [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
 
 ## U
 

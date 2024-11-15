@@ -264,7 +264,9 @@ used to build more complicated lids.
 Makes a box with an inset lid.  Handles all the various pieces for making this with tabs.  This will make
 sure the cutouts are only inside the box and in the floor, if you want to cut out the sides of the box
 do this with a difference after making this object.  The children and moves so 0,0,0 is the bottom inside
-of the box to make for easier arithmatic.
+of the box to make for easier arithmatic.  Inside the children of the box you can use the
+ $inner_height , $inner_width, $inner_length = length variables to
+ deal with the box sizes.
 
 **Arguments:** 
 
@@ -410,6 +412,9 @@ build more complicated lids.
 
 Makes a box with an inset lid.  Handles all the various pieces for making this with rabbit clips.
 The children are moved so 0,0,0 is the bottom inside of the box to make for easier arithmatic.
+Inside the children of the box you can use the
+$inner_height , $inner_width, $inner_length = length variables to
+deal with the box sizes.
 
 **Arguments:** 
 

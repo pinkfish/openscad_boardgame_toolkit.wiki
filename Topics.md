@@ -4,7 +4,7 @@ An index of topics, with related functions, modules, and constants.
 
 **C**: [CapBox](#capbox), [CapLid](#caplid)
 
-**D**: [Dividers](#dividers)
+**D**: [Dice](#dice), [Dividers](#dividers)
 
 **F**: [FingerHole](#fingerhole), [Flags](#flags)
 
@@ -32,6 +32,14 @@ An index of topics, with related functions, modules, and constants.
 ### CapLid
 
 - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
+
+### Dice
+
+- [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
+- [`Icosahedron()`](shapes3d.scad#module-icosahedron) Mod
+- [`Octahedron()`](shapes3d.scad#module-octahedron) Mod
+- [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
+- [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
 
 ### Dividers
 

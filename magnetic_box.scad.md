@@ -24,7 +24,9 @@ To use, add the following lines to the beginning of your file:
 
 **Description:** 
 
-Makes a box with holes for the round magnets in the corners.
+Makes a box with holes for the round magnets in the corners. Inside the children of the box you can use the
+ $inner_height , $inner_width, $inner_length = length variables to
+ deal with the box sizes.
 
 **Arguments:** 
 

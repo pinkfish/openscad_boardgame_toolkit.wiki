@@ -257,6 +257,10 @@ in the cutouts.
 
 The children all start from the edge inside the wall width and up from the floor in the box.
 
+Inside the children of the box you can use the
+$inner_height , $inner_width, $inner_length = length variables to
+deal with the box sizes.
+
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does

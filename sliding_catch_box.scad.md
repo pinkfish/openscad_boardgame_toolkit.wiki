@@ -24,6 +24,14 @@ To use, add the following lines to the beginning of your file:
 **Usage:** MakeBoxWithSlidingCatchLid(100, 50, 20);
 
 
+**Description:** 
+
+Creates a box with a sliding catch lid on the top.
+
+Inside the children of the box you can use the
+$inner_height , $inner_width, $inner_length = length variables to
+deal with the box sizes.
+
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does

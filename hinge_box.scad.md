@@ -152,7 +152,9 @@ easier to join onto other parts of the system.
 
 Makes a box with an inset hinge on the side, this is a print in place box with a hinge that will
 make lid hinge onto the top, it is the same height on both sides, child 1 is in the base, child 2
-is in the lid and child 3+ are lid pieces.
+is in the lid and child 3+ are lid pieces.  Inside the children of the box you can use the
+ $inner_height , $inner_width, $inner_length = length variables to
+ deal with the box sizes.
 
 **Arguments:** 
 

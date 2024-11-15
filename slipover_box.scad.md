@@ -28,6 +28,10 @@ To use, add the following lines to the beginning of your file:
 
 Makes the inside of the slip box, this will take a second lid that slides over the outside of the box.
 
+Inside the children of the box you can use the
+$inner_height , $inner_width, $inner_length = length variables to
+deal with the box sizes.
+
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does

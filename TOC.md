@@ -250,6 +250,10 @@ Shapes for all sorts of things.
 3d Shapes for all sorts of things.  
 - [Shapes3d](shapes3d.scad#section-shapes3d)  
     - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
+    - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
+    - [`Octahedron()`](shapes3d.scad#module-octahedron) Mod
+    - [`Icosahedron()`](shapes3d.scad#module-icosahedron) Mod
+    - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
     
 
 ## 14. [slicing.scad](slicing.scad)
