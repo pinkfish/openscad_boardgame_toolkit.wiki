@@ -89,9 +89,10 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
     - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
     - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
-    - [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
+    - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
     - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
     - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
+    - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
     
 
 ## 4. [components.scad](components.scad)
@@ -178,7 +179,15 @@ Shared lid pieces for making lids.
     - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
     - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
     - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
+    - [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
     - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
+    - [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) Const
+    - [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) Const
+    - [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) Const
+    - [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) Const
+    - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
+    - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
+    - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
     - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
@@ -203,7 +212,6 @@ Magnetic box pieces for the magnetic boxes.
 
 Shapes for all sorts of things.  
 - [Shapes](shapes.scad#section-shapes)  
-    - [`DifferenceWithOffset()`](shapes.scad#module-differencewithoffset) Mod
     - [`Sword2d()`](shapes.scad#module-sword2d) Mod
     - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
     - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
@@ -217,10 +225,18 @@ Shapes for all sorts of things.
     - [`Torch2d()`](shapes.scad#module-torch2d) Mod
     - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
     - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
+    - [`Coin2d()`](shapes.scad#module-coin2d) Mod
+    - [`CoinPile2d()`](shapes.scad#module-coinpile2d) Mod
     - [`australia_map_length`](shapes.scad#constant-australia_map_length) Const
     - [`australia_map_width`](shapes.scad#constant-australia_map_width) Const
     - [`AustraliaMapWidth()`](shapes.scad#function-australiamapwidth) Func
     - [`AustraliaMap2d()`](shapes.scad#module-australiamap2d) Mod
+    - [`Rock2d()`](shapes.scad#module-rock2d) Mod
+    - [`ruins_2d_length`](shapes.scad#constant-ruins_2d_length) Const
+    - [`ruins_2d_width`](shapes.scad#constant-ruins_2d_width) Const
+    - [`Ruins2dWidth()`](shapes.scad#function-ruins2dwidth) Func
+    - [`Ruins2d()`](shapes.scad#module-ruins2d) Mod
+    - [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
     
 
 ## 13. [slicing.scad](slicing.scad)

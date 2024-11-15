@@ -9,7 +9,6 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Shapes](#section-shapes)
-    - [`DifferenceWithOffset()`](#module-differencewithoffset)
     - [`Sword2d()`](#module-sword2d)
     - [`Sword2dOutline()`](#module-sword2doutline)
     - [`Crossbow2d()`](#module-crossbow2d)
@@ -23,30 +22,23 @@ To use, add the following lines to the beginning of your file:
     - [`Torch2d()`](#module-torch2d)
     - [`Torch2dOutline()`](#module-torch2doutline)
     - [`Teapot2d()`](#module-teapot2d)
+    - [`Coin2d()`](#module-coin2d)
+    - [`CoinPile2d()`](#module-coinpile2d)
     - [`australia_map_length`](#constant-australia_map_length)
     - [`australia_map_width`](#constant-australia_map_width)
     - [`AustraliaMapWidth()`](#function-australiamapwidth)
     - [`AustraliaMap2d()`](#module-australiamap2d)
+    - [`Rock2d()`](#module-rock2d)
+    - [`ruins_2d_length`](#constant-ruins_2d_length)
+    - [`ruins_2d_width`](#constant-ruins_2d_width)
+    - [`Ruins2dWidth()`](#function-ruins2dwidth)
+    - [`Ruins2d()`](#module-ruins2d)
+    - [`RockWall2d()`](#module-rockwall2d)
 
 
 ## Section: Shapes
 
 Shapes to use in boxes and stuff.
-
-### Module: DifferenceWithOffset()
-
-**Description:** 
-
-Helper function that does an offset with the size inside the difference of the object
-makes it easier for constructing outlines.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`offset`             | how much of an offset, -ve is inside the shape, +ve is outside the shape.
-
----
 
 ### Module: Sword2d()
 
@@ -176,8 +168,8 @@ An outline of a 2d crossbow shape.
 `width`              | width of the cross bow
 `handle_width`       | width of the handle bit (default width/4)
 `head_lenght`        | length of the head (default length/3.5)
-`rounding_head`      | rounding amoubnt on the head (default 2)
-`rounding_handle`    | rounding amount on the handle (default 1)
+`rounding_head`      | rounding amoubnt on the head (default width/5)
+`rounding_handle`    | rounding amount on the handle (default width/10)
 
 **Example 1:** 
 
@@ -410,6 +402,83 @@ An nice 2d teapor shape.
 
 ---
 
+### Module: Coin2d()
+
+**Description:** 
+
+A simple coin icon to use in things.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | the size of the coin
+`text`               | text to put in the coin (default 1)
+`text_size`          | size of the text to use (dewfault size/2)
+
+**Example 1:** 
+
+<img align="left" alt="Coin2d() Example 1" src="images/shapes/coin2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Coin2d(50);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="Coin2d() Example 2" src="images/shapes/coin2d_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Coin2d(50, text = "5");
+
+<br clear="all" /><br/>
+
+---
+
+### Module: CoinPile2d()
+
+**Description:** 
+
+Makes a coin pile to use in other places.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the pile
+`coin_num`           | number of coins in the pile (default 5)
+`rounding`           | how much to round the coins (default (size * 3 / 4) / (calc_coin_num * 2))
+
+**Example 1:** 
+
+<img align="left" alt="CoinPile2d() Example 1" src="images/shapes/coinpile2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CoinPile2d(50);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="CoinPile2d() Example 2" src="images/shapes/coinpile2d_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CoinPile2d(50, coin_num=3);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="CoinPile2d() Example 3" src="images/shapes/coinpile2d_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CoinPile2d(50, coin_num=10);
+
+<br clear="all" /><br/>
+
+---
+
 ### Constant: australia\_map\_length
 
 **Description:** 
@@ -452,6 +521,88 @@ a map of australia
 
     include <boardgame_toolkit.scad>
     AustraliaMap2d(100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Rock2d()
+
+**Description:** 
+
+Makes a rock shape to use in walls and things.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the rock
+`length`             | length of the rock
+`rounding`           | rounding on the edge of the rock (default min(width,lenght)/5)
+
+---
+
+### Constant: ruins\_2d\_length
+
+**Description:** 
+
+The length of the ruins svg
+
+---
+
+### Constant: ruins\_2d\_width
+
+**Description:** 
+
+The length of the ruins svg
+
+---
+
+### Function: Ruins2dWidth()
+
+**Description:** 
+
+Works out the width of the map from the length.
+
+---
+
+### Module: Ruins2d()
+
+**Description:** 
+
+Makes a small ruins image to use in stuff.
+
+**Example 1:** 
+
+<img align="left" alt="Ruins2d() Example 1" src="images/shapes/ruins2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Ruins2d(50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: RockWall2d()
+
+**Description:** 
+
+Makes a nice rock wall
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the rock wall
+`num_rows`           | number of rows (default 10)
+`num_cols`           | numer of cols (default 40)
+
+**Example 1:** 
+
+<img align="left" alt="RockWall2d() Example 1" src="images/shapes/rockwall2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    RockWall2d(50);
 
 <br clear="all" /><br/>
 

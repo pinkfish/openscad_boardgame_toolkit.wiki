@@ -26,6 +26,8 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
+- [`Coin2d()`](shapes.scad#module-coin2d) Mod
+- [`CoinPile2d()`](shapes.scad#module-coinpile2d) Mod
 - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
 - [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
 
@@ -35,13 +37,21 @@ An index of Functions, Modules, and Constants by name.
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
+- [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
 - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
 - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
 - [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
+- [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
+- [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
+- [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) Const
+- [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) Const
+- [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) Const
+- [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) Const
+- [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
-- [`DifferenceWithOffset()`](shapes.scad#module-differencewithoffset) Mod
+- [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
 
 ## F
 
@@ -105,9 +115,15 @@ An index of Functions, Modules, and Constants by name.
 - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
 - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
 - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
+- [`Rock2d()`](shapes.scad#module-rock2d) Mod
+- [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
 - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
 - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
 - [`RoundedBoxOnLength()`](components.scad#module-roundedboxonlength) Mod
+- [`Ruins2d()`](shapes.scad#module-ruins2d) Mod
+- [`Ruins2dWidth()`](shapes.scad#function-ruins2dwidth) Func
+- [`ruins_2d_length`](shapes.scad#constant-ruins_2d_length) Const
+- [`ruins_2d_width`](shapes.scad#constant-ruins_2d_width) Const
 
 ## S
 
@@ -119,8 +135,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
 - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
 - [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) Const
-- [`SHAPE_TYPE_ROUNDED_SQUARE`](base_bgtk.scad#constant-shape_type_rounded_square) Const
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
+- [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod

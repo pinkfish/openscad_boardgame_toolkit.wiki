@@ -26,9 +26,10 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_TRIANGLE`](#constant-shape_type_triangle)
 - [`SHAPE_TYPE_NONE`](#constant-shape_type_none)
 - [`SHAPE_TYPE_SQUARE`](#constant-shape_type_square)
-- [`SHAPE_TYPE_ROUNDED_SQUARE`](#constant-shape_type_rounded_square)
+- [`SHAPE_TYPE_SUPERSHAPE`](#constant-shape_type_supershape)
 - [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
 - [`SHAPE_TYPE_CLOUD`](#constant-shape_type_cloud)
+- [`DifferenceWithOffset()`](#module-differencewithoffset)
 
 
 ### Constant: m\_piece\_wiggle\_room
@@ -150,11 +151,11 @@ Layout a nice set of squares.
 
 ---
 
-### Constant: SHAPE\_TYPE\_ROUNDED\_SQUARE
+### Constant: SHAPE\_TYPE\_SUPERSHAPE
 
 **Description:** 
 
-Layout a nice set of rounded squares.
+Makes a nice [Superformula](https://en.wikipedia.org/wiki/Superformula) shape.
 
 ---
 
@@ -171,6 +172,21 @@ Layout a nice hilbert curve.
 **Description:** 
 
 Makes a nice cloud shape.
+
+---
+
+### Module: DifferenceWithOffset()
+
+**Description:** 
+
+Helper function that does an offset with the size inside the difference of the object
+makes it easier for constructing outlines.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`offset`             | how much of an offset, -ve is inside the shape, +ve is outside the shape.
 
 ---
 

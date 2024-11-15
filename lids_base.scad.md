@@ -13,7 +13,15 @@ To use, add the following lines to the beginning of your file:
     - [`default_lid_layout_width`](#constant-default_lid_layout_width)
     - [`default_lid_aspect_ratio`](#constant-default_lid_aspect_ratio)
     - [`default_lid_shape_thickness`](#constant-default_lid_shape_thickness)
+    - [`default_lid_shape_rounding`](#constant-default_lid_shape_rounding)
     - [`default_lid_shape_type`](#constant-default_lid_shape_type)
+    - [`default_lid_supershape_m1`](#constant-default_lid_supershape_m1)
+    - [`default_lid_supershape_m2`](#constant-default_lid_supershape_m2)
+    - [`default_lid_supershape_n1`](#constant-default_lid_supershape_n1)
+    - [`default_lid_supershape_n2`](#constant-default_lid_supershape_n2)
+    - [`default_lid_supershape_n3`](#constant-default_lid_supershape_n3)
+    - [`default_lid_supershape_a`](#constant-default_lid_supershape_a)
+    - [`default_lid_supershape_b`](#constant-default_lid_supershape_b)
     - [`CloudShape()`](#module-cloudshape)
     - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
@@ -60,11 +68,75 @@ Set this at the top of the file to change the default shape_thickness of the box
 
 ---
 
+### Constant: default\_lid\_shape\_rounding
+
+**Description:** 
+
+Set this at the top of the file to change the default rounding of the box lid.
+
+---
+
 ### Constant: default\_lid\_shape\_type
 
 **Description:** 
 
 Set this at the top of the file to change the default shape type of the box lid.
+
+---
+
+### Constant: default\_lid\_supershape\_m1
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape m1 element
+
+---
+
+### Constant: default\_lid\_supershape\_m2
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape m]2 element
+
+---
+
+### Constant: default\_lid\_supershape\_n1
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape n1 element
+
+---
+
+### Constant: default\_lid\_supershape\_n2
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape n2 element
+
+---
+
+### Constant: default\_lid\_supershape\_n3
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape n3 element
+
+---
+
+### Constant: default\_lid\_supershape\_a
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape a element
+
+---
+
+### Constant: default\_lid\_supershape\_b
+
+**Description:** 
+
+Set this at the top of the file to change the default supershape b element
 
 ---
 
@@ -341,8 +413,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
+    default_lid_shape_rounding = 3;
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_ROUNDED_SQUARE, shape_thickness = 2, shape_width = 11);
+        SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
 
 **Example 13:** 
 
@@ -353,6 +426,27 @@ non-dense layouts.
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
         SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = 11);
+
+**Example 14:** 
+
+<img align="left" alt="LidMeshBasic() Example 14" src="images/lids_base/lidmeshbasic_14.png" width="480" height="360">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2);
+
+**Example 15:** 
+
+<img align="left" alt="LidMeshBasic() Example 15" src="images/lids_base/lidmeshbasic_15.png" width="640" height="480">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
+        SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+        supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
 
 ---
 
