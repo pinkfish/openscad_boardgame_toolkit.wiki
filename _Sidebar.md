@@ -37,6 +37,10 @@
 
 - [shapes.scad](shapes.scad)
 
+**Shapes3d:** 
+
+- [shapes3d.scad](shapes3d.scad)
+
 **Slicing:** 
 
 - [slicing.scad](slicing.scad)

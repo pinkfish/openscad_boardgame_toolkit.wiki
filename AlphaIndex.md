@@ -33,6 +33,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## D
 
+- [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
 - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
@@ -52,6 +53,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
 - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
+- [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
 
 ## F
 

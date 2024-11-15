@@ -34,6 +34,7 @@ To use, add the following lines to the beginning of your file:
     - [`Ruins2dWidth()`](#function-ruins2dwidth)
     - [`Ruins2d()`](#module-ruins2d)
     - [`RockWall2d()`](#module-rockwall2d)
+    - [`D20Outline2d()`](#module-d20outline2d)
 
 
 ## Section: Shapes
@@ -603,6 +604,30 @@ Makes a nice rock wall
 
     include <boardgame_toolkit.scad>
     RockWall2d(50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: D20Outline2d()
+
+**Description:** 
+
+Makes a nice d20 outline for some dice.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the die image
+`offset`             | the size of the walls
+
+**Example 1:** 
+
+<img align="left" alt="D20Outline2d() Example 1" src="images/shapes/d20outline2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    D20Outline2d(10, 0.5);
 
 <br clear="all" /><br/>
 

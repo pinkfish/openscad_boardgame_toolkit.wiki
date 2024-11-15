@@ -12,11 +12,11 @@ Hinge box pieces for the hinge boxes.
 Various modules to generate board game inserts.
 - [magnetic\_box.scad](#11-magnetic_boxscad) ([docs](magnetic_box.scad))
 Magnetic box pieces for the magnetic boxes.
-- [sliding\_box.scad](#14-sliding_boxscad) ([docs](sliding_box.scad))
+- [sliding\_box.scad](#15-sliding_boxscad) ([docs](sliding_box.scad))
 Sliding box pieces for the sliding boxes.
-- [sliding\_catch\_box.scad](#15-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
+- [sliding\_catch\_box.scad](#16-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
 Sliding catch box pieces for the sliding catch boxes.
-- [slipover\_box.scad](#16-slipover_boxscad) ([docs](slipover_box.scad))
+- [slipover\_box.scad](#17-slipover_boxscad) ([docs](slipover_box.scad))
 Slipover box pieces for the slipover boxes.
 
 **Basics:** 
@@ -45,9 +45,14 @@ Divider pieces for the dividers.
 - [shapes.scad](#12-shapesscad) ([docs](shapes.scad))
 Shapes for all sorts of things.
 
+**Shapes3d:** 
+
+- [shapes3d.scad](#13-shapes3dscad) ([docs](shapes3d.scad))
+3d Shapes for all sorts of things.
+
 **Slicing:** 
 
-- [slicing.scad](#13-slicingscad) ([docs](slicing.scad))
+- [slicing.scad](#14-slicingscad) ([docs](slicing.scad))
 Pieces for slicing a model into sections to print on smaller print areas.
 
 **Miscellaneous:** 
@@ -237,9 +242,17 @@ Shapes for all sorts of things.
     - [`Ruins2dWidth()`](shapes.scad#function-ruins2dwidth) Func
     - [`Ruins2d()`](shapes.scad#module-ruins2d) Mod
     - [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
+    - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
     
 
-## 13. [slicing.scad](slicing.scad)
+## 13. [shapes3d.scad](shapes3d.scad)
+
+3d Shapes for all sorts of things.  
+- [Shapes3d](shapes3d.scad#section-shapes3d)  
+    - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
+    
+
+## 14. [slicing.scad](slicing.scad)
 
 Pieces for slicing a model into sections to print on smaller print areas.  
 - [Slicing](slicing.scad#section-slicing)  
@@ -247,7 +260,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
     - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
     
 
-## 14. [sliding\_box.scad](sliding_box.scad)
+## 15. [sliding\_box.scad](sliding_box.scad)
 
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
@@ -259,7 +272,7 @@ Sliding box pieces for the sliding boxes.
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 
-## 15. [sliding\_catch\_box.scad](sliding_catch_box.scad)
+## 16. [sliding\_catch\_box.scad](sliding_catch_box.scad)
 
 Sliding catch box pieces for the sliding catch boxes.  
 - [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
@@ -268,7 +281,7 @@ Sliding catch box pieces for the sliding catch boxes.
     - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
 
-## 16. [slipover\_box.scad](slipover_box.scad)
+## 17. [slipover\_box.scad](slipover_box.scad)
 
 Slipover box pieces for the slipover boxes.  
 - [SlipBox](slipover_box.scad#section-slipbox)  
