@@ -109,6 +109,7 @@ Various modules to generate board game inserts.
     - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
     - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
     - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
+    - [`CuboidWithIndentsBottom()`](components.scad#module-cuboidwithindentsbottom) Mod
     - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
     - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
     - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod

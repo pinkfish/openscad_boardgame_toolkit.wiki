@@ -31,6 +31,7 @@ An index of Functions, Modules, and Constants by name.
 - [`CoinPile2d()`](shapes.scad#module-coinpile2d) Mod
 - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
 - [`Crossbow2dOutline()`](shapes.scad#module-crossbow2doutline) Mod
+- [`CuboidWithIndentsBottom()`](components.scad#module-cuboidwithindentsbottom) Mod
 
 ## D
 

@@ -18,6 +18,7 @@ To use, add the following lines to the beginning of your file:
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`CircleWithIndents()`](#module-circlewithindents)
+    - [`CuboidWithIndentsBottom()`](#module-cuboidwithindentsbottom)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
     - [`HexGridWithCutouts()`](#module-hexgridwithcutouts)
@@ -197,6 +198,44 @@ Makes a nice cylinder with finger holes bits at the spexific angles.
 
     include <boardgame_toolkit.scad>
     CylinderWithIndents(15, 10, finger_holes = [30, 210]);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: CuboidWithIndentsBottom()
+
+**Description:** 
+
+Makes a nice cuboid with finger holes bits at the specific sides, this anchors to the bottom.
+The holes are at:
+[top=0, topright=1, right=2, bottomright=3, bottom=4,
+   bottomleft=5, left=6, topleft=7 ]
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the cuboid
+`finger_holes`       | finger holes at the specified places
+`finger_hole_height` | how much to move it up from the bottom finger_hole_radius =
+`the radius to use for the finger holes`
+
+**Example 1:** 
+
+<img align="left" alt="CuboidWithIndentsBottom() Example 1" src="images/components/cuboidwithindentsbottom.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 5], finger_holes = [1, 5]);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="CuboidWithIndentsBottom() Example 2" src="images/components/cuboidwithindentsbottom_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 5], finger_holes = [0, 4]);
 
 <br clear="all" /><br/>
 
