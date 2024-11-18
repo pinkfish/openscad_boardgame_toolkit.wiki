@@ -25,6 +25,7 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
+- [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
 - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
 - [`Coin2d()`](shapes.scad#module-coin2d) Mod
 - [`CoinPile2d()`](shapes.scad#module-coinpile2d) Mod

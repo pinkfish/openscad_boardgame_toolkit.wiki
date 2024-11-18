@@ -17,6 +17,7 @@ To use, add the following lines to the beginning of your file:
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`RegularPolygon()`](#module-regularpolygon)
+    - [`CircleWithIndents()`](#module-circlewithindents)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
     - [`HexGridWithCutouts()`](#module-hexgridwithcutouts)
@@ -150,6 +151,9 @@ Creates a regular polygon with specific height/width and number of edges.
 `width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
 `height`             | how high to create the item
 `shape_edges`        | number of edges for the polygon
+`finger_holes`       | finger holes to put on the specific edges, from 0-shapeedges
+`finger_hole_height` | height of the finger holes
+`finger_hole_radius` | the radius of the finger holes
 
 **Example 1:** 
 
@@ -157,6 +161,42 @@ Creates a regular polygon with specific height/width and number of edges.
 
     include <boardgame_toolkit.scad>
     RegularPolygon(10, 5, shape_edges = 6);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="RegularPolygon() Example 2" src="images/components/regularpolygon_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    RegularPolygon(10, 5, shape_edges = 6, finger_holes = [0, 3]);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: CircleWithIndents()
+
+**Description:** 
+
+Makes a nice cylinder with finger holes bits at the spexific angles.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the circle
+`height`             | of the cylinder
+`finger_holes`       | finger holes at the specified degrees.
+`finger_hole_height` | how much to move it up from the bottom
+`finger_hole_radius` | the radius to use for the finger holes
+
+**Example 1:** 
+
+<img align="left" alt="CircleWithIndents() Example 1" src="images/components/circlewithindents.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CylinderWithIndents(15, 10, finger_holes = [30, 210]);
 
 <br clear="all" /><br/>
 
@@ -290,11 +330,10 @@ middle.
 -------------------- | ------------
 `radius`             | radius of the hole
 `height`             | height of the wall
-`wall_thickness`     | this is used as an offset to move in from the wall by this amount to cut through it (default 2)
-`rounding_radius`    | rounding radius at the top of the hole (default 3)
-`orient`             | orintation of the hole, from BSOL2 (default UP)
-`spin`               | spin of the hole, from BSOL2 (default 0)
-`anchor`             | location to anchor everything (from BSOL2)
+`wall_thickness`     | this is used as an offset to move in from the wall by this amount to cut through it (default
+`2) rounding_radius` | rounding radius at the top of the hole (default 3) orient = orintation of the hole, from
+`BSOL2 (default UP) spin` | spin of the hole, from BSOL2 (default 0) anchor = location to anchor everything
+`(from BSOL2)`      
 
 **Example 1:** 
 
