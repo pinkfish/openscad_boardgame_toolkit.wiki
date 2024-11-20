@@ -245,6 +245,8 @@ Shapes for all sorts of things.
     - [`Ruins2d()`](shapes.scad#module-ruins2d) Mod
     - [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
     - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
+    - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
+    - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
     
 
 ## 13. [shapes3d.scad](shapes3d.scad)

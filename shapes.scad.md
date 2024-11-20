@@ -35,6 +35,8 @@ To use, add the following lines to the beginning of your file:
     - [`Ruins2d()`](#module-ruins2d)
     - [`RockWall2d()`](#module-rockwall2d)
     - [`D20Outline2d()`](#module-d20outline2d)
+    - [`HalfEye2d()`](#module-halfeye2d)
+    - [`SideEye2d()`](#module-sideeye2d)
 
 
 ## Section: Shapes
@@ -628,6 +630,76 @@ Makes a nice d20 outline for some dice.
 
     include <boardgame_toolkit.scad>
     D20Outline2d(10, 0.5);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: HalfEye2d()
+
+**Description:** 
+
+Makes a single eye for use in various things where eyes are needed.  This is a half eye on an angle.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`angle`              | angle the eye is on
+`outer_size`         | size of the outside circle.
+`inner_size`         | size of the inside circle
+`pupil_size`         | size of the pupil
+
+**Example 1:** 
+
+<img align="left" alt="HalfEye2d() Example 1" src="images/shapes/halfeye2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HalfEye2d(30);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="HalfEye2d() Example 2" src="images/shapes/halfeye2d_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HalfEye2d(60);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SideEye2d()
+
+**Description:** 
+
+Makes a single eye for use in various things where eyes are needed.  This is a half eye on an angle.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`angle`              | angle the pupil is at
+`outer_size`         | size of the outside circle.
+`inner_size`         | size of the inside circle
+`pupil_size`         | size of the pupil
+
+**Example 1:** 
+
+<img align="left" alt="SideEye2d() Example 1" src="images/shapes/sideeye2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SideEye2d(30);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="SideEye2d() Example 2" src="images/shapes/sideeye2d_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SideEye2d(90);
 
 <br clear="all" /><br/>
 

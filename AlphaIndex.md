@@ -64,6 +64,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## H
 
+- [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
@@ -149,6 +150,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
+- [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
