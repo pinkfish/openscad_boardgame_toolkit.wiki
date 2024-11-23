@@ -248,6 +248,8 @@ Shapes for all sorts of things.
     - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
     - [`SawBlade2d()`](shapes.scad#module-sawblade2d) Mod
     - [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
+    - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
+    - [`Anvil2d()`](shapes.scad#module-anvil2d) Mod
     - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
     - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
     - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod

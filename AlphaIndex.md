@@ -6,6 +6,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## A
 
+- [`Anvil2d()`](shapes.scad#module-anvil2d) Mod
 - [`australia_map_length`](shapes.scad#constant-australia_map_length) Const
 - [`australia_map_width`](shapes.scad#constant-australia_map_width) Const
 - [`AustraliaMap2d()`](shapes.scad#module-australiamap2d) Mod
@@ -66,6 +67,7 @@ An index of Functions, Modules, and Constants by name.
 ## H
 
 - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
+- [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod

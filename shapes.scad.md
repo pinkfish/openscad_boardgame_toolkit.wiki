@@ -37,6 +37,8 @@ To use, add the following lines to the beginning of your file:
     - [`D20Outline2d()`](#module-d20outline2d)
     - [`SawBlade2d()`](#module-sawblade2d)
     - [`SawBlade2dOutline()`](#module-sawblade2doutline)
+    - [`Handshake2d()`](#module-handshake2d)
+    - [`Anvil2d()`](#module-anvil2d)
     - [`HalfEye2d()`](#module-halfeye2d)
     - [`SideEye2d()`](#module-sideeye2d)
     - [`CloudShape2d()`](#module-cloudshape2d)
@@ -682,6 +684,62 @@ Makes a nice 2d saw blade.
 
     include <boardgame_toolkit.scad>
     SawBlade2d(50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Handshake2d()
+
+**Description:** 
+
+Creates two hands shaking hands.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the hands.
+
+**Example 1:** 
+
+<img align="left" alt="Handshake2d() Example 1" src="images/shapes/handshake2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Handshake2d(30);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Anvil2d()
+
+**Description:** 
+
+Makes a nice 2d anvil.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the anvil
+`with_hammer`        | show a hammer on the anvil and spark too
+
+**Example 1:** 
+
+<img align="left" alt="Anvil2d() Example 1" src="images/shapes/anvil2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Anvil2d(30);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="Anvil2d() Example 2" src="images/shapes/anvil2d_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Anvil2d(30, with_hammer = true);
 
 <br clear="all" /><br/>
 
