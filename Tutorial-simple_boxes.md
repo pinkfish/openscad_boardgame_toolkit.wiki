@@ -5,11 +5,9 @@
     - [Simple box](#simple-box)
     - [Simple box, rounded cutout](#simple-box-rounded-cutout)
     - [Simple Box with finger cutout](#simple-box-with-finger-cutout)
-    - [Hex box sliding lid](#hex-box-sliding-lid)
     - [Simple box with 2x2 compartments](#simple-box-with-2x2-compartments)
   - [Tabbed Boxes](#tabbed-boxes)
     - [Simple tabbed box](#simple-tabbed-box)
-    - [Tabbed hex box](#tabbed-hex-box)
   - [Capped box](#capped-box)
   - [Slipover box](#slipover-box)
   - [Sliding Catch box](#sliding-catch-box)
@@ -130,31 +128,6 @@ MoneyBox();
 ```
 ![Figure 3](images/tutorials/simple_boxes_3.png)
 
-### Hex box sliding lid
-
-This creates a hex box bounded by the size of the hexes themselves.
-
-```openscad
-include <boardgame_toolkit.scad>
-
-hex_section_height = 20;
-tile_width = 29;
-
-module HexBox()
-{
-    MakeHexBoxWithSlidingLid(rows = 5, cols = 3, tile_width = tile_width, height = hex_section_height, push_block_height = 1);
-    text_str = "Track";
-    text_width = 80;
-    text_height = 20;
-    translate([0, 3 * tile_width + 10, 0])
-        SlidingLidWithLabelForHexBox(rows = 5, cols = 3, tile_width = tile_width, 
-            text_width = text_width, text_height = text_height, text_str = text_str);
-}
-
-HexBox();
-```
-![Figure 4](images/tutorials/simple_boxes_4.png)
-
 ### Simple box with 2x2 compartments
 
 Creates a box with a 2x2 grid compartments.
@@ -189,7 +162,7 @@ module GridBox()
 GridBox();
 
 ```
-![Figure 5](images/tutorials/simple_boxes_5.png)
+![Figure 4](images/tutorials/simple_boxes_4.png)
 
 ## Tabbed Boxes
 
@@ -227,36 +200,8 @@ module TabbedBox()
 TabbedBox();
 
 ```
-![Figure 6](images/tutorials/simple_boxes_6.png)
+![Figure 5](images/tutorials/simple_boxes_5.png)
 
-### Tabbed hex box
-
-Create a tabbed hex box with a cut of the entire inside of the box.   This also makes the matching tabbed
-lid.
-
-```openscad
-include <boardgame_toolkit.scad>
-
-wall_thickness = 2;
-tile_width = 29;
-
-top_section_height = 20;
-
-module TabbedHexBox()
-{
-    MakeHexBoxWithInsetLidTabbed(rows = 5, cols = 3, tile_width = tile_width, height = top_section_height, push_block_height = 1);
-    text_str = "Tabbed";
-    text_width = 80;
-    text_height = 20;
-    translate([ 0, 3 * tile_width + 15, 0 ]) InsetLidTabbedWithLabelForHexBox(
-        rows = 5, cols = 3, tile_width = tile_width, text_width = text_width,
-        text_height = text_height, text_str = text_str, label_rotated = false);
-}
-
-TabbedHexBox();
-
-```
-![Figure 7](images/tutorials/simple_boxes_7.png)
 
 ## Capped box
 
@@ -278,7 +223,7 @@ MakeBoxWithCapLid(width = canvas_piece_box_width, length = canvas_piece_box_leng
                         length = canvas_piece_box_length - wall_thickness * 2, height = canvas_piece_box_height,
                         radius = 5);
 ```
-![Figure 8](images/tutorials/simple_boxes_8.png)
+![Figure 6](images/tutorials/simple_boxes_6.png)
 
 
 ## Slipover box
@@ -300,7 +245,7 @@ MakeBoxWithSlipoverLid(width = canvas_piece_box_width, length = canvas_piece_box
                         length = canvas_piece_box_length - wall_thickness * 2, height = canvas_piece_box_height,
                         radius = 5);
 ```
-![Figure 9](images/tutorials/simple_boxes_9.png)
+![Figure 7](images/tutorials/simple_boxes_7.png)
 
 ## Sliding Catch box
 
@@ -321,7 +266,7 @@ MakeBoxWithSlidingCatchLid(width = canvas_piece_box_width, length = canvas_piece
                         length = canvas_piece_box_length - wall_thickness * 2, height = canvas_piece_box_height,
                         radius = 5);
 ```
-![Figure 10](images/tutorials/simple_boxes_10.png)
+![Figure 8](images/tutorials/simple_boxes_8.png)
 
 ## Magnetic box
 
@@ -349,7 +294,7 @@ MakeBoxWithMagneticLid(width = canvas_piece_box_width, length = canvas_piece_box
     }
 }
 ```
-![Figure 11](images/tutorials/simple_boxes_11.png)
+![Figure 9](images/tutorials/simple_boxes_9.png)
 
 ## Rabbit Clip box
 
@@ -372,7 +317,7 @@ MakeBoxWithInsetLidRabbitClip(width = canvas_piece_box_width, length = canvas_pi
                         radius = 5);
 }
 ```
-![Figure 12](images/tutorials/simple_boxes_12.png)
+![Figure 10](images/tutorials/simple_boxes_10.png)
 
 ## Hinge box
 
@@ -400,4 +345,4 @@ MakeBoxAndLidWithInsetHinge(width = canvas_piece_box_width, length = canvas_piec
     cube([canvas_piece_box_width - wall_thickness * 4,canvas_piece_box_length - wall_thickness * 2,canvas_piece_box_height]);
 }
 ```
-![Figure 13](images/tutorials/simple_boxes_13.png)
+![Figure 11](images/tutorials/simple_boxes_11.png)

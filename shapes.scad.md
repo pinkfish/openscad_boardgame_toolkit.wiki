@@ -35,8 +35,12 @@ To use, add the following lines to the beginning of your file:
     - [`Ruins2d()`](#module-ruins2d)
     - [`RockWall2d()`](#module-rockwall2d)
     - [`D20Outline2d()`](#module-d20outline2d)
+    - [`SawBlade2d()`](#module-sawblade2d)
+    - [`SawBlade2dOutline()`](#module-sawblade2doutline)
     - [`HalfEye2d()`](#module-halfeye2d)
     - [`SideEye2d()`](#module-sideeye2d)
+    - [`CloudShape2d()`](#module-cloudshape2d)
+    - [`ShapeByType()`](#module-shapebytype)
 
 
 ## Section: Shapes
@@ -635,6 +639,54 @@ Makes a nice d20 outline for some dice.
 
 ---
 
+### Module: SawBlade2d()
+
+**Description:** 
+
+Makes a nice 2d saw blade.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the saw blade
+`inner_spindle_size` | size of the inside spindle (default size/10)
+
+**Example 1:** 
+
+<img align="left" alt="SawBlade2d() Example 1" src="images/shapes/sawblade2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SawBlade2d(50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SawBlade2dOutline()
+
+**Description:** 
+
+Makes a nice 2d saw blade.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the saw blade
+`inner_spindle_size` | size of the inside spindle (default size/10)
+
+**Example 1:** 
+
+<img align="left" alt="SawBlade2dOutline() Example 1" src="images/shapes/sawblade2doutline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SawBlade2d(50);
+
+<br clear="all" /><br/>
+
+---
+
 ### Module: HalfEye2d()
 
 **Description:** 
@@ -702,6 +754,178 @@ Makes a single eye for use in various things where eyes are needed.  This is a h
     SideEye2d(90);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: CloudShape2d()
+
+**Description:** 
+
+Makes a cloud object.  This object was made by Twanne on thingiverse:
+https://www.thingiverse.com/thing:641665/files
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | The width of the cloud. This also determine the height, because the height is half the width.
+`height`             | Height of the object.
+`line_width`         | width of the outside line (0 if no line)
+
+**Example 1:** 
+
+<img align="left" alt="CloudShape2d() Example 1" src="images/shapes/cloudshape2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CloudShape2d(100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: ShapeByType()
+
+**Description:** 
+
+Creates shapes by a specific type to use in the lids.  This is pulled out so the shape creation
+layout are handled independantly.
+
+**Example 1:** 
+
+<img align="left" alt="ShapeByType() Example 1" src="images/shapes/shapebytype.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = 10);
+
+**Example 2:** 
+
+<img align="left" alt="ShapeByType() Example 2" src="images/shapes/shapebytype_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
+
+**Example 3:** 
+
+<img align="left" alt="ShapeByType() Example 3" src="images/shapes/shapebytype_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
+
+**Example 4:** 
+
+<img align="left" alt="ShapeByType() Example 4" src="images/shapes/shapebytype_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+
+**Example 5:** 
+
+<img align="left" alt="ShapeByType() Example 5" src="images/shapes/shapebytype_5.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
+
+**Example 6:** 
+
+<img align="left" alt="ShapeByType() Example 6" src="images/shapes/shapebytype_6.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+
+**Example 7:** 
+
+<img align="left" alt="ShapeByType() Example 7" src="images/shapes/shapebytype_7.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
+
+**Example 8:** 
+
+<img align="left" alt="ShapeByType() Example 8" src="images/shapes/shapebytype_8.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
+
+**Example 9:** 
+
+<img align="left" alt="ShapeByType() Example 9" src="images/shapes/shapebytype_9.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, shape_aspect_ratio=1.25);
+
+**Example 10:** 
+
+<img align="left" alt="ShapeByType() Example 10" src="images/shapes/shapebytype_10.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, shape_aspect_ratio=1);
+
+**Example 11:** 
+
+<img align="left" alt="ShapeByType() Example 11" src="images/shapes/shapebytype_11.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+
+**Example 12:** 
+
+<img align="left" alt="ShapeByType() Example 12" src="images/shapes/shapebytype_12.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    default_lid_shape_rounding = 3;
+    ShapeByType(shape_type= SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+
+**Example 13:** 
+
+<img align="left" alt="ShapeByType() Example 13" src="images/shapes/shapebytype_13.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = 11);
+
+**Example 14:** 
+
+<img align="left" alt="ShapeByType() Example 14" src="images/shapes/shapebytype_14.png" width="480" height="360">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2);
+
+**Example 15:** 
+
+<img align="left" alt="ShapeByType() Example 15" src="images/shapes/shapebytype_15.png" width="640" height="480">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+        supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
 
 ---
 

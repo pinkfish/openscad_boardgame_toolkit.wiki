@@ -15,6 +15,7 @@ To use, add the following lines to the beginning of your file:
     - [`CapBoxDefaultLidWallThickness()`](#function-capboxdefaultlidwallthickness)
     - [`MakeBoxWithCapLid()`](#module-makeboxwithcaplid)
     - [`CapBoxLid()`](#module-capboxlid)
+    - [`CapBoxLidWithLabelAndCustomShape()`](#module-capboxlidwithlabelandcustomshape)
     - [`CapBoxLidWithLabel()`](#module-capboxlidwithlabel)
 
 
@@ -159,6 +160,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`lid_roudning`       | how much to round the edge of the lid (default wall_thickness / 2)
+`lid_inner_rounding` | how much to round the inside of the box (default calc_lid_wall_thickness/2)
 
 **Example 1:** 
 
@@ -189,6 +192,56 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 ---
 
+### Module: CapBoxLidWithLabelAndCustomShape()
+
+**Topics:** [CapBox](Topics#capbox)
+
+**Usage:** CapBoxLidWithLabelAndCustomShape(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+
+
+**Description:** 
+
+Lid for a cap box, small cap to go on the box with finger cutouts.  This uses the first
+child as the shape for repeating on the lid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | inside width of the box
+`height`             | outside height of the box
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`cap_height`         | height of the cap on the box (default 10)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
+`finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`label_radius`       | radius of the label corners (default 5)
+`label_border`       | border of the item (default 2)
+`label_offset`       | offset in from the edge for the label (default 4)
+`label_rotated`      | if the label is rotated (default false)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+
+**Example 1:** 
+
+<img align="left" alt="CapBoxLidWithLabelAndCustomShape() Example 1" src="images/cap_box/capboxlidwithlabelandcustomshape.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    CapBoxLidWithLabelAndCustomShape(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog") {
+      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
+
+---
+
 ### Module: CapBoxLidWithLabel()
 
 **Topics:** [CapBox](Topics#capbox)
@@ -214,9 +267,9 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
-`label_radius`       | radius of the label corners (default 12)
+`label_radius`       | radius of the label corners (default 5)
 `border`             | border of the item (default 2)
-`offset`             | offset in from the edge for the label (default 4)
+`label_offset`       | offset in from the edge for the label (default 4)
 `label_rotated`      | if the label is rotated (default false)
 `layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
@@ -232,6 +285,28 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
     include <boardgame_toolkit.scad>
     CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog");
+
+**Example 2:** 
+
+<img align="left" alt="CapBoxLidWithLabel() Example 2" src="images/cap_box/capboxlidwithlabel_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog");
+
+**Example 3:** 
+
+<img align="left" alt="CapBoxLidWithLabel() Example 3" src="images/cap_box/capboxlidwithlabel_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    default_lid_shape_type = SHAPE_TYPE_CIRCLE;
+    default_lid_shape_thickness = 1;
+    default_lid_shape_width = 13;
+    default_lid_layout_width = 10;
+    CapBoxLidWithLabel(120, 70, 30, text_width = 70, text_height = 20, text_str = "Cards");
 
 ---
 

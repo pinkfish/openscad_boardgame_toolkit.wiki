@@ -11,14 +11,13 @@ To use, add the following lines to the beginning of your file:
 1. [Section: TabbedBox](#section-tabbedbox)
     - [`InsetLid()`](#module-insetlid)
     - [`InsetLidTabbed()`](#module-insetlidtabbed)
+    - [`InsetLidTabbedWithLabelAndCustomShape()`](#module-insetlidtabbedwithlabelandcustomshape)
     - [`InsetLidTabbedWithLabel()`](#module-insetlidtabbedwithlabel)
-    - [`InsetLidTabbedForHexBox()`](#module-insetlidtabbedforhexbox)
-    - [`InsetLidTabbedWithLabelForHexBox()`](#module-insetlidtabbedwithlabelforhexbox)
     - [`MakeBoxWithInsetLidTabbed()`](#module-makeboxwithinsetlidtabbed)
     - [`InsetLidRabbitClip()`](#module-insetlidrabbitclip)
-    - [`InsetLidRabbitWithLabel()`](#module-insetlidrabbitwithlabel)
+    - [`InsetLidRabbitClipWithLabelAndCustomShape()`](#module-insetlidrabbitclipwithlabelandcustomshape)
+    - [`InsetLidRabbitClipWithLabel()`](#module-insetlidrabbitclipwithlabel)
     - [`MakeBoxWithInsetLidRabbitClip()`](#module-makeboxwithinsetlidrabbitclip)
-    - [`MakeHexBoxWithInsetLidTabbed()`](#module-makehexboxwithinsetlidtabbed)
 
 
 ## Section: TabbedBox
@@ -47,7 +46,7 @@ top.
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far the side is inset from the edge of the box (default 1)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`lid_size_spacing`   | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
 
@@ -81,7 +80,7 @@ Makes an inset lid with the tabes on the side.
 `lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far to inset the lid (default 1)
-`lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
@@ -97,6 +96,58 @@ Makes an inset lid with the tabes on the side.
     InsetLidTabbed(30, 100);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: InsetLidTabbedWithLabelAndCustomShape()
+
+**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
+
+**Usage:** InsetLidTabbedWithLabelAndCustomShape(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+
+
+**Description:** 
+
+Lid for a cap box, small cap to go on the box with finger cutouts.  This uses the first
+child as the shape for repeating on the lid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | outside length of the box
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`label_radius`       | radius of the label corners (default 5)
+`label_border`       | border of the item (default 2)
+`label_offset`       | offset in from the edge for the label (default 4)
+`label_rotated`      | if the label is rotated (default false)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`tab_height`         | height of the tabs (default 6)
+`tab_length`         | length of the tabs (default 10)
+`inset`              | inset of the edge (default 1)
+`make_tab_width`     | makes tabes on thr width (default false)
+`make_tab_length`    | makes tabs on the length (default true)
+`prism_width`        | width of the prism in the tab. (default 0.75)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+
+**Example 1:** 
+
+<img align="left" alt="InsetLidTabbedWithLabelAndCustomShape() Example 1" src="images/inset_box/insetlidtabbedwithlabelandcustomshape.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    InsetLidTabbedWithLabelAndCustomShape(100, 50, text_width = 70, text_height = 20, text_str = "Frog") {
+      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
 
 ---
 
@@ -127,8 +178,8 @@ build more complicated lids.
 `lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
-`border`             | how wide the border strip on the label should be (default 2)
-`offset`             | how far inside the border the label should be (degault 4)
+`label_border`       | how wide the border strip on the label should be (default 2)
+`label_offset`       | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated, default to false
 `tab_height`         | height of the tabs (default 6)
 `tab_length`         | length of the tabs (default 10)
@@ -151,102 +202,6 @@ build more complicated lids.
     include <boardgame_toolkit.scad>
     InsetLidTabbedWithLabel(
         width = 100, length = 100, lid_thickness = 3, text_width = 60,
-        text_height = 30, text_str = "Trains", label_rotated = false);
-
----
-
-### Module: InsetLidTabbedForHexBox()
-
-**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
-
-**Usage:** 
-
-- InsetLidTabbedForHexBox(5, 7, 29);
-
-**Description:** 
-
-Creates a inset tabbed lid for use with a hex box, sets up the sizes correctly to match the
-the hex row/col set.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`rows`               | number of rows to generate
-`cols`               | number of cols to generate
-`tile_width`         | width of the tiles
-`lid_thickness`      | height of the lid (defaults to 3)
-`wall_thickness`     | thickness of the walls (defaults to 2)
-`spacing`            | spacing between the hexes
-`tab_height`         | height of the tabs (default 6)
-`tab_length`         | length of the tabs (default 10)
-`inset`              | inset of the edge (default 1)
-`make_tab_width`     | makes tabes on thr width (default false)
-`make_tab_length`    | makes tabs on the length (default true)
-`prism_width`        | width of the prism in the tab. (default 0.75)
-`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-
-**Example 1:** 
-
-<img align="left" alt="InsetLidTabbedForHexBox() Example 1" src="images/inset_box/insetlidtabbedforhexbox.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    InsetLidTabbedForHexBox(rows = 5, cols = 2, tile_width = 29);
-
-<br clear="all" /><br/>
-
----
-
-### Module: InsetLidTabbedWithLabelForHexBox()
-
-**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
-
-**Usage:** 
-
-- InsetLidTabbedWithLabelForHexBox(rows = 3, cols = 4, tile_width = 29, lid_thickness = 3, text_width = 60,
-- text_height = 30, text_str = "Trains", label_rotated = false);
-
-**Description:** 
-
-This is a composite method that joins together the other pieces to make a simple inset tabbed
-lid with a label and a hex grid. The children to this as also pulled out of the lid so can be
-used to build more complicated lids.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`rows`               | number of rows to generate
-`cols`               | number of cols to generate
-`tile_width`         | width of the tiles
-`lid_thickness`      | height of the lid (defaults to 3)
-`wall_thickness`     | thickness of the walls (defaults to 2)
-`spacing`            | spacing between the hexes
-`text_width`         | width of the text section
-`text_height`        | length of the text section
-`text_str`           | The string to write
-`lid_thickness`      | height of the lid (default 3)
-`lid_boundary`       | how much boundary should be around the pattern (default 10)
-`label_radius`       | radius of the rounded corner for the label section (default 12)
-`border`             | how wide the border strip on the label should be (default 2)
-`offset`             | how far inside the border the label should be (degault 4)
-`label_rotated`      | if the label should be rotated (default false)
-`wall_thickness`     | how wide the walls are (default 2)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
-`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-
-**Example 1:** 
-
-<img align="left" alt="InsetLidTabbedWithLabelForHexBox() Example 1" src="images/inset_box/insetlidtabbedwithlabelforhexbox.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    InsetLidTabbedWithLabelForHexBox(
-        cols = 3, rows = 4, tile_width = 29, lid_thickness = 3, text_width = 60,
         text_height = 30, text_str = "Trains", label_rotated = false);
 
 ---
@@ -284,7 +239,7 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `prism_width`        | width of the prism to generate (default 0.75)
 `tab_length`         | how long the tab is (default 10)
 `stackable`          | should we pull a piece out the bottom of the box to let this stack (default false)
-`lid_size_spacing`   | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
@@ -319,7 +274,7 @@ Makes an inset lid with the tabes on the side.
 `lid_thickness`      | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far to inset the lid (default 1)
-`lid_size_spacing`   | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_rabbit_width`  | makes tabes on thr width (default false)
 `make_rabbit_length` | makes tabs on the length (default true)
 `rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
@@ -342,14 +297,69 @@ Makes an inset lid with the tabes on the side.
 
 ---
 
-### Module: InsetLidRabbitWithLabel()
+### Module: InsetLidRabbitClipWithLabelAndCustomShape()
+
+**Topics:** [RabbitClipBox](Topics#rabbitclipbox)
+
+**Usage:** InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+
+
+**Description:** 
+
+Lid for an inset lid with a rabbit clip.  This handles the first child as the pattern for the
+lid and the following items as children to the lid itself.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | inside width of the box
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`label_radius`       | radius of the label corners (default 5)
+`label_border`       | border of the item (default 2)
+`label_offset`       | offset in from the edge for the label (default 4)
+`label_rotated`      | if the label is rotated (default false)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`make_rabbit_width`  | makes tabes on thr width (default false)
+`make_rabbit_length` | makes tabs on the length (default true)
+`rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
+`rabbit_width`       | width of the rabbit piece (crosswise direction) (default 7)
+`rabbit_lock`        | if the rabbit should habe a locking piece on it (default false)
+`rabbit_compression` | how much sideway give on the rabbit (default 0.1)
+`rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
+`rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
+`rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+
+**Example 1:** 
+
+<img align="left" alt="InsetLidRabbitClipWithLabelAndCustomShape() Example 1" src="images/inset_box/insetlidrabbitclipwithlabelandcustomshape.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text_width = 70, text_height = 20, text_str = "Frog") {
+      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
+
+---
+
+### Module: InsetLidRabbitClipWithLabel()
 
 **Topics:** [RabbitClipBox](Topics#rabbitclipbox)
 
 **Usage:** 
 
-- InsetLidRabbitWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30, text_str
-- = "Trains", label_rotated = false);
+- InsetLidRabbitClipWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30,
+- text_str = "Trains", label_rotated = false);
 
 **Description:** 
 
@@ -369,8 +379,8 @@ build more complicated lids.
 `lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `label_radius`       | radius of the rounded corner for the label section (default 12)
-`border`             | how wide the border strip on the label should be (default 2)
-`offset`             | how far inside the border the label should be (degault 4)
+`label_border`       | how wide the border strip on the label should be (default 2)
+`label_offset`       | how far inside the border the label should be (degault 4)
 `label_rotated`      | if the label should be rotated, default to false
 `make_rabbit_width`  | makes tabes on thr width (default false)
 `make_rabbit_length` | makes tabs on the length (default true)
@@ -386,15 +396,16 @@ build more complicated lids.
 `shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+`size_spacing`       | how much wiggle room around the piece (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
 
-<img align="left" alt="InsetLidRabbitWithLabel() Example 1" src="images/inset_box/insetlidrabbitwithlabel.png" width="320" height="240">
+<img align="left" alt="InsetLidRabbitClipWithLabel() Example 1" src="images/inset_box/insetlidrabbitclipwithlabel.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    InsetLidRabbitWithLabel(
+    InsetLidRabbitClipWithLabel(
         width = 100, length = 100, lid_thickness = 3, text_width = 60,
         text_height = 30, text_str = "Trains", label_rotated = false);
 
@@ -436,7 +447,7 @@ deal with the box sizes.
 `rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
-`lid_size_spacing`   | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 
@@ -447,43 +458,6 @@ deal with the box sizes.
 
     include <boardgame_toolkit.scad>
     MakeBoxWithInsetLidRabbitClip(width = 30, length = 100, height = 20);
-
----
-
-### Module: MakeHexBoxWithInsetLidTabbed()
-
-**Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid), [Hex](Topics#hex)
-
-**Usage:** 
-
-- MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width =
-- 29);
-
-**Description:** 
-
-Makes a hex box with an inset lid, this is a useful combination box for 18xx style games.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`rows`               | number of rows in the box
-`cols`               | number of cols in the box
-`height`             | height of the box (outside height)
-`push_block_height`  | height of the push blocks
-`tile_width`         | the width of the files
-`lid_thickness`      | height of the lid (default 2)
-`floor_thickness`    | thickness of the floor (default 2)
-`wall_thickness`     | the thickness of the wall (default 2)
-
-**Example 1:** 
-
-<img align="left" alt="MakeHexBoxWithInsetLidTabbed() Example 1" src="images/inset_box/makehexboxwithinsetlidtabbed.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    MakeHexBoxWithInsetLidTabbed(rows = 4, cols = 3, height = 15, push_block_height = 1, tile_width = 29);
 
 ---
 

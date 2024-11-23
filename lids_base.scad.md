@@ -22,7 +22,6 @@ To use, add the following lines to the beginning of your file:
     - [`default_lid_supershape_n3`](#constant-default_lid_supershape_n3)
     - [`default_lid_supershape_a`](#constant-default_lid_supershape_a)
     - [`default_lid_supershape_b`](#constant-default_lid_supershape_b)
-    - [`CloudShape()`](#module-cloudshape)
     - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
@@ -30,6 +29,7 @@ To use, add the following lines to the beginning of your file:
     - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
     - [`MakeLidTab()`](#module-makelidtab)
     - [`MakeTabs()`](#module-maketabs)
+    - [`MakeLidLabel()`](#module-makelidlabel)
 
 
 ## Section: Lid
@@ -140,40 +140,13 @@ Set this at the top of the file to change the default supershape b element
 
 ---
 
-### Module: CloudShape()
-
-**Description:** 
-
-Makes a cloud object.  This object was made by Twanne on thingiverse:
-https://www.thingiverse.com/thing:641665/files
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`width`              | The width of the cloud. This also determine the height, because the height is half the width.
-`height`             | Height of the object.
-`line_width`         | width of the outside line (0 if no line)
-
-**Example 1:** 
-
-<img align="left" alt="CloudShape() Example 1" src="images/lids_base/cloudshape.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    CloudShape(100);
-
-<br clear="all" /><br/>
-
----
-
 ### Module: LidMeshDense()
 
 **Topics:** [PatternFill](Topics#patternfill)
 
 **Usage:** 
 
-- LidMeshDense(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_thickness = 2,
-- shape_edges = 6);
+- LidMeshDense(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_edges = 6);
 
 **Description:** 
 
@@ -189,8 +162,6 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `radius`             | the radius of the polygon to create
 `shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
-`shape_edges`        | number of edges for the shape (default 6)
-`offset`             | how much to offset the shape, so you can do overlapping shapes (default 0)
 
 **Example 1:** 
 
@@ -199,8 +170,9 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2,
-    shape_edges = 6);
+    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 6) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX,  shape_width = $layout_width);
+    }
 
 **Example 2:** 
 
@@ -209,8 +181,9 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2,
-    shape_edges = 3);
+    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 3) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE,  shape_width = $layout_width);
+    }
 
 ---
 
@@ -220,7 +193,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 
 **Usage:** 
 
-- LidMeshHex(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_thickness = 2);
+- LidMeshHex(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5);
 
 **Description:** 
 
@@ -244,7 +217,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshHex(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_thickness = 2);
+    LidMeshHex(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10);
 
 ---
 
@@ -259,6 +232,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 **Description:** 
 
 Make a mesh for the lid with a repeating shape.  It uses the children of this to repeat the shape.
+Sets $layout_width as the layout width
 
 **Arguments:** 
 
@@ -268,7 +242,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 `length`             | the length of the mesh section
 `lid_thickness`      | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
-`shape_width`        | the width to use between each shape.
+`layout_width`       | the width to use between each shape.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default 1.0)
 `shape_edges`        | the number of edges on the shape (default 4)
 
@@ -279,7 +253,7 @@ Make a mesh for the lid with a repeating shape.  It uses the children of this to
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, shape_width = 10)
+    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, layout_width = 10)
        difference() {
          circle(r = 7);
          circle(r = 6);
@@ -296,6 +270,18 @@ for layout purposes and the shape_width is the width for generation purposes.  T
 width and shape width default to being the same for dense layouts, and overlapping for
 non-dense layouts.
 
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the mesh section
+`length`             | the length of the mesh section
+`lid_thickness`      | how high the lid is
+`boundary`           | how wide of a boundary edge to put on the side of the lid
+`radius`             | the radius of the polygon to create
+`dense_shape_edges`  | number of edges on the dense shape
+`shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
+
 **Example 1:** 
 
 <img align="left" alt="LidMeshBasic() Example 1" src="images/lids_base/lidmeshbasic.png" width="320" height="240">
@@ -303,8 +289,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = 10);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, dense = true) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = $layout_width);
+    }
 
 **Example 2:** 
 
@@ -313,8 +300,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
+    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
+    }
 
 **Example 3:** 
 
@@ -323,8 +311,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
+    LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
+    }
 
 **Example 4:** 
 
@@ -333,8 +322,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width);
+    }
 
 **Example 5:** 
 
@@ -343,8 +333,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
+    }
 
 **Example 6:** 
 
@@ -353,8 +344,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, shape_type =
-        SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = 10);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width);
+    }
 
 **Example 7:** 
 
@@ -363,8 +355,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
+    }
 
 **Example 8:** 
 
@@ -373,8 +366,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
+    }
 
 **Example 9:** 
 
@@ -383,8 +377,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, aspect_ratio=1.25);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, shape_aspect_ratio=1.25);
+    }
 
 **Example 10:** 
 
@@ -393,8 +388,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, aspect_ratio=1);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, shape_aspect_ratio=1);
+    }
 
 **Example 11:** 
 
@@ -403,8 +399,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+    }
 
 **Example 12:** 
 
@@ -414,8 +411,9 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     default_lid_shape_rounding = 3;
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+    }
 
 **Example 13:** 
 
@@ -424,8 +422,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = 11);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = $layout_width+1);
+    }
 
 **Example 14:** 
 
@@ -434,8 +433,9 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2);
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2);
+    }
 
 **Example 15:** 
 
@@ -444,9 +444,10 @@ non-dense layouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10,
-        SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+    LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
+       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
 
 ---
 
@@ -550,6 +551,50 @@ at each of the specified offsets to make the tabs.
       MakeLidTab(length = 10, height = 6);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: MakeLidLabel()
+
+**Topics:** [Label](Topics#label)
+
+**Description:** 
+
+Makes a label to put into the lid in the right place with the right rotation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | inside width of the box
+`height`             | outside height of the box
+`lid_thickness`      | thickness of the lid
+`label_radius`       | radius of the label corners
+`border`             | border of the item
+`offset`             | offset in from the edge for the label
+`label_rotated`      | if the label is rotated
+`full_height`        | if the label grid is the full height (when flipped upsidedown)
+
+**Example 1:** 
+
+<img align="left" alt="MakeLidLabel() Example 1" src="images/lids_base/makelidlabel.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+       offset = 4, font = default_label_font, label_radius = 2, label_rotated = false, full_height = true);
+
+**Example 2:** 
+
+<img align="left" alt="MakeLidLabel() Example 2" src="images/lids_base/makelidlabel_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false);
 
 ---
 

@@ -25,8 +25,9 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
+- [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
 - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
-- [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
+- [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
 - [`Coin2d()`](shapes.scad#module-coin2d) Mod
 - [`CoinPile2d()`](shapes.scad#module-coinpile2d) Mod
 - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
@@ -77,11 +78,11 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
 - [`InsetLid()`](inset_box.scad#module-insetlid) Mod
 - [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
-- [`InsetLidRabbitWithLabel()`](inset_box.scad#module-insetlidrabbitwithlabel) Mod
+- [`InsetLidRabbitClipWithLabel()`](inset_box.scad#module-insetlidrabbitclipwithlabel) Mod
+- [`InsetLidRabbitClipWithLabelAndCustomShape()`](inset_box.scad#module-insetlidrabbitclipwithlabelandcustomshape) Mod
 - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
-- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 
 ## L
 
@@ -95,6 +96,7 @@ An index of Functions, Modules, and Constants by name.
 - [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) Const
 - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
 - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
+- [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
 - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
@@ -108,8 +110,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
-- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
+- [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
@@ -137,6 +138,8 @@ An index of Functions, Modules, and Constants by name.
 
 ## S
 
+- [`SawBlade2d()`](shapes.scad#module-sawblade2d) Mod
+- [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
 - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
 - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
@@ -148,20 +151,22 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
+- [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
 - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
+- [`SlidingCatchBoxLidWithLabelAndCustomShape()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabelandcustomshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
-- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
 - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
+- [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod

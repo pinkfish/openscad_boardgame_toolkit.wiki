@@ -10,7 +10,7 @@ An index of topics, with related functions, modules, and constants.
 
 **G**: [Grid](#grid)
 
-**H**: [Hex](#hex), [HingeBox](#hingebox), [Hinges](#hinges)
+**H**: [HingeBox](#hingebox), [Hinges](#hinges)
 
 **L**: [Label](#label)
 
@@ -28,6 +28,7 @@ An index of topics, with related functions, modules, and constants.
 
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
+- [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
 
 ### CapLid
 
@@ -67,15 +68,6 @@ An index of topics, with related functions, modules, and constants.
 - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
 - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
 
-### Hex
-
-- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
-- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
-- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
-
 ### HingeBox
 
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
@@ -91,12 +83,14 @@ An index of topics, with related functions, modules, and constants.
 ### Label
 
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+- [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
 
 ### MagneticLid
 
 - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
+- [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
 - [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
 - [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
 
@@ -109,7 +103,8 @@ An index of topics, with related functions, modules, and constants.
 ### RabbitClipBox
 
 - [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
-- [`InsetLidRabbitWithLabel()`](inset_box.scad#module-insetlidrabbitwithlabel) Mod
+- [`InsetLidRabbitClipWithLabel()`](inset_box.scad#module-insetlidrabbitclipwithlabel) Mod
+- [`InsetLidRabbitClipWithLabelAndCustomShape()`](inset_box.scad#module-insetlidrabbitclipwithlabelandcustomshape) Mod
 - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
 
 ### Recess
@@ -131,12 +126,10 @@ An index of topics, with related functions, modules, and constants.
 ### SlidingBox
 
 - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
-- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
-- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 
 ### SlidingCatch
 
@@ -144,42 +137,38 @@ An index of topics, with related functions, modules, and constants.
 - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
+- [`SlidingCatchBoxLidWithLabelAndCustomShape()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabelandcustomshape) Mod
 
 ### SlidingLid
 
-- [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+- [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
-- [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
-- [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
 
 ### SlipoverBox
 
 - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
 - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
+- [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
 
 ### TabbedBox
 
 - [`InsetLid()`](inset_box.scad#module-insetlid) Mod
 - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
-- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 
 ### TabbedLid
 
 - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
-- [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
-- [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
+- [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
-- [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 

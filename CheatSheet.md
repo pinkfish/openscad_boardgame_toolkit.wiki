@@ -36,22 +36,14 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 ><code>[InsetLidTabbedWithLabel](inset_box.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
 ><code>= "Trains", label\_rotated = false);</code>  
 
-><code>[InsetLidTabbedForHexBox](inset_box.scad#module-insetlidtabbedforhexbox)(5, 7, 29);</code>  
-
-><code>[InsetLidTabbedWithLabelForHexBox](inset_box.scad#module-insetlidtabbedwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_thickness = 3, text\_width = 60,</code>  
-><code>text\_height = 30, text\_str = "Trains", label\_rotated = false);</code>  
-
 ><code>[MakeBoxWithInsetLidTabbed](inset_box.scad#module-makeboxwithinsetlidtabbed)(width = 30, length = 100, height = 20);</code>  
 
 ><code>[InsetLidRabbitClip](inset_box.scad#module-insetlidrabbitclip)(30, 100);</code>  
 
-><code>[InsetLidRabbitWithLabel](inset_box.scad#module-insetlidrabbitwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
-><code>= "Trains", label\_rotated = false);</code>  
+><code>[InsetLidRabbitClipWithLabel](inset_box.scad#module-insetlidrabbitclipwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30,</code>  
+><code>text\_str = "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeBoxWithInsetLidRabbitClip](inset_box.scad#module-makeboxwithinsetlidrabbitclip)(width = 30, length = 100, height = 20);</code>  
-
-><code>MakeHexBoxWithInsetTabbedBox, TabbedLid(rows = 4, cols = 3, height = 15, push\_block\_height = 1, tile\_width =</code>  
-><code>29);</code>  
 
 
 ## LibFile: labels.scad
@@ -70,10 +62,9 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 ### Section: Lid
 
 Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b)
-><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2,</code>  
-><code>shape\_edges = 6);</code>  
+><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
 
-><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_thickness = 2);</code>  
+><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5);</code>  
 
 ><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
 
@@ -94,17 +85,10 @@ Constants: [`australia_map_length`](shapes.scad#constant-australia_map_length) [
 
 ### Section: SlidingBox
 
-><code>[SlidingLid](sliding_box.scad#module-slidinglid)(width=10, length=30, lid\_thickness=3, wall\_thickness = 2, lid\_size\_spacing = 0.2);</code>  
+><code>[SlidingLid](sliding_box.scad#module-slidinglid)(width=10, length=30, lid\_thickness=3, wall\_thickness = 2, size\_spacing = 0.2);</code>  
 
 ><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
 ><code>= "Trains", label\_rotated = false);</code>  
-
-><code>[MakeHexBoxWithSlidingLid](sliding_box.scad#module-makehexboxwithslidinglid)(5, 7, 19, 1, 29);</code>  
-
-><code>[SlidingLidForHexBox](sliding_box.scad#module-slidinglidforhexbox)(5, 7, 29);</code>  
-
-><code>[SlidingLidWithLabelForHexBox](sliding_box.scad#module-slidinglidwithlabelforhexbox)(rows = 3, cols = 4, tile\_width = 29, lid\_thickness = 3, text\_width = 60, text\_height</code>  
-><code>= 30, text\_str = "Trains", label\_rotated = false);</code>  
 
 ><code>[MakeBoxWithSlidingLid](sliding_box.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
 

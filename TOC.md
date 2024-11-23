@@ -74,6 +74,7 @@ Cap box pieces for the cap boxes.
     - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
     - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
     - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
+    - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
     - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
     
 
@@ -159,14 +160,13 @@ Various modules to generate board game inserts.
 - [TabbedBox](inset_box.scad#section-tabbedbox)  
     - [`InsetLid()`](inset_box.scad#module-insetlid) Mod
     - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
+    - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
     - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
-    - [`InsetLidTabbedForHexBox()`](inset_box.scad#module-insetlidtabbedforhexbox) Mod
-    - [`InsetLidTabbedWithLabelForHexBox()`](inset_box.scad#module-insetlidtabbedwithlabelforhexbox) Mod
     - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
     - [`InsetLidRabbitClip()`](inset_box.scad#module-insetlidrabbitclip) Mod
-    - [`InsetLidRabbitWithLabel()`](inset_box.scad#module-insetlidrabbitwithlabel) Mod
+    - [`InsetLidRabbitClipWithLabelAndCustomShape()`](inset_box.scad#module-insetlidrabbitclipwithlabelandcustomshape) Mod
+    - [`InsetLidRabbitClipWithLabel()`](inset_box.scad#module-insetlidrabbitclipwithlabel) Mod
     - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
-    - [`MakeHexBoxWithInsetLidTabbed()`](inset_box.scad#module-makehexboxwithinsetlidtabbed) Mod
     
 
 ## 9. [labels.scad](labels.scad)
@@ -195,7 +195,6 @@ Shared lid pieces for making lids.
     - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
     - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
     - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
-    - [`CloudShape()`](lids_base.scad#module-cloudshape) Mod
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
@@ -203,6 +202,7 @@ Shared lid pieces for making lids.
     - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
     - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
     - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
+    - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
     
 
 ## 11. [magnetic\_box.scad](magnetic_box.scad)
@@ -212,6 +212,7 @@ Magnetic box pieces for the magnetic boxes.
     - [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
     - [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
     - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
+    - [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
     - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
     
 
@@ -245,8 +246,12 @@ Shapes for all sorts of things.
     - [`Ruins2d()`](shapes.scad#module-ruins2d) Mod
     - [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
     - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
+    - [`SawBlade2d()`](shapes.scad#module-sawblade2d) Mod
+    - [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
     - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
     - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
+    - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
+    - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     
 
 ## 13. [shapes3d.scad](shapes3d.scad)
@@ -273,10 +278,8 @@ Pieces for slicing a model into sections to print on smaller print areas.
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
     - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
+    - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
     - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
-    - [`MakeHexBoxWithSlidingLid()`](sliding_box.scad#module-makehexboxwithslidinglid) Mod
-    - [`SlidingLidForHexBox()`](sliding_box.scad#module-slidinglidforhexbox) Mod
-    - [`SlidingLidWithLabelForHexBox()`](sliding_box.scad#module-slidinglidwithlabelforhexbox) Mod
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 
@@ -286,6 +289,7 @@ Sliding catch box pieces for the sliding catch boxes.
 - [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
     - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
     - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
+    - [`SlidingCatchBoxLidWithLabelAndCustomShape()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabelandcustomshape) Mod
     - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
 
@@ -295,6 +299,7 @@ Slipover box pieces for the slipover boxes.
 - [SlipBox](slipover_box.scad#section-slipbox)  
     - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
     - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
+    - [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
     - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
     
 

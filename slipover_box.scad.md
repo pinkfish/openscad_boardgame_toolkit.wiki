@@ -11,6 +11,7 @@ To use, add the following lines to the beginning of your file:
 1. [Section: SlipBox](#section-slipbox)
     - [`MakeBoxWithSlipoverLid()`](#module-makeboxwithslipoverlid)
     - [`SlipoverBoxLid()`](#module-slipoverboxlid)
+    - [`SlipoverLidWithLabelAndCustomShape()`](#module-slipoverlidwithlabelandcustomshape)
     - [`SlipoverLidWithLabel()`](#module-slipoverlidwithlabel)
 
 
@@ -79,6 +80,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
+`lid_rounding`       | how much to round the lid (default wall_thickness)
 
 **Example 1:** 
 
@@ -88,6 +90,52 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
     SlipoverBoxLid(100, 50, 10);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: SlipoverLidWithLabelAndCustomShape()
+
+**Topics:** [SlipoverBox](Topics#slipoverbox)
+
+**Usage:** SlipoverLidWithLabelAndCustomShape(100, 50, 20, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+
+
+**Description:** 
+
+Lid for a slipover box.  This uses the first
+child as the shape for repeating on the lid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | outside length of the box
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`label_radius`       | radius of the label corners (default 5)
+`label_border`       | border of the item (default 2)
+`label_offset`       | offset in from the edge for the label (default 4)
+`label_rotated`      | if the label is rotated (default false)
+`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+
+**Example 1:** 
+
+<img align="left" alt="SlipoverLidWithLabelAndCustomShape() Example 1" src="images/slipover_box/slipoverlidwithlabelandcustomshape.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlipoverLidWithLabelAndCustomShape(100, 50, 20, text_width = 70, text_height = 20, text_str = "Frog") {
+      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
 
 ---
 
