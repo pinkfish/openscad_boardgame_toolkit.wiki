@@ -62,6 +62,8 @@ An index of Functions, Modules, and Constants by name.
 ## F
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
+- [`Fist2d()`](shapes.scad#module-fist2d) Mod
+- [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
 - [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
 
 ## H
@@ -89,6 +91,7 @@ An index of Functions, Modules, and Constants by name.
 ## L
 
 - [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
+- [`Leaf2d()`](shapes.scad#module-leaf2d) Mod
 - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
 - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod

@@ -38,6 +38,9 @@ To use, add the following lines to the beginning of your file:
     - [`SawBlade2d()`](#module-sawblade2d)
     - [`SawBlade2dOutline()`](#module-sawblade2doutline)
     - [`Handshake2d()`](#module-handshake2d)
+    - [`Fist2d()`](#module-fist2d)
+    - [`Fist2dOutline()`](#module-fist2doutline)
+    - [`Leaf2d()`](#module-leaf2d)
     - [`LaurelWreath2d()`](#module-laurelwreath2d)
     - [`Anvil2d()`](#module-anvil2d)
     - [`HalfEye2d()`](#module-halfeye2d)
@@ -715,6 +718,60 @@ Creates two hands shaking hands.
 
 ---
 
+### Module: Fist2d()
+
+**Description:** 
+
+A nice fist for use in stuff.  Fist is from
+[fist printables](https://www.printables.com/model/799571-fist-customizable)
+by [Vendicar Design](https://www.printables.com/@VendicarDecarian)
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the fist
+
+**Example 1:** 
+
+<img align="left" alt="Fist2d() Example 1" src="images/shapes/fist2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Fist2d(20);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Fist2dOutline()
+
+**Description:** 
+
+Outline of a fst
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the fist
+`line_width`         | width of the line (default 1)
+
+---
+
+### Module: Leaf2d()
+
+**Description:** 
+
+Makes a nice leaf.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the leaf
+
+---
+
 ### Module: LaurelWreath2d()
 
 **Description:** 
@@ -899,7 +956,7 @@ Make a single keep tower for use in gams and stuff.
 <img align="left" alt="Tower2d() Example 1" src="images/shapes/tower2d.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    Tower2d(20)
+    Tower2d(20);
 
 <br clear="all" /><br/>
 
