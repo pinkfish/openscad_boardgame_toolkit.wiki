@@ -249,10 +249,13 @@ Shapes for all sorts of things.
     - [`SawBlade2d()`](shapes.scad#module-sawblade2d) Mod
     - [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
     - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
+    - [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
     - [`Anvil2d()`](shapes.scad#module-anvil2d) Mod
     - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
     - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
     - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
+    - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
+    - [`Tower2d()`](shapes.scad#module-tower2d) Mod
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     
 

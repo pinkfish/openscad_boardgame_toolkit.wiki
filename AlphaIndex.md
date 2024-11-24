@@ -88,6 +88,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## L
 
+- [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
 - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
 - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
@@ -157,6 +158,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
 - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
+- [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
@@ -183,6 +185,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
+- [`Tower2d()`](shapes.scad#module-tower2d) Mod
 - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
 
 ## U

@@ -38,10 +38,13 @@ To use, add the following lines to the beginning of your file:
     - [`SawBlade2d()`](#module-sawblade2d)
     - [`SawBlade2dOutline()`](#module-sawblade2doutline)
     - [`Handshake2d()`](#module-handshake2d)
+    - [`LaurelWreath2d()`](#module-laurelwreath2d)
     - [`Anvil2d()`](#module-anvil2d)
     - [`HalfEye2d()`](#module-halfeye2d)
     - [`SideEye2d()`](#module-sideeye2d)
     - [`CloudShape2d()`](#module-cloudshape2d)
+    - [`SingleLog2d()`](#module-singlelog2d)
+    - [`Tower2d()`](#module-tower2d)
     - [`ShapeByType()`](#module-shapebytype)
 
 
@@ -712,6 +715,20 @@ Creates two hands shaking hands.
 
 ---
 
+### Module: LaurelWreath2d()
+
+**Description:** 
+
+Makes a laurel wreathe for use all over the place
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the laurel
+
+---
+
 ### Module: Anvil2d()
 
 **Description:** 
@@ -836,6 +853,53 @@ https://www.thingiverse.com/thing:641665/files
 
     include <boardgame_toolkit.scad>
     CloudShape2d(100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: SingleLog2d()
+
+**Description:** 
+
+A single log image.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the log
+`line_width`         | width of the line
+
+**Example 1:** 
+
+<img align="left" alt="SingleLog2d() Example 1" src="images/shapes/singlelog2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SingleLog2d(15);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: Tower2d()
+
+**Description:** 
+
+Make a single keep tower for use in gams and stuff.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the tower
+
+**Example 1:** 
+
+<img align="left" alt="Tower2d() Example 1" src="images/shapes/tower2d.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Tower2d(20)
 
 <br clear="all" /><br/>
 
