@@ -22,6 +22,8 @@ To use, add the following lines to the beginning of your file:
     - [`default_lid_supershape_n3`](#constant-default_lid_supershape_n3)
     - [`default_lid_supershape_a`](#constant-default_lid_supershape_a)
     - [`default_lid_supershape_b`](#constant-default_lid_supershape_b)
+    - [`IsDenseShapeType()`](#function-isdenseshapetype)
+    - [`DenseShapeEdges()`](#function-denseshapeedges)
     - [`LidMeshDense()`](#module-lidmeshdense)
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
@@ -137,6 +139,34 @@ Set this at the top of the file to change the default supershape a element
 **Description:** 
 
 Set this at the top of the file to change the default supershape b element
+
+---
+
+### Function: IsDenseShapeType()
+
+**Description:** 
+
+If the shape type is dense or not.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`shape_type`         | the shape_type to check
+
+---
+
+### Function: DenseShapeEdges()
+
+**Description:** 
+
+The number of edges on the dense shape.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`shape_type`         | the shape_type to check
 
 ---
 

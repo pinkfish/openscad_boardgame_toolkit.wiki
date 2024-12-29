@@ -337,6 +337,8 @@ lid and the following items as children to the lid itself.
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+`lid_pattern_dense`  | if the layout is dense (default false)
+`lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 
 **Example 1:** 
 

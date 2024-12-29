@@ -195,6 +195,8 @@ Shared lid pieces for making lids.
     - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
     - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
     - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
+    - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
+    - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod

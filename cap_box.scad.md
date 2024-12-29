@@ -227,6 +227,8 @@ child as the shape for repeating on the lid.
 `shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_pattern_dense`  | if the layout is dense (default false)
+`lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 
 **Example 1:** 
 

@@ -56,6 +56,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
+- [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
 - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
 - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
 
@@ -87,6 +88,7 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
+- [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
 
 ## L
 
