@@ -57,6 +57,17 @@ to insert.
       translate([ 10, 10, 0 ])
         LidMeshHex(width = 100, length = 100, lid_thickness = 3, boundary = 10, radius = 12);
 
+**Example 2:** 
+
+<img align="left" alt="SlidingLid() Example 2" src="images/sliding_box/slidinglid_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingLid(width=100, length=100, lid_thickness=3, wall_thickness = 2, lid_on_length = true)
+      translate([ 10, 10, 0 ])
+        LidMeshHex(width = 100, length = 100, lid_thickness = 3, boundary = 10, radius = 12);
+
 ---
 
 ### Module: SlidingBoxLidWithLabelAndCustomShape()
