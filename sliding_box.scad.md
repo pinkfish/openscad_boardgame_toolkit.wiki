@@ -44,6 +44,7 @@ to insert.
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
+`lid_on_length`      | lid along the length of the box (default false)
 
 **Example 1:** 
 
@@ -89,6 +90,7 @@ child as the shape for repeating on the lid.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+`lid_on_length`      | lid along the length of the box (default false)
 
 **Example 1:** 
 
@@ -142,6 +144,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
+`lid_on_length`      | lid along the length of the box (default false)
 
 **Example 1:** 
 
@@ -186,6 +189,7 @@ deal with the box sizes.
 `lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
+`lid_on_length`      | lid along the length of the box (default false)
 
 **Example 1:** 
 
