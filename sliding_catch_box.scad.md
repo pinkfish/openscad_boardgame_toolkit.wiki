@@ -45,6 +45,7 @@ deal with the box sizes.
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -74,6 +75,7 @@ deal with the box sizes.
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -118,6 +120,7 @@ child as the shape for repeating on the lid.
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `top_thickness`      | the thickness of the all above the catch (default 2)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -167,6 +170,7 @@ Lid for a sliding catch with a label on top of it.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 

@@ -9,6 +9,7 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Labels](#section-labels)
+    - [`default_label_colour`](#constant-default_label_colour)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
     - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
@@ -17,6 +18,14 @@ To use, add the following lines to the beginning of your file:
 ## Section: Labels
 
 Building blocks for making labels.
+
+### Constant: default\_label\_colour
+
+**Description:** 
+
+The default colour to use for the labels.
+
+---
 
 ### Module: MakeStripedGrid()
 
@@ -116,6 +125,7 @@ grid in the background to keep the label in plave.
 `font`               | the font to use for the text (default [`default_label_font`](base_bgtk.scad#constant-default_label_font))
 `radius`             | the radius of the corners on the label section (default 5)
 `full_height`        | full height of the lid (default false)
+`label_colour`       | the label colour to use (default [`default_label_colour`](#constant-default_label_colour))
 
 **Example 1:** 
 
@@ -134,6 +144,16 @@ grid in the background to keep the label in plave.
 
     include <boardgame_toolkit.scad>
     MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
+
+**Example 3:** 
+
+<img align="left" alt="MakeStripedLidLabel() Example 3" src="images/labels/makestripedlidlabel_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true,
+    label_colour = "blue");
 
 ---
 

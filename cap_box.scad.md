@@ -106,6 +106,7 @@ deal with the box sizes.
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -162,6 +163,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `lid_roudning`       | how much to round the edge of the lid (default wall_thickness / 2)
 `lid_inner_rounding` | how much to round the inside of the box (default calc_lid_wall_thickness/2)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -229,6 +231,8 @@ child as the shape for repeating on the lid.
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
+`label_colour`       | the color of the label (default undef)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -278,6 +282,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`label_colour`       | the color of the label (default undef)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 

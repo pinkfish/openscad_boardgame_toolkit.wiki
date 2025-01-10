@@ -39,6 +39,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
 - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+- [`default_label_colour`](labels.scad#constant-default_label_colour) Const
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
@@ -54,6 +55,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) Const
 - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
+- [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
 - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func

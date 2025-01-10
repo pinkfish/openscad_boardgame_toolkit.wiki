@@ -605,6 +605,7 @@ Makes a label to put into the lid in the right place with the right rotation.
 `offset`             | offset in from the edge for the label
 `label_rotated`      | if the label is rotated
 `full_height`        | if the label grid is the full height (when flipped upsidedown)
+`label_colour`       | the colout of the label (default [`default_label_colour`](labels.scad#constant-default_label_colour))
 
 **Example 1:** 
 

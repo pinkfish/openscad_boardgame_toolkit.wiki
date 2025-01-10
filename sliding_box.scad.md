@@ -45,6 +45,7 @@ to insert.
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
 `lid_on_length`      | lid along the length of the box (default false)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -102,6 +103,8 @@ child as the shape for repeating on the lid.
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_on_length`      | lid along the length of the box (default false)
+`label_colour`       | the color of the label (default undef)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -156,6 +159,8 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room)`
 `lid_on_length`      | lid along the length of the box (default false)
+`label_colour`       | the color of the label (default undef)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -201,6 +206,7 @@ deal with the box sizes.
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `lid_on_length`      | lid along the length of the box (default false)
+`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
