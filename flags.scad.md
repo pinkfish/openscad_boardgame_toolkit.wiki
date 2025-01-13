@@ -234,7 +234,7 @@ Flag of Australia to use for anything.
 <img align="left" alt="AustralianFlag() Example 1" src="images/flags/australianflag.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    AustralianFlag(100, 5, 4);
+    AustralianFlag(100, 5, 4, 1);
 
 <br clear="all" /><br/>
 
@@ -243,7 +243,7 @@ Flag of Australia to use for anything.
 <img align="left" alt="AustralianFlag() Example 2" src="images/flags/australianflag_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    AustralianFlag(100, 5, 4, border = 1);
+    AustralianFlag(100, 5, 4, 1, border = 1);
 
 <br clear="all" /><br/>
 
@@ -252,9 +252,18 @@ Flag of Australia to use for anything.
 <img align="left" alt="AustralianFlag() Example 3" src="images/flags/australianflag_3.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    AustralianFlag(100, 5, 4, background = false);
+    AustralianFlag(100, 5, 4, 1, background = false);
 
 <br clear="all" /><br/>
+
+**Example 4:** 
+
+<img align="left" alt="AustralianFlag() Example 4" src="images/flags/australianflag_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    AustralianFlag(100, 5, 4, 1, border = 1, solid_background = true);
 
 ---
 

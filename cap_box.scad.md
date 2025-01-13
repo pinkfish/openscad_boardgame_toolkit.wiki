@@ -310,6 +310,15 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
+    CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog", material_colour = "lightblue", label_colour = "black");
+
+**Example 4:** 
+
+<img align="left" alt="CapBoxLidWithLabel() Example 4" src="images/cap_box/capboxlidwithlabel_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
     default_lid_shape_type = SHAPE_TYPE_CIRCLE;
     default_lid_shape_thickness = 1;
     default_lid_shape_width = 13;
