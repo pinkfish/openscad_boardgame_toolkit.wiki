@@ -86,7 +86,10 @@ Basic pieces of the board game insert system.
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
     - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
+    - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
     - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
+    - [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
+    - [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) Const
     - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
     - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
     - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
@@ -174,10 +177,9 @@ Various modules to generate board game inserts.
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
-    - [`default_label_colour`](labels.scad#constant-default_label_colour) Const
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
-    - [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
+    - [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
     
 
 ## 10. [lids\_base.scad](lids_base.scad)

@@ -9,23 +9,14 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Labels](#section-labels)
-    - [`default_label_colour`](#constant-default_label_colour)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
-    - [`MakeStripedLidLabel()`](#module-makestripedlidlabel)
+    - [`MakeMainLidLabel()`](#module-makemainlidlabel)
 
 
 ## Section: Labels
 
 Building blocks for making labels.
-
-### Constant: default\_label\_colour
-
-**Description:** 
-
-The default colour to use for the labels.
-
----
 
 ### Module: MakeStripedGrid()
 
@@ -99,18 +90,18 @@ Creates a background striped grid, this is used in the label space generation.
 
 ---
 
-### Module: MakeStripedLidLabel()
+### Module: MakeMainLidLabel()
 
 **Topics:** [Label](Topics#label)
 
 **Usage:** 
 
-- MakeStripedLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
+- MakeMainLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
 
 **Description:** 
 
-Makes a label inside a striped grid to use in the lid.  It makes a label with a border and a striped
-grid in the background to keep the label in plave.
+Makes a label inside a solid or striped grid to use in the lid.  It makes a label with a border and a stripped
+or solid grid in the background to keep the label in place.
 
 **Arguments:** 
 
@@ -125,34 +116,36 @@ grid in the background to keep the label in plave.
 `font`               | the font to use for the text (default [`default_label_font`](base_bgtk.scad#constant-default_label_font))
 `radius`             | the radius of the corners on the label section (default 5)
 `full_height`        | full height of the lid (default false)
-`label_colour`       | the label colour to use (default [`default_label_colour`](#constant-default_label_colour))
+`label_colour`       | the label colour to use (default [`default_label_colour`](base_bgtk.scad#constant-default_label_colour))
+`solid_background`   | if the background should be solid (default false)
+`label_background_colour` | the colour to use for the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
-<img align="left" alt="MakeStripedLidLabel() Example 1" src="images/labels/makestripedlidlabel.png" width="320" height="240">
+<img align="left" alt="MakeMainLidLabel() Example 1" src="images/labels/makemainlidlabel.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia");
+    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia");
 
 **Example 2:** 
 
-<img align="left" alt="MakeStripedLidLabel() Example 2" src="images/labels/makestripedlidlabel_2.png" width="320" height="240">
+<img align="left" alt="MakeMainLidLabel() Example 2" src="images/labels/makemainlidlabel_2.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
+    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
 
 **Example 3:** 
 
-<img align="left" alt="MakeStripedLidLabel() Example 3" src="images/labels/makestripedlidlabel_3.png" width="320" height="240">
+<img align="left" alt="MakeMainLidLabel() Example 3" src="images/labels/makemainlidlabel_3.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeStripedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true,
+    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true,
     label_colour = "blue");
 
 ---

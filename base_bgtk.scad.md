@@ -17,7 +17,10 @@ To use, add the following lines to the beginning of your file:
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
 - [`default_label_font`](#constant-default_label_font)
+- [`default_label_solid_background`](#constant-default_label_solid_background)
 - [`default_material_colour`](#constant-default_material_colour)
+- [`default_label_colour`](#constant-default_label_colour)
+- [`default_label_background_colour`](#constant-default_label_background_colour)
 - [`DefaultValue()`](#function-defaultvalue)
 - [`SHAPE_TYPE_DENSE_HEX`](#constant-shape_type_dense_hex)
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](#constant-shape_type_dense_triangle)
@@ -73,11 +76,35 @@ The default font to use for labels
 
 ---
 
+### Constant: default\_label\_solid\_background
+
+**Description:** 
+
+The default to use if the label should have a solid background or not.
+
+---
+
 ### Constant: default\_material\_colour
 
 **Description:** 
 
 The default colour to use for material when making boxes.
+
+---
+
+### Constant: default\_label\_colour
+
+**Description:** 
+
+The default colour to use for the label when making boxes.
+
+---
+
+### Constant: default\_label\_background\_colour
+
+**Description:** 
+
+The default colour to use for the label background when making boxes.
 
 ---
 

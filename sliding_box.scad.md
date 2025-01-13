@@ -105,6 +105,9 @@ child as the shape for repeating on the lid.
 `lid_on_length`      | lid along the length of the box (default false)
 `label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -161,6 +164,9 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `lid_on_length`      | lid along the length of the box (default false)
 `label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 

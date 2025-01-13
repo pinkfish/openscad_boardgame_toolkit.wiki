@@ -605,7 +605,8 @@ Makes a label to put into the lid in the right place with the right rotation.
 `offset`             | offset in from the edge for the label
 `label_rotated`      | if the label is rotated
 `full_height`        | if the label grid is the full height (when flipped upsidedown)
-`label_colour`       | the colout of the label (default [`default_label_colour`](labels.scad#constant-default_label_colour))
+`label_colour`       | the colout of the label (default [`default_label_colour`](base_bgtk.scad#constant-default_label_colour))
+`solid_background`   | if the background should be solid (default false)
 
 **Example 1:** 
 
@@ -626,6 +627,28 @@ Makes a label to put into the lid in the right place with the right rotation.
     include <boardgame_toolkit.scad>
     MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
        offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false);
+
+**Example 3:** 
+
+<img align="left" alt="MakeLidLabel() Example 3" src="images/lids_base/makelidlabel_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false,
+       solid_background = true);
+
+**Example 4:** 
+
+<img align="left" alt="MakeLidLabel() Example 4" src="images/lids_base/makelidlabel_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = true,
+       solid_background = true);
 
 ---
 

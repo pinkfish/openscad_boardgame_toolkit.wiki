@@ -233,6 +233,9 @@ child as the shape for repeating on the lid.
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -284,6 +287,9 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -310,7 +316,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog", material_colour = "lightblue", label_colour = "black");
+    CapBoxLidWithLabel(100, 50, 30, text_width = 70, text_height = 20, text_str = "Frog", material_colour =
+    "lightblue", label_colour = "black");
 
 **Example 4:** 
 

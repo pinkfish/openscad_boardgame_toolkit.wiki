@@ -129,6 +129,9 @@ child as the shape for repeating on the lid.
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 

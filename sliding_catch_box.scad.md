@@ -121,6 +121,9 @@ child as the shape for repeating on the lid.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `top_thickness`      | the thickness of the all above the catch (default 2)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -171,6 +174,9 @@ Lid for a sliding catch with a label on top of it.
 `size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `top_thickness`      | the thickness of the all above the catch (default 2)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 

@@ -39,8 +39,10 @@ An index of Functions, Modules, and Constants by name.
 
 - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
 - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
-- [`default_label_colour`](labels.scad#constant-default_label_colour) Const
+- [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) Const
+- [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
+- [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
 - [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
@@ -122,9 +124,9 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
+- [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
-- [`MakeStripedLidLabel()`](labels.scad#module-makestripedlidlabel) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 
 ## O

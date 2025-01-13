@@ -139,6 +139,9 @@ child as the shape for repeating on the lid.
 `prism_width`        | width of the prism in the tab. (default 0.75)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -196,6 +199,9 @@ build more complicated lids.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -346,6 +352,9 @@ lid and the following items as children to the lid itself.
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -407,6 +416,9 @@ build more complicated lids.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `size_spacing`       | how much wiggle room around the piece (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`label_solid_background` | generate a solid label background, useful for mmu (default
+`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
+`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
