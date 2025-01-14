@@ -213,6 +213,7 @@ deal with the box sizes.
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`last_child_positive` | if the last child should be a positive addition to the box (default false)
 
 **Example 1:** 
 

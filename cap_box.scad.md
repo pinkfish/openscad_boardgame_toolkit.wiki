@@ -107,6 +107,7 @@ deal with the box sizes.
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`last_child_positive` | if the last child in the list is a positive add to the box, not negative (default false)
 
 **Example 1:** 
 
