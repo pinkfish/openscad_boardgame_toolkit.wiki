@@ -85,6 +85,7 @@ Basic pieces of the board game insert system.
     - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+    - [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) Const
     - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
     - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
     - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const

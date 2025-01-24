@@ -16,6 +16,7 @@ To use, add the following lines to the beginning of your file:
 - [`default_lid_thickness`](#constant-default_lid_thickness)
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
+- [`default_slicing_layer_height`](#constant-default_slicing_layer_height)
 - [`default_label_font`](#constant-default_label_font)
 - [`default_label_solid_background`](#constant-default_label_solid_background)
 - [`default_material_colour`](#constant-default_material_colour)
@@ -65,6 +66,10 @@ The default wall thickness for all boxes.
 **Description:** 
 
 The default lid thickness for all boxes.
+
+---
+
+### Constant: default\_slicing\_layer\_height
 
 ---
 
