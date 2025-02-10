@@ -31,6 +31,12 @@ and using normal difference/union/intersection operations on them.
 * [lids_base.scad](lids_base.scad)
 * [slicing.scad](slicing.scad) - divides a model up into sections and applies a join for it.
 
+### Shapes
+
+* [shapes.scad](shapes.scad)
+* [shapes3d.scad](shapes3d.scad)
+* [flags.scad](flags.scad)
+
 ## Tutorials
 
 * [Simple boxes](Tutorial-simple_boxes)
@@ -48,12 +54,22 @@ and using normal difference/union/intersection operations on them.
 * [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/cascadero.scad)
 * [Printables](https://www.printables.com/model/1027375-cascadero-board-game-insert)
 
-### 1835
+### Modern Art
 
-* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/1835.scad)
-* [Printables]()
+* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/modern_art.scad)
+* [Printables](https://www.printables.com/model/1138318-modern-art-insert)
 
 ### Canvas
 
 * [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/canvas.scad)
 * [Printables](https://www.printables.com/model/1031545-canvas-insert-with-sliding-lid-boxes)
+
+### Explorers of Navoria
+
+* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/explorers_of_navoria.scad)
+* [Printables](https://www.printables.com/model/1136698-insert-for-explorers-of-navoria)
+
+### Isle of trains
+
+* [github](https://github.com/pinkfish/openscad_boardgame_toolkit/blob/main/examples/isle_of_trains.scad)
+* [Printables](https://www.printables.com/model/1136893-isle-of-trains-board-game-insert)
