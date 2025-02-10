@@ -615,7 +615,8 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2,  text_str =
+    "frog", border = 2,
        offset = 4, font = default_label_font, label_radius = 2, label_rotated = false, full_height = true);
 
 **Example 2:** 
@@ -625,7 +626,8 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2,  text_str =
+    "frog", border = 2,
        offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false);
 
 **Example 3:** 
@@ -635,7 +637,8 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str =
+    "frog", border = 2,
        offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false,
        solid_background = true);
 
@@ -646,7 +649,8 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str = "frog", border = 2,
+    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str =
+    "frog", border = 2,
        offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = true,
        solid_background = true);
 

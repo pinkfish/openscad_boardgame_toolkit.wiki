@@ -333,7 +333,7 @@ Flag of the united states to use for anything.
 <img align="left" alt="UnitedStatesFlag() Example 1" src="images/flags/unitedstatesflag.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    UnitedStatesFlag(100, 4, 2);
+    UnitedStatesFlag(100, 4, 2, 1);
 
 <br clear="all" /><br/>
 
@@ -342,7 +342,7 @@ Flag of the united states to use for anything.
 <img align="left" alt="UnitedStatesFlag() Example 2" src="images/flags/unitedstatesflag_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    UnitedStatesFlag(100, 4, 2, border = 1);
+    UnitedStatesFlag(100, 4, 2, 1, border = 1);
 
 <br clear="all" /><br/>
 
@@ -351,7 +351,7 @@ Flag of the united states to use for anything.
 <img align="left" alt="UnitedStatesFlag() Example 3" src="images/flags/unitedstatesflag_3.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    UnitedStatesFlag(100, 4, 2, background = false);
+    UnitedStatesFlag(100, 4, 2, 1, background = false);
 
 <br clear="all" /><br/>
 

@@ -136,7 +136,8 @@ or solid grid in the background to keep the label in place.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true);
+    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia",
+    full_height = true);
 
 **Example 3:** 
 
@@ -145,8 +146,8 @@ or solid grid in the background to keep the label in place.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia", full_height = true,
-    label_colour = "blue");
+    MakeMainLidLabel(width = 20, length = 80, lid_thickness = 2,label = "Australia",
+    full_height = true, label_colour = "blue");
 
 ---
 
