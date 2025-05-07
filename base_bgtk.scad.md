@@ -34,6 +34,9 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_SUPERSHAPE`](#constant-shape_type_supershape)
 - [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
 - [`SHAPE_TYPE_CLOUD`](#constant-shape_type_cloud)
+- [`CATCH_NONE`](#constant-catch_none)
+- [`CATCH_LENGTH`](#constant-catch_length)
+- [`CATCH_WIDTH`](#constant-catch_width)
 - [`DifferenceWithOffset()`](#module-differencewithoffset)
 
 
@@ -213,6 +216,30 @@ Layout a nice hilbert curve.
 **Description:** 
 
 Makes a nice cloud shape.
+
+---
+
+### Constant: CATCH\_NONE
+
+**Description:** 
+
+No catch associated with the lid.
+
+---
+
+### Constant: CATCH\_LENGTH
+
+**Description:** 
+
+Catch on the length side
+
+---
+
+### Constant: CATCH\_WIDTH
+
+**Description:** 
+
+Catch on the width side.
 
 ---
 

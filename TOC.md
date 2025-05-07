@@ -30,25 +30,19 @@ Shared label pieces.
 - [lids\_base.scad](#10-lids_basescad) ([docs](lids_base.scad))
 Shared lid pieces for making lids.
 
-**Flags:** 
+**Shapes:** 
 
 - [flags.scad](#5-flagsscad) ([docs](flags.scad))
 Flags for a selection of countries.
+- [shapes.scad](#12-shapesscad) ([docs](shapes.scad))
+Shapes for all sorts of things.
+- [shapes3d.scad](#13-shapes3dscad) ([docs](shapes3d.scad))
+3d Shapes for all sorts of things.
 
 **Dividers:** 
 
 - [dividers.scad](#6-dividersscad) ([docs](dividers.scad))
 Divider pieces for the dividers.
-
-**Shapes:** 
-
-- [shapes.scad](#12-shapesscad) ([docs](shapes.scad))
-Shapes for all sorts of things.
-
-**Shapes3d:** 
-
-- [shapes3d.scad](#13-shapes3dscad) ([docs](shapes3d.scad))
-3d Shapes for all sorts of things.
 
 **Slicing:** 
 
@@ -103,6 +97,9 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
     - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
     - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
+    - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
+    - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
+    - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
     - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
     
 
@@ -267,6 +264,7 @@ Shapes for all sorts of things.
     - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
     - [`Tower2d()`](shapes.scad#module-tower2d) Mod
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
+    - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
     
 
 ## 13. [shapes3d.scad](shapes3d.scad)

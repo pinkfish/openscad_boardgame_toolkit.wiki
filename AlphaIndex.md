@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [O](#o)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
 
 ## A
 
@@ -27,6 +27,9 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
+- [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
+- [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
+- [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
 - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
 - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
 - [`Coin2d()`](shapes.scad#module-coin2d) Mod
@@ -133,6 +136,10 @@ An index of Functions, Modules, and Constants by name.
 ## O
 
 - [`Octahedron()`](shapes3d.scad#module-octahedron) Mod
+
+## P
+
+- [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
 
 ## R
 

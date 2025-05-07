@@ -49,6 +49,7 @@ To use, add the following lines to the beginning of your file:
     - [`SingleLog2d()`](#module-singlelog2d)
     - [`Tower2d()`](#module-tower2d)
     - [`ShapeByType()`](#module-shapebytype)
+    - [`PortugalCastle()`](#module-portugalcastle)
 
 
 ## Section: Shapes
@@ -1105,6 +1106,30 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+
+---
+
+### Module: PortugalCastle()
+
+**Description:** 
+
+The castle used on the flag of portugal
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`stroke_width`       | width of the stroke to use for the castle outline
+`width`              | the final width of the castle.
+
+**Example 1:** 
+
+<img align="left" alt="PortugalCastle() Example 1" src="images/shapes/portugalcastle.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    PortugalCastle(0.2, 50)
+
+<br clear="all" /><br/>
 
 ---
 

@@ -209,8 +209,7 @@ Makes a nice cylinder with finger holes bits at the spexific angles.
 
 Makes a nice cuboid with finger holes bits at the specific sides, this anchors to the bottom.
 The holes are at:
-[top=0, topright=1, right=2, bottomright=3, bottom=4,
-   bottomleft=5, left=6, topleft=7 ]
+[LEFT + FRONT, RIGHT+BACK, LEFT, RIGHT, FRONT, BACK, ]
 
 **Arguments:** 
 

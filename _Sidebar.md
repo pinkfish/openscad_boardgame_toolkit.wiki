@@ -25,21 +25,15 @@
 - [labels.scad](labels.scad)
 - [lids\_base.scad](lids_base.scad)
 
-**Flags:** 
+**Shapes:** 
 
 - [flags.scad](flags.scad)
+- [shapes.scad](shapes.scad)
+- [shapes3d.scad](shapes3d.scad)
 
 **Dividers:** 
 
 - [dividers.scad](dividers.scad)
-
-**Shapes:** 
-
-- [shapes.scad](shapes.scad)
-
-**Shapes3d:** 
-
-- [shapes3d.scad](shapes3d.scad)
 
 **Slicing:** 
 

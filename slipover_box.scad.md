@@ -46,6 +46,9 @@ deal with the box sizes.
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`last_child_postitive` | if the last child in the list should be a postive, not negative
+`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
+`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
@@ -79,10 +82,14 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
+`finger_hole_length` | finger hole on the length side (default6 false)
+`finger_hole_width`  | finger hole on the width side (default true)
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
 `lid_rounding`       | how much to round the lid (default wall_thickness)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
+`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
@@ -132,6 +139,10 @@ child as the shape for repeating on the lid.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_length` | finger hole on the length side (default6 false)
+`finger_hole_width`  | finger hole on the width side (default true)
+`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
+`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
