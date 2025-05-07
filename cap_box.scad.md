@@ -108,6 +108,8 @@ deal with the box sizes.
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
 `last_child_positive` | if the last child in the list is a positive add to the box, not negative (default false)
+`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
+`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
