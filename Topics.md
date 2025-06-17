@@ -85,6 +85,8 @@ An index of topics, with related functions, modules, and constants.
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
+- [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
+- [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 
 ### MagneticLid

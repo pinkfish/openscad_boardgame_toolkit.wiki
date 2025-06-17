@@ -48,6 +48,8 @@ To use, add the following lines to the beginning of your file:
     - [`CloudShape2d()`](#module-cloudshape2d)
     - [`SingleLog2d()`](#module-singlelog2d)
     - [`Tower2d()`](#module-tower2d)
+    - [`Sign2d()`](#module-sign2d)
+    - [`ShapeNeedsInnerControl()`](#function-shapeneedsinnercontrol)
     - [`ShapeByType()`](#module-shapebytype)
     - [`PortugalCastle()`](#module-portugalcastle)
 
@@ -963,6 +965,34 @@ Make a single keep tower for use in gams and stuff.
 
 ---
 
+### Module: Sign2d()
+
+**Description:** 
+
+Makes a sign shape to use for stuff.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the sign
+
+---
+
+### Function: ShapeNeedsInnerControl()
+
+**Description:** 
+
+If the specified shape needs inner control
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`shnape_type`        | the type of shape to check
+
+---
+
 ### Module: ShapeByType()
 
 **Description:** 
@@ -1106,6 +1136,149 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+
+**Example 16:** 
+
+<img align="left" alt="ShapeByType() Example 16" src="images/shapes/shapebytype_16.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R1, shape_thickness = 1, shape_width = 10);
+
+**Example 17:** 
+
+<img align="left" alt="ShapeByType() Example 17" src="images/shapes/shapebytype_17.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R2, shape_thickness = 1, shape_width = 10);
+
+**Example 18:** 
+
+<img align="left" alt="ShapeByType() Example 18" src="images/shapes/shapebytype_18.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R3, shape_thickness = 1, shape_width = 10);
+
+**Example 19:** 
+
+<img align="left" alt="ShapeByType() Example 19" src="images/shapes/shapebytype_19.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R4, shape_thickness = 1, shape_width = 10);
+
+**Example 20:** 
+
+<img align="left" alt="ShapeByType() Example 20" src="images/shapes/shapebytype_20.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R5, shape_thickness = 1, shape_width = 10);
+
+**Example 21:** 
+
+<img align="left" alt="ShapeByType() Example 21" src="images/shapes/shapebytype_21.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R6, shape_thickness = 1, shape_width = 10);
+
+**Example 22:** 
+
+<img align="left" alt="ShapeByType() Example 22" src="images/shapes/shapebytype_22.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R7, shape_thickness = 1, shape_width = 10);
+
+**Example 23:** 
+
+<img align="left" alt="ShapeByType() Example 23" src="images/shapes/shapebytype_23.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R8, shape_thickness = 1, shape_width = 10);
+
+**Example 24:** 
+
+<img align="left" alt="ShapeByType() Example 24" src="images/shapes/shapebytype_24.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R9, shape_thickness = 1, shape_width = 10);
+
+**Example 25:** 
+
+<img align="left" alt="ShapeByType() Example 25" src="images/shapes/shapebytype_25.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R10, shape_thickness = 1, shape_width = 10);
+
+**Example 26:** 
+
+<img align="left" alt="ShapeByType() Example 26" src="images/shapes/shapebytype_26.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R11, shape_thickness = 1, shape_width = 10);
+
+**Example 27:** 
+
+<img align="left" alt="ShapeByType() Example 27" src="images/shapes/shapebytype_27.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R12, shape_thickness = 1, shape_width = 10);
+
+**Example 28:** 
+
+<img align="left" alt="ShapeByType() Example 28" src="images/shapes/shapebytype_28.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R13, shape_thickness = 1, shape_width = 10);
 
 ---
 

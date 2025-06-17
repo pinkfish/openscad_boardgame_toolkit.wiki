@@ -7,6 +7,8 @@ to do changes and modifications on top of the generated models.  This toolkit
 is openscad native feeling, so you can compose your objects by building them up
 and using normal difference/union/intersection operations on them.
 
+This also uses code from https://www.thingiverse.com/thing:1008750/files for generating tesselations of pentagons.
+
 ## API
 
 ### Boxes

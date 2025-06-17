@@ -97,6 +97,19 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
     - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
     - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
+    - [`SHAPE_TYPE_PENTAGON_R1`](base_bgtk.scad#constant-shape_type_pentagon_r1) Const
+    - [`SHAPE_TYPE_PENTAGON_R2`](base_bgtk.scad#constant-shape_type_pentagon_r2) Const
+    - [`SHAPE_TYPE_PENTAGON_R3`](base_bgtk.scad#constant-shape_type_pentagon_r3) Const
+    - [`SHAPE_TYPE_PENTAGON_R4`](base_bgtk.scad#constant-shape_type_pentagon_r4) Const
+    - [`SHAPE_TYPE_PENTAGON_R5`](base_bgtk.scad#constant-shape_type_pentagon_r5) Const
+    - [`SHAPE_TYPE_PENTAGON_R6`](base_bgtk.scad#constant-shape_type_pentagon_r6) Const
+    - [`SHAPE_TYPE_PENTAGON_R7`](base_bgtk.scad#constant-shape_type_pentagon_r7) Const
+    - [`SHAPE_TYPE_PENTAGON_R8`](base_bgtk.scad#constant-shape_type_pentagon_r8) Const
+    - [`SHAPE_TYPE_PENTAGON_R9`](base_bgtk.scad#constant-shape_type_pentagon_r9) Const
+    - [`SHAPE_TYPE_PENTAGON_R10`](base_bgtk.scad#constant-shape_type_pentagon_r10) Const
+    - [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) Const
+    - [`SHAPE_TYPE_PENTAGON_R12`](base_bgtk.scad#constant-shape_type_pentagon_r12) Const
+    - [`SHAPE_TYPE_PENTAGON_R13`](base_bgtk.scad#constant-shape_type_pentagon_r13) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -177,6 +190,8 @@ Shared label pieces.
 - [Labels](labels.scad#section-labels)  
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+    - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
+    - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
     - [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
     
 
@@ -263,6 +278,8 @@ Shapes for all sorts of things.
     - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
     - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
     - [`Tower2d()`](shapes.scad#module-tower2d) Mod
+    - [`Sign2d()`](shapes.scad#module-sign2d) Mod
+    - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
     

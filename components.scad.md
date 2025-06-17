@@ -264,6 +264,7 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 `cols`               | number of cols to generate
 `spacing`            | spacing between shapres
 `aspect_ratio`       | ratio between shape and width, the dy is * this (default 1.0)
+`inner_control`      | if the layout is controled by the client using $polygon_x and $polygon_y as the layout (defaul false)
 
 **Example 1:** 
 

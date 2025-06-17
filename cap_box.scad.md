@@ -239,6 +239,8 @@ child as the shape for repeating on the lid.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`inner_control`      | if the shape needs inner control (default false)
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -293,6 +295,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 

@@ -192,6 +192,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `radius`             | the radius of the polygon to create
 `shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
+`inner_control`      | if the polygon lays itself out by using $polygonX and $polygonY (default false)
 
 **Example 1:** 
 
@@ -275,6 +276,7 @@ Sets $layout_width as the layout width
 `layout_width`       | the width to use between each shape.
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default 1.0)
 `shape_edges`        | the number of edges on the shape (default 4)
+`inner_control`      | if the polygon lays itself out by using $polygonX and $polygonY (default false)
 
 **Example 1:** 
 
@@ -311,6 +313,7 @@ non-dense layouts.
 `radius`             | the radius of the polygon to create
 `dense_shape_edges`  | number of edges on the dense shape
 `shape_thickness`    | how thick to generate the gaps between the hexes (default 2)
+`inner_control`      | if the polygon lays itself out by using $polygonX and $polygonY (default false)
 
 **Example 1:** 
 
@@ -607,6 +610,7 @@ Makes a label to put into the lid in the right place with the right rotation.
 `full_height`        | if the label grid is the full height (when flipped upsidedown)
 `label_colour`       | the colout of the label (default [`default_label_colour`](base_bgtk.scad#constant-default_label_colour))
 `solid_background`   | if the background should be solid (default false)
+`finger_hole_size`   | if we put in finger holes or not (default 10)
 
 **Example 1:** 
 

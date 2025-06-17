@@ -34,6 +34,19 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_SUPERSHAPE`](#constant-shape_type_supershape)
 - [`SHAPE_TYPE_HILBERT`](#constant-shape_type_hilbert)
 - [`SHAPE_TYPE_CLOUD`](#constant-shape_type_cloud)
+- [`SHAPE_TYPE_PENTAGON_R1`](#constant-shape_type_pentagon_r1)
+- [`SHAPE_TYPE_PENTAGON_R2`](#constant-shape_type_pentagon_r2)
+- [`SHAPE_TYPE_PENTAGON_R3`](#constant-shape_type_pentagon_r3)
+- [`SHAPE_TYPE_PENTAGON_R4`](#constant-shape_type_pentagon_r4)
+- [`SHAPE_TYPE_PENTAGON_R5`](#constant-shape_type_pentagon_r5)
+- [`SHAPE_TYPE_PENTAGON_R6`](#constant-shape_type_pentagon_r6)
+- [`SHAPE_TYPE_PENTAGON_R7`](#constant-shape_type_pentagon_r7)
+- [`SHAPE_TYPE_PENTAGON_R8`](#constant-shape_type_pentagon_r8)
+- [`SHAPE_TYPE_PENTAGON_R9`](#constant-shape_type_pentagon_r9)
+- [`SHAPE_TYPE_PENTAGON_R10`](#constant-shape_type_pentagon_r10)
+- [`SHAPE_TYPE_PENTAGON_R11`](#constant-shape_type_pentagon_r11)
+- [`SHAPE_TYPE_PENTAGON_R12`](#constant-shape_type_pentagon_r12)
+- [`SHAPE_TYPE_PENTAGON_R13`](#constant-shape_type_pentagon_r13)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
@@ -216,6 +229,110 @@ Layout a nice hilbert curve.
 **Description:** 
 
 Makes a nice cloud shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R1
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R2
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R3
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R4
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R5
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R6
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R7
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R8
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R9
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R10
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R11
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R12
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R13
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
 
 ---
 

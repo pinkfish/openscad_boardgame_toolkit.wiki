@@ -142,6 +142,7 @@ child as the shape for repeating on the lid.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -202,6 +203,7 @@ build more complicated lids.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -252,6 +254,7 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `size_spacing`       | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default 2)
 `material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -355,6 +358,7 @@ lid and the following items as children to the lid itself.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -419,6 +423,7 @@ build more complicated lids.
 `label_solid_background` | generate a solid label background, useful for mmu (default
 `[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
 `label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
