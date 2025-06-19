@@ -535,7 +535,7 @@ Makes a lid tab, a single lid lab, to use for boxes.
 -------------------- | ------------
 `length`             | the length of the tab
 `height`             | the height of the tab
-`lid_thickness`      | the height of the lid (defaults to [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`lid_thickness`      | the height of the lid (defaults to [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `prism_width`        | the width of the prism (defaults to 0.75)
 `wall_thickness`     | the thickness of the walls (default 2)
 
@@ -599,16 +599,17 @@ Makes a label to put into the lid in the right place with the right rotation.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`width`              | inside width of the lid
+`length`             | inside width of the lid
+`text_scale`         | the scale of the text to the width
+`text_length`        | the width of the text to use
 `lid_thickness`      | thickness of the lid
 `label_radius`       | radius of the label corners
 `border`             | border of the item
 `offset`             | offset in from the edge for the label
-`label_rotated`      | if the label is rotated
+`label_type`         | the type of the label
 `full_height`        | if the label grid is the full height (when flipped upsidedown)
-`label_colour`       | the colout of the label (default [`default_label_colour`](base_bgtk.scad#constant-default_label_colour))
+`label_colour`       | the colout of the label (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 `solid_background`   | if the background should be solid (default false)
 `finger_hole_size`   | if we put in finger holes or not (default 10)
 
@@ -619,9 +620,9 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2,  text_str =
+    MakeLidLabel(100, 20, text_length = 50, text_scale = 1.0, lid_thickness = 2,  text_str =
     "frog", border = 2,
-       offset = 4, font = default_label_font, label_radius = 2, label_rotated = false, full_height = true);
+       offset = 4, font = default_label_font, label_radius = 2, label_type = LABEL_TYPE_FRAMED, full_height = true);
 
 **Example 2:** 
 
@@ -630,9 +631,9 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2,  text_str =
+    MakeLidLabel(100, 20, text_length = 50, text_scale = 0.7, lid_thickness = 2,  text_str =
     "frog", border = 2,
-       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false);
+       offset = 4, font = default_label_font, label_radius = 2, label_type = LABEL_TYPE_FRAMED_SHORT, full_height = false);
 
 **Example 3:** 
 
@@ -641,9 +642,9 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str =
+    MakeLidLabel(100, 20, text_length = 50, text_scale = 0.5, lid_thickness = 2, text_str =
     "frog", border = 2,
-       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = false,
+       offset = 4, font = default_label_font, label_radius = 2, label_type = LABEL_TYPE_FRAMED, full_height = false,
        solid_background = true);
 
 **Example 4:** 
@@ -653,9 +654,9 @@ Makes a label to put into the lid in the right place with the right rotation.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeLidLabel(100, 20, text_height = 50, text_width = 10, lid_thickness = 2, text_str =
-    "frog", border = 2,
-       offset = 4, font = default_label_font, label_radius = 2, label_rotated = true, full_height = true,
+    MakeLidLabel(100, 30, text_length = 50, text_scale = 0.3, lid_thickness = 2, text_str =
+    "frog", border = 1,
+       offset = 4, font = default_label_font, label_radius = 2, label_type = LABEL_TYPE_FRAMED, full_height = true,
        solid_background = true);
 
 ---

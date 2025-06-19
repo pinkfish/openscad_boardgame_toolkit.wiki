@@ -42,12 +42,12 @@ top.
 -------------------- | ------------
 `width`              | the width of the box (outside width)
 `length`             | the length of the box (outside length)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far the side is inset from the edge of the box (default 1)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`size_spacing`       | how much wiggle room to give in the model (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`size_spacing`       | how much wiggle room to give in the model (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -78,17 +78,17 @@ Makes an inset lid with the tabes on the side.
 -------------------- | ------------
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `inset`              | how far to inset the lid (default 1)
-`size_spacing`       | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | the wiggle room in the lid generation (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
 `tab_length`         | length of the tab (default 10)
 `tab_height`         | height of the tab (default 6)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -105,7 +105,7 @@ Makes an inset lid with the tabes on the side.
 
 **Topics:** [TabbedBox](Topics#tabbedbox), [TabbedLid](Topics#tabbedlid)
 
-**Usage:** InsetLidTabbedWithLabelAndCustomShape(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+**Usage:** InsetLidTabbedWithLabelAndCustomShape(100, 50, text\\_str = "Frog");
 
 
 **Description:** 
@@ -120,17 +120,20 @@ child as the shape for repeating on the lid.
 `width`              | outside width of the box
 `length`             | outside length of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
-`label_radius`       | radius of the label corners (default 5)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`text_str`           | the string to use for the label
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)
-`label_rotated`      | if the label is rotated (default false)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `tab_height`         | height of the tabs (default 6)
 `tab_length`         | length of the tabs (default 10)
 `inset`              | inset of the edge (default 1)
@@ -138,10 +141,8 @@ child as the shape for repeating on the lid.
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`label_solid_background` | generate a solid label background, useful for mmu (default
-`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
-`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -151,7 +152,7 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    InsetLidTabbedWithLabelAndCustomShape(100, 50, text_width = 70, text_height = 20, text_str = "Frog") {
+    InsetLidTabbedWithLabelAndCustomShape(100, 50, text_str = "Frog") {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
     }
@@ -164,8 +165,8 @@ child as the shape for repeating on the lid.
 
 **Usage:** 
 
-- InsetLidTabbedWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30, text_str
-- = "Trains", label_rotated = false);
+- InsetLidTabbedWithLabel(width = 100, length = 100, lid_thickness = 3, text_str
+- = "Trains");
 
 **Description:** 
 
@@ -179,30 +180,28 @@ build more complicated lids.
 -------------------- | ------------
 `width`              | width of the box (outside dimension)
 `length`             | length of the box (outside dimension)
-`text_width`         | width of the text section
-`text_height`        | length of the text section
 `text_str`           | The string to write
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
-`label_radius`       | radius of the rounded corner for the label section (default 12)
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | how wide the border strip on the label should be (default 2)
 `label_offset`       | how far inside the border the label should be (degault 4)
-`label_rotated`      | if the label should be rotated, default to false
 `tab_height`         | height of the tabs (default 6)
 `tab_length`         | length of the tabs (default 10)
 `inset`              | inset of the edge (default 1)
 `make_tab_width`     | makes tabes on thr width (default false)
 `make_tab_length`    | makes tabs on the length (default true)
 `prism_width`        | width of the prism in the tab. (default 0.75)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`label_solid_background` | generate a solid label background, useful for mmu (default
-`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
-`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -213,8 +212,7 @@ build more complicated lids.
 
     include <boardgame_toolkit.scad>
     InsetLidTabbedWithLabel(
-        width = 100, length = 100, lid_thickness = 3, text_width = 60,
-        text_height = 30, text_str = "Trains", label_rotated = false);
+        width = 100, length = 100, lid_thickness = 3, text_str = "Trains");
 
 ---
 
@@ -251,9 +249,9 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `prism_width`        | width of the prism to generate (default 0.75)
 `tab_length`         | how long the tab is (default 10)
 `stackable`          | should we pull a piece out the bottom of the box to let this stack (default false)
-`size_spacing`       | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | wiggle room to use when generatiung box (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default 2)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -288,7 +286,7 @@ Makes an inset lid with the tabes on the side.
 `lid_thickness`      | height of the lid (default 2)
 `wall_thickness`     | thickness of the walls (default 2)
 `inset`              | how far to inset the lid (default 1)
-`size_spacing`       | the wiggle room in the lid generation (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | the wiggle room in the lid generation (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_rabbit_width`  | makes tabes on thr width (default false)
 `make_rabbit_length` | makes tabs on the length (default true)
 `rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
@@ -299,7 +297,7 @@ Makes an inset lid with the tabes on the side.
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 
@@ -316,7 +314,7 @@ Makes an inset lid with the tabes on the side.
 
 **Topics:** [RabbitClipBox](Topics#rabbitclipbox)
 
-**Usage:** InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+**Usage:** InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text\\_str = "Frog");
 
 
 **Description:** 
@@ -331,17 +329,20 @@ lid and the following items as children to the lid itself.
 `width`              | outside width of the box
 `length`             | inside width of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
-`label_radius`       | radius of the label corners (default 5)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`text_str`           | the string to use for the label
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)
-`label_rotated`      | if the label is rotated (default false)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `make_rabbit_width`  | makes tabes on thr width (default false)
 `make_rabbit_length` | makes tabs on the length (default true)
 `rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
@@ -354,10 +355,8 @@ lid and the following items as children to the lid itself.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`label_solid_background` | generate a solid label background, useful for mmu (default
-`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
-`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -367,7 +366,7 @@ lid and the following items as children to the lid itself.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text_width = 70, text_height = 20, text_str = "Frog") {
+    InsetLidRabbitClipWithLabelAndCustomShape(100, 50, text_str = "Frog") {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
     }
@@ -380,8 +379,8 @@ lid and the following items as children to the lid itself.
 
 **Usage:** 
 
-- InsetLidRabbitClipWithLabel(width = 100, length = 100, lid_thickness = 3, text_width = 60, text_height = 30,
-- text_str = "Trains", label_rotated = false);
+- InsetLidRabbitClipWithLabel(width = 100, length = 100, lid_thickness = 3,
+- text_str = "Trains");
 
 **Description:** 
 
@@ -395,15 +394,15 @@ build more complicated lids.
 -------------------- | ------------
 `width`              | width of the box (outside dimension)
 `length`             | length of the box (outside dimension)
-`text_width`         | width of the text section
-`text_height`        | length of the text section
 `text_str`           | The string to write
 `lid_thickness`      | height of the lid (default 3)
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
-`label_radius`       | radius of the rounded corner for the label section (default 12)
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | how wide the border strip on the label should be (default 2)
 `label_offset`       | how far inside the border the label should be (degault 4)
-`label_rotated`      | if the label should be rotated, default to false
 `make_rabbit_width`  | makes tabes on thr width (default false)
 `make_rabbit_length` | makes tabs on the length (default true)
 `rabbit_length`      | length of the rabbit piece (downwards direction) (default 6)
@@ -413,16 +412,14 @@ build more complicated lids.
 `rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`size_spacing`       | how much wiggle room around the piece (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`label_solid_background` | generate a solid label background, useful for mmu (default
-`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
-`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`size_spacing`       | how much wiggle room around the piece (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -433,8 +430,7 @@ build more complicated lids.
 
     include <boardgame_toolkit.scad>
     InsetLidRabbitClipWithLabel(
-        width = 100, length = 100, lid_thickness = 3, text_width = 60,
-        text_height = 30, text_str = "Trains", label_rotated = false);
+        width = 100, length = 100, lid_thickness = 3, text_str = "Trains");
 
 ---
 
@@ -474,7 +470,7 @@ deal with the box sizes.
 `rabbit_snap`        | how deep the inner depth should be for the snap curve (default 0.25)
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
-`size_spacing`       | wiggle room to use when generatiung box (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | wiggle room to use when generatiung box (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default 2)
 
 **Example 1:** 

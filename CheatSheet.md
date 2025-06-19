@@ -4,7 +4,7 @@
 
 ### Section: 
 
-Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) [`default_label_font`](base_bgtk.scad#constant-default_label_font) [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) [`SHAPE_TYPE_PENTAGON_R1`](base_bgtk.scad#constant-shape_type_pentagon_r1) [`SHAPE_TYPE_PENTAGON_R2`](base_bgtk.scad#constant-shape_type_pentagon_r2) [`SHAPE_TYPE_PENTAGON_R3`](base_bgtk.scad#constant-shape_type_pentagon_r3) [`SHAPE_TYPE_PENTAGON_R4`](base_bgtk.scad#constant-shape_type_pentagon_r4) [`SHAPE_TYPE_PENTAGON_R5`](base_bgtk.scad#constant-shape_type_pentagon_r5) [`SHAPE_TYPE_PENTAGON_R6`](base_bgtk.scad#constant-shape_type_pentagon_r6) [`SHAPE_TYPE_PENTAGON_R7`](base_bgtk.scad#constant-shape_type_pentagon_r7) [`SHAPE_TYPE_PENTAGON_R8`](base_bgtk.scad#constant-shape_type_pentagon_r8) [`SHAPE_TYPE_PENTAGON_R9`](base_bgtk.scad#constant-shape_type_pentagon_r9) [`SHAPE_TYPE_PENTAGON_R10`](base_bgtk.scad#constant-shape_type_pentagon_r10) [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) [`SHAPE_TYPE_PENTAGON_R12`](base_bgtk.scad#constant-shape_type_pentagon_r12) [`SHAPE_TYPE_PENTAGON_R13`](base_bgtk.scad#constant-shape_type_pentagon_r13) [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width)
+Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) [`SHAPE_TYPE_PENTAGON_R1`](base_bgtk.scad#constant-shape_type_pentagon_r1) [`SHAPE_TYPE_PENTAGON_R2`](base_bgtk.scad#constant-shape_type_pentagon_r2) [`SHAPE_TYPE_PENTAGON_R3`](base_bgtk.scad#constant-shape_type_pentagon_r3) [`SHAPE_TYPE_PENTAGON_R4`](base_bgtk.scad#constant-shape_type_pentagon_r4) [`SHAPE_TYPE_PENTAGON_R5`](base_bgtk.scad#constant-shape_type_pentagon_r5) [`SHAPE_TYPE_PENTAGON_R6`](base_bgtk.scad#constant-shape_type_pentagon_r6) [`SHAPE_TYPE_PENTAGON_R7`](base_bgtk.scad#constant-shape_type_pentagon_r7) [`SHAPE_TYPE_PENTAGON_R8`](base_bgtk.scad#constant-shape_type_pentagon_r8) [`SHAPE_TYPE_PENTAGON_R9`](base_bgtk.scad#constant-shape_type_pentagon_r9) [`SHAPE_TYPE_PENTAGON_R10`](base_bgtk.scad#constant-shape_type_pentagon_r10) [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) [`SHAPE_TYPE_PENTAGON_R12`](base_bgtk.scad#constant-shape_type_pentagon_r12) [`SHAPE_TYPE_PENTAGON_R13`](base_bgtk.scad#constant-shape_type_pentagon_r13) [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) [`LABEL_TYPE_ANGLE`](base_bgtk.scad#constant-label_type_angle) [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) [`default_label_font`](base_bgtk.scad#constant-default_label_font) [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) [`default_label_type`](base_bgtk.scad#constant-default_label_type)
 
 ## LibFile: components.scad
 
@@ -33,15 +33,15 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ><code>[InsetLidTabbed](inset_box.scad#module-insetlidtabbed)(30, 100);</code>  
 
-><code>[InsetLidTabbedWithLabel](inset_box.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
-><code>= "Trains", label\_rotated = false);</code>  
+><code>[InsetLidTabbedWithLabel](inset_box.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_str</code>  
+><code>= "Trains");</code>  
 
 ><code>[MakeBoxWithInsetLidTabbed](inset_box.scad#module-makeboxwithinsetlidtabbed)(width = 30, length = 100, height = 20);</code>  
 
 ><code>[InsetLidRabbitClip](inset_box.scad#module-insetlidrabbitclip)(30, 100);</code>  
 
-><code>[InsetLidRabbitClipWithLabel](inset_box.scad#module-insetlidrabbitclipwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30,</code>  
-><code>text\_str = "Trains", label\_rotated = false);</code>  
+><code>[InsetLidRabbitClipWithLabel](inset_box.scad#module-insetlidrabbitclipwithlabel)(width = 100, length = 100, lid\_thickness = 3,</code>  
+><code>text\_str = "Trains");</code>  
 
 ><code>[MakeBoxWithInsetLidRabbitClip](inset_box.scad#module-makeboxwithinsetlidrabbitclip)(width = 30, length = 100, height = 20);</code>  
 
@@ -58,7 +58,9 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ><code>[MakeMainLidLabelStriped](labels.scad#module-makemainlidlabelstriped)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
 
-><code>[MakeMainLidLabel](labels.scad#module-makemainlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+><code>MakeMainLi[MakeFramedLidLabel](labels.scad#module-makeframedlidlabel)Label(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+
+><code>[MakeFramelessLidLabel](labels.scad#module-makeframelesslidlabel)(20, 80, 2, "Australia");</code>  
 
 
 ## LibFile: lids\_base.scad
@@ -91,8 +93,8 @@ Constants: [`australia_map_length`](shapes.scad#constant-australia_map_length) [
 
 ><code>[SlidingLid](sliding_box.scad#module-slidinglid)(width=10, length=30, lid\_thickness=3, wall\_thickness = 2, size\_spacing = 0.2);</code>  
 
-><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_width = 60, text\_height = 30, text\_str</code>  
-><code>= "Trains", label\_rotated = false);</code>  
+><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_str</code>  
+><code>= "Trains");</code>  
 
 ><code>[MakeBoxWithSlidingLid](sliding_box.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
 

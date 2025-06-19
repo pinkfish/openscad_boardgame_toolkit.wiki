@@ -40,15 +40,15 @@ deal with the box sizes.
 `width`              | outside width of the box
 `height`             | outside height of the box
 `foot`               | how big the foot should be around the bottom of the box (default 0)
-`size_spacing`       | amount of wiggle room to put into the model when making it (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | amount of wiggle room to put into the model when making it (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `wall_height`        | height of the wall if not set (default height - wall_thickness*2 - size_spacing*2)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
-`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `last_child_postitive` | if the last child in the list should be a postive, not negative
-`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
-`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
+`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
+`[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
@@ -79,17 +79,17 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `width`              | width of the lid (outside width)
 `length`             | of the lid (outside length)
 `height`             | height of the lid (outside height)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness))
-`floor_thickness`    | thickness of the floor (default [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `finger_hole_length` | finger hole on the length side (default6 false)
 `finger_hole_width`  | finger hole on the width side (default true)
-`size_spacing`       | how much to offset the pieces by to give some wiggle room (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size_spacing`       | how much to offset the pieces by to give some wiggle room (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
 `lid_rounding`       | how much to round the lid (default wall_thickness)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
-`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
+`[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
@@ -106,7 +106,7 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 
 **Topics:** [SlipoverBox](Topics#slipoverbox)
 
-**Usage:** SlipoverLidWithLabelAndCustomShape(100, 50, 20, text\\_width = 70, text\\_height = 20, text\\_str = "Frog");
+**Usage:** SlipoverLidWithLabelAndCustomShape(100, 50, 20, text\\_str = "Frog");
 
 
 **Description:** 
@@ -121,28 +121,29 @@ child as the shape for repeating on the lid.
 `width`              | outside width of the box
 `length`             | outside length of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
-`label_radius`       | radius of the label corners (default 5)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`text_str`           | the string to use for the label
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)
-`label_rotated`      | if the label is rotated (default false)
-`layout_width`       | the width of the layout pieces (default [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`material_colour`    | the colour of the material in the box (default [`default_material_colour`](base_bgtk.scad#constant-default_material_colour))
-`label_solid_background` | generate a solid label background, useful for mmu (default
-`[`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background))`
-`label_background_colour` | the colour of the label background (default [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_length` | finger hole on the length side (default6 false)
 `finger_hole_width`  | finger hole on the width side (default true)
-`lid_catch`          | [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) - no catch, [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) - length catch, [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) - width catch (default
-`[`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length))`
+`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
+`[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -152,7 +153,7 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlipoverLidWithLabelAndCustomShape(100, 50, 20, text_width = 70, text_height = 20, text_str = "Frog") {
+    SlipoverLidWithLabelAndCustomShape(100, 50, 20, text_str = "Frog") {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
     }
@@ -163,8 +164,37 @@ child as the shape for repeating on the lid.
 
 **Topics:** [SlipoverBox](Topics#slipoverbox)
 
-**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_width = 50, text\\_height = 20, text\\_str = "Marmoset", shape\\_type =
+**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_str = "Marmoset", shape\\_type = SHAPE\\_TYPE\\_CIRCLE, layout\\_width = 10, shape\\_width = 14)
 
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the lid (outside width)
+`length`             | of the lid (outside length)
+`height`             | height of the lid (outside height)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`size_spacing`       | how much to offset the pieces by to give some wiggle room (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`foot`               | size of the foot on the box.
+`text_str`           | the string to use for the label
+`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
+`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
+`label_radius`       | radius of the label corners (default text_width/4)
+`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
+`border`             | border of the item (default 2)
+`offset`             | offset in from the edge for the label (default 4)
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`finger_hole_length` | finger hole on the length side (default6 false)
+`finger_hole_width`  | finger hole on the width side (default true)
+`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
+`[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
 
 **Example 1:** 
 
@@ -173,8 +203,8 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlipoverLidWithLabel(20, 100, 10, text_width = 50, text_height = 20, text_str = "Marmoset",
-       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14, label_rotated = true);
+    SlipoverLidWithLabel(20, 100, 10, text_str = "Marmoset",
+       shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
 
 ---
 

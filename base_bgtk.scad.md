@@ -17,8 +17,6 @@ To use, add the following lines to the beginning of your file:
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
 - [`default_slicing_layer_height`](#constant-default_slicing_layer_height)
-- [`default_label_font`](#constant-default_label_font)
-- [`default_label_solid_background`](#constant-default_label_solid_background)
 - [`default_material_colour`](#constant-default_material_colour)
 - [`default_label_colour`](#constant-default_label_colour)
 - [`default_label_background_colour`](#constant-default_label_background_colour)
@@ -50,6 +48,16 @@ To use, add the following lines to the beginning of your file:
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
+- [`LABEL_TYPE_FRAMED`](#constant-label_type_framed)
+- [`LABEL_TYPE_FRAMED_SOLID`](#constant-label_type_framed_solid)
+- [`LABEL_TYPE_FRAMED_SHORT`](#constant-label_type_framed_short)
+- [`LABEL_TYPE_FRAMED_SHORT_SOLID`](#constant-label_type_framed_short_solid)
+- [`LABEL_TYPE_ANGLE`](#constant-label_type_angle)
+- [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
+- [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
+- [`default_label_font`](#constant-default_label_font)
+- [`default_label_solid_background`](#constant-default_label_solid_background)
+- [`default_label_type`](#constant-default_label_type)
 - [`DifferenceWithOffset()`](#module-differencewithoffset)
 
 
@@ -86,22 +94,6 @@ The default lid thickness for all boxes.
 ---
 
 ### Constant: default\_slicing\_layer\_height
-
----
-
-### Constant: default\_label\_font
-
-**Description:** 
-
-The default font to use for labels
-
----
-
-### Constant: default\_label\_solid\_background
-
-**Description:** 
-
-The default to use if the label should have a solid background or not.
 
 ---
 
@@ -357,6 +349,88 @@ Catch on the length side
 **Description:** 
 
 Catch on the width side.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMED
+
+**Description:** 
+
+The label framed inside a box, with a striped background.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMED\_SOLID
+
+**Description:** 
+
+The label framed inside a box, with a solid background.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMED\_SHORT
+
+**Description:** 
+
+The label framed inside a box, with a stripedbackground
+on the short length.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMED\_SHORT\_SOLID
+
+**Description:** 
+
+The label framed inside a box, with a solid background
+on the short length.
+
+---
+
+### Constant: LABEL\_TYPE\_ANGLE
+
+**Description:** 
+
+The label on an angle across the lid.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMELESS
+
+**Description:** 
+
+The label across the lid on the long lenfth.
+
+---
+
+### Constant: LABEL\_TYPE\_FRAMELESS
+
+**Description:** 
+
+The label across the lid on the short length.
+
+---
+
+### Constant: default\_label\_font
+
+**Description:** 
+
+The default font to use for labels
+
+---
+
+### Constant: default\_label\_solid\_background
+
+**Description:** 
+
+The default to use if the label should have a solid background or not.
+
+---
+
+### Constant: default\_label\_type
+
+**Description:** 
+
+The detault type of label to use for all the lids.
 
 ---
 

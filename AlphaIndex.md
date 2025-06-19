@@ -46,6 +46,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
 - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
+- [`default_label_type`](base_bgtk.scad#constant-default_label_type) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
 - [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
@@ -97,9 +98,17 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
+- [`IsLabelRotated()`](labels.scad#function-islabelrotated) Func
 
 ## L
 
+- [`LABEL_TYPE_ANGLE`](base_bgtk.scad#constant-label_type_angle) Const
+- [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) Const
+- [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
+- [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) Const
+- [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
+- [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
+- [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
 - [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
 - [`Leaf2d()`](shapes.scad#module-leaf2d) Mod
 - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
@@ -126,9 +135,10 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
+- [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
+- [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
-- [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
 - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod

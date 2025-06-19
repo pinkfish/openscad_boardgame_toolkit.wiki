@@ -80,8 +80,6 @@ Basic pieces of the board game insert system.
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
     - [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) Const
-    - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
-    - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
     - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
     - [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
     - [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) Const
@@ -113,6 +111,16 @@ Basic pieces of the board game insert system.
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
+    - [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) Const
+    - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
+    - [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
+    - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) Const
+    - [`LABEL_TYPE_ANGLE`](base_bgtk.scad#constant-label_type_angle) Const
+    - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
+    - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
+    - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
+    - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
+    - [`default_label_type`](base_bgtk.scad#constant-default_label_type) Const
     - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
     
 
@@ -188,11 +196,13 @@ Various modules to generate board game inserts.
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
+    - [`IsLabelRotated()`](labels.scad#function-islabelrotated) Func
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
     - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
     - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
-    - [`MakeMainLidLabel()`](labels.scad#module-makemainlidlabel) Mod
+    - [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
+    - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
     
 
 ## 10. [lids\_base.scad](lids_base.scad)
