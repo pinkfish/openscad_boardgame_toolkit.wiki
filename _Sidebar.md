@@ -42,4 +42,6 @@
 **Miscellaneous:** 
 
 - [boardgame\_toolkit.scad](boardgame_toolkit.scad)
+- [tesselations.scad](tesselations.scad)
+- [pentagon\_tilings.scad](pentagon_tilings.scad)
 

@@ -17,6 +17,7 @@ To use, add the following lines to the beginning of your file:
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
 - [`default_slicing_layer_height`](#constant-default_slicing_layer_height)
+- [`default_voronoi_seed`](#constant-default_voronoi_seed)
 - [`default_material_colour`](#constant-default_material_colour)
 - [`default_label_colour`](#constant-default_label_colour)
 - [`default_label_background_colour`](#constant-default_label_background_colour)
@@ -45,6 +46,10 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_PENTAGON_R11`](#constant-shape_type_pentagon_r11)
 - [`SHAPE_TYPE_PENTAGON_R12`](#constant-shape_type_pentagon_r12)
 - [`SHAPE_TYPE_PENTAGON_R13`](#constant-shape_type_pentagon_r13)
+- [`SHAPE_TYPE_PENTAGON_R14`](#constant-shape_type_pentagon_r14)
+- [`SHAPE_TYPE_PENTAGON_R15`](#constant-shape_type_pentagon_r15)
+- [`SHAPE_TYPE_ESCHER_LIZARD`](#constant-shape_type_escher_lizard)
+- [`SHAPE_TYPE_VORONOI`](#constant-shape_type_voronoi)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
@@ -52,7 +57,7 @@ To use, add the following lines to the beginning of your file:
 - [`LABEL_TYPE_FRAMED_SOLID`](#constant-label_type_framed_solid)
 - [`LABEL_TYPE_FRAMED_SHORT`](#constant-label_type_framed_short)
 - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](#constant-label_type_framed_short_solid)
-- [`LABEL_TYPE_ANGLE`](#constant-label_type_angle)
+- [`LABEL_TYPE_FRAMELESS_ANGLE`](#constant-label_type_frameless_angle)
 - [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
 - [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
 - [`default_label_font`](#constant-default_label_font)
@@ -94,6 +99,10 @@ The default lid thickness for all boxes.
 ---
 
 ### Constant: default\_slicing\_layer\_height
+
+---
+
+### Constant: default\_voronoi\_seed
 
 ---
 
@@ -328,6 +337,38 @@ Makes a nice repeating pentagon shape.
 
 ---
 
+### Constant: SHAPE\_TYPE\_PENTAGON\_R14
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENTAGON\_R15
+
+**Description:** 
+
+Makes a nice repeating pentagon shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_ESCHER\_LIZARD
+
+**Description:** 
+
+Makes a nice repeating escher lizard shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_VORONOI
+
+**Description:** 
+
+Make a lid with a voronoi layout.
+
+---
+
 ### Constant: CATCH\_NONE
 
 **Description:** 
@@ -386,7 +427,7 @@ on the short length.
 
 ---
 
-### Constant: LABEL\_TYPE\_ANGLE
+### Constant: LABEL\_TYPE\_FRAMELESS\_ANGLE
 
 **Description:** 
 

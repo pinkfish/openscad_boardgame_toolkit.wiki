@@ -53,6 +53,10 @@ Pieces for slicing a model into sections to print on smaller print areas.
 
 - [boardgame\_toolkit.scad](#1-boardgame_toolkitscad) ([docs](boardgame_toolkit.scad))
 Various modules to generate board game inserts.
+- [tesselations.scad](#18-tesselationsscad) ([docs](tesselations.scad))
+
+- [pentagon\_tilings.scad](#19-pentagon_tilingsscad) ([docs](pentagon_tilings.scad))
+
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
 
@@ -80,6 +84,7 @@ Basic pieces of the board game insert system.
     - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
     - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
     - [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) Const
+    - [`default_voronoi_seed`](base_bgtk.scad#constant-default_voronoi_seed) Const
     - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
     - [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
     - [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) Const
@@ -108,6 +113,10 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) Const
     - [`SHAPE_TYPE_PENTAGON_R12`](base_bgtk.scad#constant-shape_type_pentagon_r12) Const
     - [`SHAPE_TYPE_PENTAGON_R13`](base_bgtk.scad#constant-shape_type_pentagon_r13) Const
+    - [`SHAPE_TYPE_PENTAGON_R14`](base_bgtk.scad#constant-shape_type_pentagon_r14) Const
+    - [`SHAPE_TYPE_PENTAGON_R15`](base_bgtk.scad#constant-shape_type_pentagon_r15) Const
+    - [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
+    - [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -115,7 +124,7 @@ Basic pieces of the board game insert system.
     - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
     - [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
     - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) Const
-    - [`LABEL_TYPE_ANGLE`](base_bgtk.scad#constant-label_type_angle) Const
+    - [`LABEL_TYPE_FRAMELESS_ANGLE`](base_bgtk.scad#constant-label_type_frameless_angle) Const
     - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
     - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
     - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
@@ -174,6 +183,7 @@ Hinge box pieces for the hinge boxes.
     - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
     - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
     - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
+    - [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
     - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
     
 
@@ -196,7 +206,6 @@ Various modules to generate board game inserts.
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
-    - [`IsLabelRotated()`](labels.scad#function-islabelrotated) Func
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
     - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
@@ -341,5 +350,22 @@ Slipover box pieces for the slipover boxes.
     - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
     - [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
     - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
+    
+
+## 18. [tesselations.scad](tesselations.scad)
+
+    - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
+    - [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
+    - [`EscherLizardSingleOutline()`](tesselations.scad#module-escherlizardsingleoutline) Mod
+    - [`EscherLizardRepeatAtLocation()`](tesselations.scad#module-escherlizardrepeatatlocation) Mod
+    - [`EscherLizardRepeat()`](tesselations.scad#module-escherlizardrepeat) Mod
+    - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
+    - [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
+    - [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
+    
+
+## 19. [pentagon\_tilings.scad](pentagon_tilings.scad)
+
+    - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
     
 

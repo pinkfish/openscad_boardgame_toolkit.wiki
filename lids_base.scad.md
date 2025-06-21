@@ -291,6 +291,16 @@ Sets $layout_width as the layout width
          circle(r = 6);
        }
 
+**Example 2:** 
+
+<img align="left" alt="LidMeshRepeating() Example 2" src="images/lids_base/lidmeshrepeating_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, layout_width = 10, inner_control = 2)
+       Voronoi(width = 50, length = 50, thickness = 2, cellsize = 10);
+
 ---
 
 ### Module: LidMeshBasic()

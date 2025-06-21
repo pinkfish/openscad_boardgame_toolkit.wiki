@@ -9,7 +9,6 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Labels](#section-labels)
-    - [`IsLabelRotated()`](#function-islabelrotated)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
     - [`MakeMainLidLabelSolid()`](#module-makemainlidlabelsolid)
@@ -21,20 +20,6 @@ To use, add the following lines to the beginning of your file:
 ## Section: Labels
 
 Building blocks for making labels.
-
-### Function: IsLabelRotated()
-
-**Description:** 
-
-If the label is rotated or not.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`label_type`         | the type of label to check.
-
----
 
 ### Module: MakeStripedGrid()
 
@@ -337,7 +322,7 @@ Makes a label with just the text and no frame.
 
     include <boardgame_toolkit.scad>
     MakeFramelessLidLabel(width = 40, length = 80, lid_thickness = 2, label = "Australia",
-       label_colour = "blue", label_type = LABEL_TYPE_ANGLE);
+       label_colour = "blue", label_type = LABEL_TYPE_FRAMELESS_ANGLE);
 
 ---
 

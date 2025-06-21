@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [E](#e)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)
 
 ## A
 
@@ -63,11 +63,20 @@ An index of Functions, Modules, and Constants by name.
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
 - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
 - [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) Const
+- [`default_voronoi_seed`](base_bgtk.scad#constant-default_voronoi_seed) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
 - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
 - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
 - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
+
+## E
+
+- [`EscherLizardRepeat()`](tesselations.scad#module-escherlizardrepeat) Mod
+- [`EscherLizardRepeatAtLocation()`](tesselations.scad#module-escherlizardrepeatatlocation) Mod
+- [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
+- [`EscherLizardSingleOutline()`](tesselations.scad#module-escherlizardsingleoutline) Mod
+- [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
 
 ## F
 
@@ -82,6 +91,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
+- [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
 - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
 - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
@@ -98,17 +108,16 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
-- [`IsLabelRotated()`](labels.scad#function-islabelrotated) Func
 
 ## L
 
-- [`LABEL_TYPE_ANGLE`](base_bgtk.scad#constant-label_type_angle) Const
 - [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) Const
 - [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
 - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) Const
 - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
 - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
 - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
+- [`LABEL_TYPE_FRAMELESS_ANGLE`](base_bgtk.scad#constant-label_type_frameless_angle) Const
 - [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
 - [`Leaf2d()`](shapes.scad#module-leaf2d) Mod
 - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
@@ -145,12 +154,17 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 
+## N
+
+- [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
+
 ## O
 
 - [`Octahedron()`](shapes3d.scad#module-octahedron) Mod
 
 ## P
 
+- [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
 - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
 
 ## R
@@ -176,6 +190,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
+- [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
 - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
 - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
@@ -185,6 +200,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) Const
 - [`SHAPE_TYPE_PENTAGON_R12`](base_bgtk.scad#constant-shape_type_pentagon_r12) Const
 - [`SHAPE_TYPE_PENTAGON_R13`](base_bgtk.scad#constant-shape_type_pentagon_r13) Const
+- [`SHAPE_TYPE_PENTAGON_R14`](base_bgtk.scad#constant-shape_type_pentagon_r14) Const
+- [`SHAPE_TYPE_PENTAGON_R15`](base_bgtk.scad#constant-shape_type_pentagon_r15) Const
 - [`SHAPE_TYPE_PENTAGON_R2`](base_bgtk.scad#constant-shape_type_pentagon_r2) Const
 - [`SHAPE_TYPE_PENTAGON_R3`](base_bgtk.scad#constant-shape_type_pentagon_r3) Const
 - [`SHAPE_TYPE_PENTAGON_R4`](base_bgtk.scad#constant-shape_type_pentagon_r4) Const
@@ -196,6 +213,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
+- [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
 - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
 - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
@@ -236,4 +254,9 @@ An index of Functions, Modules, and Constants by name.
 
 - [`UnionJack()`](flags.scad#module-unionjack) Mod
 - [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
+
+## V
+
+- [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
+- [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
 

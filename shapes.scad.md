@@ -1280,6 +1280,39 @@ layout are handled independantly.
     $polygon_y = 0;
     ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R13, shape_thickness = 1, shape_width = 10);
 
+**Example 29:** 
+
+<img align="left" alt="ShapeByType() Example 29" src="images/shapes/shapebytype_29.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R14, shape_thickness = 1, shape_width = 10);
+
+**Example 30:** 
+
+<img align="left" alt="ShapeByType() Example 30" src="images/shapes/shapebytype_30.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_PENTAGON_R15, shape_thickness = 1, shape_width = 10);
+
+**Example 31:** 
+
+<img align="left" alt="ShapeByType() Example 31" src="images/shapes/shapebytype_31.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_ESCHER_LIZARD, shape_thickness = 1, shape_width = 10);
+
 ---
 
 ### Module: PortugalCastle()
