@@ -193,6 +193,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
 - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
+- [`SHAPE_TYPE_LEAF`](base_bgtk.scad#constant-shape_type_leaf) Const
+- [`SHAPE_TYPE_LEAF_VEINS`](base_bgtk.scad#constant-shape_type_leaf_veins) Const
 - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
 - [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) Const
 - [`SHAPE_TYPE_PENTAGON_R1`](base_bgtk.scad#constant-shape_type_pentagon_r1) Const
@@ -244,6 +246,9 @@ An index of Functions, Modules, and Constants by name.
 ## T
 
 - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
+- [`TesselationLeaf()`](shapes.scad#module-tesselationleaf) Mod
+- [`TesselationLeafOutline()`](shapes.scad#module-tesselationleafoutline) Mod
+- [`TesselationLeafOutlineThree()`](shapes.scad#module-tesselationleafoutlinethree) Mod
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod

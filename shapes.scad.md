@@ -52,6 +52,9 @@ To use, add the following lines to the beginning of your file:
     - [`ShapeNeedsInnerControl()`](#function-shapeneedsinnercontrol)
     - [`ShapeByType()`](#module-shapebytype)
     - [`PortugalCastle()`](#module-portugalcastle)
+    - [`TesselationLeaf()`](#module-tesselationleaf)
+    - [`TesselationLeafOutline()`](#module-tesselationleafoutline)
+    - [`TesselationLeafOutlineThree()`](#module-tesselationleafoutlinethree)
 
 
 ## Section: Shapes
@@ -1336,6 +1339,55 @@ The castle used on the flag of portugal
     PortugalCastle(0.2, 50)
 
 <br clear="all" /><br/>
+
+---
+
+### Module: TesselationLeaf()
+
+**Description:** 
+
+A solid leaf for use with tesselations.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the leaf
+
+---
+
+### Module: TesselationLeafOutline()
+
+**Description:** 
+
+A leaf outline for use with tesselations.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the leaf
+`thickness`          | thickness of the sides
+`with_veins`         | show veins in the leaf
+`vein_thickness`     | how thick to make the veins in the leaf
+
+---
+
+### Module: TesselationLeafOutlineThree()
+
+**Description:** 
+
+A leaf outline for use with tesselations, this groups into three
+to make layout a lot easier.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the leaf
+`thickness`          | thickness of the sides
+`with_veins`         | show veins in the leaf
+`vein_thickness`     | how thick the veins in the lid are
 
 ---
 

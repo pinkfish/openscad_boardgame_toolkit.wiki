@@ -50,6 +50,8 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_PENTAGON_R15`](#constant-shape_type_pentagon_r15)
 - [`SHAPE_TYPE_ESCHER_LIZARD`](#constant-shape_type_escher_lizard)
 - [`SHAPE_TYPE_VORONOI`](#constant-shape_type_voronoi)
+- [`SHAPE_TYPE_LEAF`](#constant-shape_type_leaf)
+- [`SHAPE_TYPE_LEAF_VEINS`](#constant-shape_type_leaf_veins)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
@@ -366,6 +368,23 @@ Makes a nice repeating escher lizard shape.
 **Description:** 
 
 Make a lid with a voronoi layout.
+
+---
+
+### Constant: SHAPE\_TYPE\_LEAF
+
+**Description:** 
+
+Make a lid with a voronoi layout.
+
+---
+
+### Constant: SHAPE\_TYPE\_LEAF\_VEINS
+
+**Description:** 
+
+Make a shape with leaf veins, use a wider shape for this it will take
+forever to render.
 
 ---
 

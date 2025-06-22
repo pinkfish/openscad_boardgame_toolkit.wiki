@@ -117,6 +117,8 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_PENTAGON_R15`](base_bgtk.scad#constant-shape_type_pentagon_r15) Const
     - [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
     - [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
+    - [`SHAPE_TYPE_LEAF`](base_bgtk.scad#constant-shape_type_leaf) Const
+    - [`SHAPE_TYPE_LEAF_VEINS`](base_bgtk.scad#constant-shape_type_leaf_veins) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -301,6 +303,9 @@ Shapes for all sorts of things.
     - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
+    - [`TesselationLeaf()`](shapes.scad#module-tesselationleaf) Mod
+    - [`TesselationLeafOutline()`](shapes.scad#module-tesselationleafoutline) Mod
+    - [`TesselationLeafOutlineThree()`](shapes.scad#module-tesselationleafoutlinethree) Mod
     
 
 ## 13. [shapes3d.scad](shapes3d.scad)
