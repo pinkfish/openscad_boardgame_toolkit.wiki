@@ -11,8 +11,8 @@ To use, add the following lines to the beginning of your file:
 1. [Section: SlipBox](#section-slipbox)
     - [`MakeBoxWithSlipoverLid()`](#module-makeboxwithslipoverlid)
     - [`SlipoverBoxLid()`](#module-slipoverboxlid)
-    - [`SlipoverLidWithLabelAndCustomShape()`](#module-slipoverlidwithlabelandcustomshape)
-    - [`SlipoverLidWithLabel()`](#module-slipoverlidwithlabel)
+    - [`SlipoverBoxLidWithLabelAndCustomShape()`](#module-slipoverboxlidwithlabelandcustomshape)
+    - [`SlipoverBoxLidWithLabel()`](#module-slipoverboxlidwithlabel)
 
 
 ## Section: SlipBox
@@ -102,11 +102,11 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 
 ---
 
-### Module: SlipoverLidWithLabelAndCustomShape()
+### Module: SlipoverBoxLidWithLabelAndCustomShape()
 
 **Topics:** [SlipoverBox](Topics#slipoverbox)
 
-**Usage:** SlipoverLidWithLabelAndCustomShape(100, 50, 20, text\\_str = "Frog");
+**Usage:** SlipoverBoxLidWithLabelAndCustomShape(100, 50, 20, text\\_str = "Frog");
 
 
 **Description:** 
@@ -148,23 +148,23 @@ child as the shape for repeating on the lid.
 
 **Example 1:** 
 
-<img align="left" alt="SlipoverLidWithLabelAndCustomShape() Example 1" src="images/slipover_box/slipoverlidwithlabelandcustomshape.png" width="320" height="240">
+<img align="left" alt="SlipoverBoxLidWithLabelAndCustomShape() Example 1" src="images/slipover_box/slipoverboxlidwithlabelandcustomshape.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlipoverLidWithLabelAndCustomShape(100, 50, 20, text_str = "Frog") {
+    SlipoverBoxLidWithLabelAndCustomShape(100, 50, 20, text_str = "Frog") {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
     }
 
 ---
 
-### Module: SlipoverLidWithLabel()
+### Module: SlipoverBoxLidWithLabel()
 
 **Topics:** [SlipoverBox](Topics#slipoverbox)
 
-**Usage:** SlipoverLidWithLabel(20, 100, 10, text\\_str = "Marmoset", shape\\_type = SHAPE\\_TYPE\\_CIRCLE, layout\\_width = 10, shape\\_width = 14)
+**Usage:** SlipoverBoxLidWithLabel(20, 100, 10, text\\_str = "Marmoset", shape\\_type = SHAPE\\_TYPE\\_CIRCLE, layout\\_width = 10, shape\\_width = 14)
 
 
 **Arguments:** 
@@ -198,12 +198,12 @@ child as the shape for repeating on the lid.
 
 **Example 1:** 
 
-<img align="left" alt="SlipoverLidWithLabel() Example 1" src="images/slipover_box/slipoverlidwithlabel.png" width="320" height="240">
+<img align="left" alt="SlipoverBoxLidWithLabel() Example 1" src="images/slipover_box/slipoverboxlidwithlabel.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlipoverLidWithLabel(20, 100, 10, text_str = "Marmoset",
+    SlipoverBoxLidWithLabel(20, 100, 10, text_str = "Marmoset",
        shape_type = SHAPE_TYPE_CIRCLE, layout_width = 10, shape_width = 14);
 
 ---

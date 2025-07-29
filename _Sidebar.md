@@ -11,9 +11,11 @@
 **Boxes:** 
 
 - [cap\_box.scad](cap_box.scad)
+- [cap\_box\_polygon.scad](cap_box_polygon.scad)
 - [hinge\_box.scad](hinge_box.scad)
 - [inset\_box.scad](inset_box.scad)
 - [magnetic\_box.scad](magnetic_box.scad)
+- [no\_lid.scad](no_lid.scad)
 - [sliding\_box.scad](sliding_box.scad)
 - [sliding\_catch\_box.scad](sliding_catch_box.scad)
 - [slipover\_box.scad](slipover_box.scad)
@@ -24,16 +26,18 @@
 - [components.scad](components.scad)
 - [labels.scad](labels.scad)
 - [lids\_base.scad](lids_base.scad)
+- [lids\_base.scad](lids_base.scad)
+
+**Dividers:** 
+
+- [dividers.scad](dividers.scad)
+- [dividers.scad](dividers.scad)
 
 **Shapes:** 
 
 - [flags.scad](flags.scad)
 - [shapes.scad](shapes.scad)
 - [shapes3d.scad](shapes3d.scad)
-
-**Dividers:** 
-
-- [dividers.scad](dividers.scad)
 
 **Slicing:** 
 
@@ -42,6 +46,6 @@
 **Miscellaneous:** 
 
 - [boardgame\_toolkit.scad](boardgame_toolkit.scad)
-- [tesselations.scad](tesselations.scad)
 - [pentagon\_tilings.scad](pentagon_tilings.scad)
+- [tesselations.scad](tesselations.scad)
 

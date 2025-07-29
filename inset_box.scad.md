@@ -240,8 +240,8 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
 `height`             | height of the box (outside height)
-`wall_thickness`     | how thick the walls are (default 2)
-`lid_thickness`      | how hight the lid is (default 2)
+`wall_thickness`     | how thick the walls are (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`lid_thickness`      | how hight the lid is (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `tab_height`         | how heigh to make the tabs (default 6)
 `inset`              | how far to inset the lid (default 1)
 `make_tab_width`     | make the tabs on the width (default false)
@@ -250,7 +250,7 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `tab_length`         | how long the tab is (default 10)
 `stackable`          | should we pull a piece out the bottom of the box to let this stack (default false)
 `size_spacing`       | wiggle room to use when generatiung box (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`floor_thickness`    | thickness of the floor (default 2)
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
@@ -457,8 +457,8 @@ deal with the box sizes.
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
 `height`             | height of the box (outside height)
-`wall_thickness`     | how thick the walls are (default 2)
-`lid_thickness`      | how hight the lid is (default 2)
+`wall_thickness`     | how thick the walls are (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`lid_thickness`      | how hight the lid is (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `tab_height`         | how heigh to make the tabs (default 6)
 `inset`              | how far to inset the lid (default 1)
 `make_rabbit_width`  | makes tabes on thr width (default false)
@@ -471,7 +471,7 @@ deal with the box sizes.
 `rabbit_offset`      | how much of an offset on each side of the rabbit to attach to the lid (default 3)
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
 `size_spacing`       | wiggle room to use when generatiung box (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`floor_thickness`    | thickness of the floor (default 2)
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 
 **Example 1:** 
 

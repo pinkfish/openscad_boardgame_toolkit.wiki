@@ -29,6 +29,11 @@ An index of topics, with related functions, modules, and constants.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
+- [`CapBoxPathLid()`](cap_box_polygon.scad#module-capboxpathlid) Mod
+- [`CapBoxPathLidWithLabel()`](cap_box_polygon.scad#module-capboxpathlidwithlabel) Mod
+- [`CapBoxPathLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-capboxpathlidwithlabelandcustomshape) Mod
+- [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
+- [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
 
 ### CapLid
 
@@ -153,8 +158,8 @@ An index of topics, with related functions, modules, and constants.
 
 - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
-- [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
-- [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
+- [`SlipoverBoxLidWithLabel()`](slipover_box.scad#module-slipoverboxlidwithlabel) Mod
+- [`SlipoverBoxLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverboxlidwithlabelandcustomshape) Mod
 
 ### TabbedBox
 

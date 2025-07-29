@@ -221,7 +221,7 @@ or solid grid in the background to keep the label in place.
 
 **Usage:** 
 
-- MakeMainLiMakeFramedLidLabelLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
+- MakeFramedLidLabel(20, 80, 2, label="Australia", border = 2, offset = 4);
 
 **Description:** 
 
@@ -312,7 +312,7 @@ Makes a label with just the text and no frame.
 
     include <boardgame_toolkit.scad>
     MakeFramelessLidLabel(width = 40, length = 80, lid_thickness = 2, label = "Australia",
-       label_type = LABEL_TYPE_FRAMELESS);
+       label_type = LABEL_TYPE_FRAMELESS, font="Stencil Std:style=Bold");
 
 **Example 2:** 
 
@@ -322,7 +322,7 @@ Makes a label with just the text and no frame.
 
     include <boardgame_toolkit.scad>
     MakeFramelessLidLabel(width = 40, length = 80, lid_thickness = 2, label = "Australia",
-       label_colour = "blue", label_type = LABEL_TYPE_FRAMELESS_ANGLE);
+       label_colour = "blue", label_type = LABEL_TYPE_FRAMELESS_ANGLE, font="Stencil Std:style=Bold");
 
 ---
 

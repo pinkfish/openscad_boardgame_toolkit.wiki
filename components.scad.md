@@ -16,8 +16,11 @@ To use, add the following lines to the beginning of your file:
     - [`RoundedBoxOnLength()`](#module-roundedboxonlength)
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
+    - [`PolygonRadiusFromApothem()`](#function-polygonradiusfromapothem)
+    - [`PolygonRadiusFromApothem()`](#function-polygonradiusfromapothem)
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`CircleWithIndents()`](#module-circlewithindents)
+    - [`HoleToPosition()`](#function-holetoposition)
     - [`CuboidWithIndentsBottom()`](#module-cuboidwithindentsbottom)
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
@@ -133,6 +136,36 @@ Create a grid of rounded boxes, this is useful for inserting a number of contain
 
 ---
 
+### Function: PolygonRadiusFromApothem()
+
+**Description:** 
+
+Find the radius of the polygon from apothem.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`apothem`            | apothem of the shape
+`shape_edges`        | the number of edges on the shape
+
+---
+
+### Function: PolygonRadiusFromApothem()
+
+**Description:** 
+
+Find the apothem of the polygon from radius.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the shape
+`shape_edges`        | the number of edges on the shape
+
+---
+
 ### Module: RegularPolygon()
 
 **Topics:** [Recess](Topics#recess)
@@ -200,6 +233,21 @@ Makes a nice cylinder with finger holes bits at the spexific angles.
     CylinderWithIndents(15, 10, finger_holes = [30, 210]);
 
 <br clear="all" /><br/>
+
+---
+
+### Function: HoleToPosition()
+
+**Description:** 
+
+Where the whole should be based on the position number.  Used by the various
+indent methods below for putting holes in cuboids/things.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`pos`                | position to put the hole in
 
 ---
 

@@ -58,7 +58,7 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ><code>[MakeMainLidLabelStriped](labels.scad#module-makemainlidlabelstriped)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
 
-><code>MakeMainLi[MakeFramedLidLabel](labels.scad#module-makeframedlidlabel)Label(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+><code>[MakeFramedLidLabel](labels.scad#module-makeframedlidlabel)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
 
 ><code>[MakeFramelessLidLabel](labels.scad#module-makeframelesslidlabel)(20, 80, 2, "Australia");</code>  
 
@@ -68,11 +68,29 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 ### Section: Lid
 
 Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b)
-><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
+><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(path=square([100,50]), lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
 
 ><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5);</code>  
 
-><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(50, 20, 3, 5, 10);</code>  
+><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(square([50,20]), 3, 5, 10);</code>  
+
+><code>[SlidingLidFingernail](lids_base.scad#module-slidinglidfingernail)(radius = 10, lid\_thickness = 3);</code>  
+
+><code>[MakeLidTab](lids_base.scad#module-makelidtab)(5, 10, 2);</code>  
+
+><code>[MakeTabs](lids_base.scad#module-maketabs)(50, 100, wall\_thickness = 2, lid\_thickness = 2);</code>  
+
+
+## LibFile: lids\_base.scad
+
+### Section: Lid
+
+Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b)
+><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(path=square([100,50]), lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
+
+><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5);</code>  
+
+><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(square([50,20]), 3, 5, 10);</code>  
 
 ><code>[SlidingLidFingernail](lids_base.scad#module-slidinglidfingernail)(radius = 10, lid\_thickness = 3);</code>  
 

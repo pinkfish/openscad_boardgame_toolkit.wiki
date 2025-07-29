@@ -27,6 +27,9 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
+- [`CapBoxPathLid()`](cap_box_polygon.scad#module-capboxpathlid) Mod
+- [`CapBoxPathLidWithLabel()`](cap_box_polygon.scad#module-capboxpathlidwithlabel) Mod
+- [`CapBoxPathLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-capboxpathlidwithlabelandcustomshape) Mod
 - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
 - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
 - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -81,6 +84,7 @@ An index of Functions, Modules, and Constants by name.
 ## F
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
+- [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
 - [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
 - [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
@@ -95,6 +99,7 @@ An index of Functions, Modules, and Constants by name.
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
 - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
 - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
+- [`HoleToPosition()`](components.scad#function-holetoposition) Func
 
 ## I
 
@@ -138,6 +143,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
 - [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
 - [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
+- [`MakeBoxWithNoLid()`](no_lid.scad#module-makeboxwithnolid) Mod
 - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
@@ -150,6 +156,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
 - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
+- [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
@@ -165,6 +172,9 @@ An index of Functions, Modules, and Constants by name.
 ## P
 
 - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
+- [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
+- [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
+- [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
 - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
 
 ## R
@@ -233,8 +243,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
-- [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
-- [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
+- [`SlipoverBoxLidWithLabel()`](slipover_box.scad#module-slipoverboxlidwithlabel) Mod
+- [`SlipoverBoxLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverboxlidwithlabelandcustomshape) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod

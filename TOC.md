@@ -6,56 +6,64 @@
 
 - [cap\_box.scad](#2-cap_boxscad) ([docs](cap_box.scad))
 Cap box pieces for the cap boxes.
-- [hinge\_box.scad](#7-hinge_boxscad) ([docs](hinge_box.scad))
+- [cap\_box\_polygon.scad](#3-cap_box_polygonscad) ([docs](cap_box_polygon.scad))
+Cap box pieces for the cap boxes with polygon outline.
+- [hinge\_box.scad](#9-hinge_boxscad) ([docs](hinge_box.scad))
 Hinge box pieces for the hinge boxes.
-- [inset\_box.scad](#8-inset_boxscad) ([docs](inset_box.scad))
+- [inset\_box.scad](#10-inset_boxscad) ([docs](inset_box.scad))
 Various modules to generate board game inserts.
-- [magnetic\_box.scad](#11-magnetic_boxscad) ([docs](magnetic_box.scad))
+- [magnetic\_box.scad](#14-magnetic_boxscad) ([docs](magnetic_box.scad))
 Magnetic box pieces for the magnetic boxes.
-- [sliding\_box.scad](#15-sliding_boxscad) ([docs](sliding_box.scad))
+- [no\_lid.scad](#15-no_lidscad) ([docs](no_lid.scad))
+Boxes with no lids.
+- [sliding\_box.scad](#20-sliding_boxscad) ([docs](sliding_box.scad))
 Sliding box pieces for the sliding boxes.
-- [sliding\_catch\_box.scad](#16-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
+- [sliding\_catch\_box.scad](#21-sliding_catch_boxscad) ([docs](sliding_catch_box.scad))
 Sliding catch box pieces for the sliding catch boxes.
-- [slipover\_box.scad](#17-slipover_boxscad) ([docs](slipover_box.scad))
+- [slipover\_box.scad](#22-slipover_boxscad) ([docs](slipover_box.scad))
 Slipover box pieces for the slipover boxes.
 
 **Basics:** 
 
-- [base\_bgtk.scad](#3-base_bgtkscad) ([docs](base_bgtk.scad))
+- [base\_bgtk.scad](#4-base_bgtkscad) ([docs](base_bgtk.scad))
 Basic pieces of the board game insert system.
-- [components.scad](#4-componentsscad) ([docs](components.scad))
+- [components.scad](#5-componentsscad) ([docs](components.scad))
 Various modules to generate board game inserts.
-- [labels.scad](#9-labelsscad) ([docs](labels.scad))
+- [labels.scad](#11-labelsscad) ([docs](labels.scad))
 Shared label pieces.
-- [lids\_base.scad](#10-lids_basescad) ([docs](lids_base.scad))
+- [lids\_base.scad](#12-lids_basescad) ([docs](lids_base.scad))
 Shared lid pieces for making lids.
-
-**Shapes:** 
-
-- [flags.scad](#5-flagsscad) ([docs](flags.scad))
-Flags for a selection of countries.
-- [shapes.scad](#12-shapesscad) ([docs](shapes.scad))
-Shapes for all sorts of things.
-- [shapes3d.scad](#13-shapes3dscad) ([docs](shapes3d.scad))
-3d Shapes for all sorts of things.
+- [lids\_base.scad](#13-lids_basescad) ([docs](lids_base.scad))
+Shared lid pieces for making lids.
 
 **Dividers:** 
 
 - [dividers.scad](#6-dividersscad) ([docs](dividers.scad))
 Divider pieces for the dividers.
+- [dividers.scad](#8-dividersscad) ([docs](dividers.scad))
+Divider pieces for the dividers.
+
+**Shapes:** 
+
+- [flags.scad](#7-flagsscad) ([docs](flags.scad))
+Flags for a selection of countries.
+- [shapes.scad](#17-shapesscad) ([docs](shapes.scad))
+Shapes for all sorts of things.
+- [shapes3d.scad](#18-shapes3dscad) ([docs](shapes3d.scad))
+3d Shapes for all sorts of things.
 
 **Slicing:** 
 
-- [slicing.scad](#14-slicingscad) ([docs](slicing.scad))
+- [slicing.scad](#19-slicingscad) ([docs](slicing.scad))
 Pieces for slicing a model into sections to print on smaller print areas.
 
 **Miscellaneous:** 
 
 - [boardgame\_toolkit.scad](#1-boardgame_toolkitscad) ([docs](boardgame_toolkit.scad))
 Various modules to generate board game inserts.
-- [tesselations.scad](#18-tesselationsscad) ([docs](tesselations.scad))
+- [pentagon\_tilings.scad](#16-pentagon_tilingsscad) ([docs](pentagon_tilings.scad))
 
-- [pentagon\_tilings.scad](#19-pentagon_tilingsscad) ([docs](pentagon_tilings.scad))
+- [tesselations.scad](#23-tesselationsscad) ([docs](tesselations.scad))
 
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
@@ -76,7 +84,18 @@ Cap box pieces for the cap boxes.
     - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
     
 
-## 3. [base\_bgtk.scad](base_bgtk.scad)
+## 3. [cap\_box\_polygon.scad](cap_box_polygon.scad)
+
+Cap box pieces for the cap boxes with polygon outline.  
+    - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
+    - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
+    - [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
+    - [`CapBoxPathLid()`](cap_box_polygon.scad#module-capboxpathlid) Mod
+    - [`CapBoxPathLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-capboxpathlidwithlabelandcustomshape) Mod
+    - [`CapBoxPathLidWithLabel()`](cap_box_polygon.scad#module-capboxpathlidwithlabel) Mod
+    
+
+## 4. [base\_bgtk.scad](base_bgtk.scad)
 
 Basic pieces of the board game insert system.  
     - [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) Const
@@ -135,15 +154,18 @@ Basic pieces of the board game insert system.
     - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
     
 
-## 4. [components.scad](components.scad)
+## 5. [components.scad](components.scad)
 
 Various modules to generate board game inserts.  
 - [Components](components.scad#section-components)  
     - [`RoundedBoxOnLength()`](components.scad#module-roundedboxonlength) Mod
     - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
     - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
+    - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
+    - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
     - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
     - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
+    - [`HoleToPosition()`](components.scad#function-holetoposition) Func
     - [`CuboidWithIndentsBottom()`](components.scad#module-cuboidwithindentsbottom) Mod
     - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
     - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
@@ -154,7 +176,16 @@ Various modules to generate board game inserts.
     - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
     
 
-## 5. [flags.scad](flags.scad)
+## 6. [dividers.scad](dividers.scad)
+
+Divider pieces for the dividers.  
+- [Dividers](dividers.scad#section-dividers)  
+    - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
+    - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
+    - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
+    
+
+## 7. [flags.scad](flags.scad)
 
 Flags for a selection of countries.  
 - [Flags](flags.scad#section-flags)  
@@ -168,7 +199,7 @@ Flags for a selection of countries.
     - [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
     
 
-## 6. [dividers.scad](dividers.scad)
+## 8. [dividers.scad](dividers.scad)
 
 Divider pieces for the dividers.  
 - [Dividers](dividers.scad#section-dividers)  
@@ -177,7 +208,7 @@ Divider pieces for the dividers.
     - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
     
 
-## 7. [hinge\_box.scad](hinge_box.scad)
+## 9. [hinge\_box.scad](hinge_box.scad)
 
 Hinge box pieces for the hinge boxes.  
 - [Hinges](hinge_box.scad#section-hinges)  
@@ -189,7 +220,7 @@ Hinge box pieces for the hinge boxes.
     - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
     
 
-## 8. [inset\_box.scad](inset_box.scad)
+## 10. [inset\_box.scad](inset_box.scad)
 
 Various modules to generate board game inserts.  
 - [TabbedBox](inset_box.scad#section-tabbedbox)  
@@ -204,7 +235,7 @@ Various modules to generate board game inserts.
     - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
     
 
-## 9. [labels.scad](labels.scad)
+## 11. [labels.scad](labels.scad)
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
@@ -216,7 +247,7 @@ Shared label pieces.
     - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
     
 
-## 10. [lids\_base.scad](lids_base.scad)
+## 12. [lids\_base.scad](lids_base.scad)
 
 Shared lid pieces for making lids.  
 - [Lid](lids_base.scad#section-lid)  
@@ -245,7 +276,36 @@ Shared lid pieces for making lids.
     - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
     
 
-## 11. [magnetic\_box.scad](magnetic_box.scad)
+## 13. [lids\_base.scad](lids_base.scad)
+
+Shared lid pieces for making lids.  
+- [Lid](lids_base.scad#section-lid)  
+    - [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) Const
+    - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
+    - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
+    - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const
+    - [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
+    - [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) Const
+    - [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) Const
+    - [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) Const
+    - [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) Const
+    - [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) Const
+    - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
+    - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
+    - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
+    - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
+    - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
+    - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
+    - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
+    - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
+    - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
+    - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
+    - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
+    - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
+    - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
+    
+
+## 14. [magnetic\_box.scad](magnetic_box.scad)
 
 Magnetic box pieces for the magnetic boxes.  
 - [MagneticLid](magnetic_box.scad#section-magneticlid)  
@@ -256,7 +316,18 @@ Magnetic box pieces for the magnetic boxes.
     - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
     
 
-## 12. [shapes.scad](shapes.scad)
+## 15. [no\_lid.scad](no_lid.scad)
+
+Boxes with no lids.  
+    - [`MakeBoxWithNoLid()`](no_lid.scad#module-makeboxwithnolid) Mod
+    
+
+## 16. [pentagon\_tilings.scad](pentagon_tilings.scad)
+
+    - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
+    
+
+## 17. [shapes.scad](shapes.scad)
 
 Shapes for all sorts of things.  
 - [Shapes](shapes.scad#section-shapes)  
@@ -308,7 +379,7 @@ Shapes for all sorts of things.
     - [`TesselationLeafOutlineThree()`](shapes.scad#module-tesselationleafoutlinethree) Mod
     
 
-## 13. [shapes3d.scad](shapes3d.scad)
+## 18. [shapes3d.scad](shapes3d.scad)
 
 3d Shapes for all sorts of things.  
 - [Shapes3d](shapes3d.scad#section-shapes3d)  
@@ -319,7 +390,7 @@ Shapes for all sorts of things.
     - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
     
 
-## 14. [slicing.scad](slicing.scad)
+## 19. [slicing.scad](slicing.scad)
 
 Pieces for slicing a model into sections to print on smaller print areas.  
 - [Slicing](slicing.scad#section-slicing)  
@@ -327,7 +398,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
     - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
     
 
-## 15. [sliding\_box.scad](sliding_box.scad)
+## 20. [sliding\_box.scad](sliding_box.scad)
 
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
@@ -337,7 +408,7 @@ Sliding box pieces for the sliding boxes.
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 
-## 16. [sliding\_catch\_box.scad](sliding_catch_box.scad)
+## 21. [sliding\_catch\_box.scad](sliding_catch_box.scad)
 
 Sliding catch box pieces for the sliding catch boxes.  
 - [SlidingCatch](sliding_catch_box.scad#section-slidingcatch)  
@@ -347,17 +418,17 @@ Sliding catch box pieces for the sliding catch boxes.
     - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
     
 
-## 17. [slipover\_box.scad](slipover_box.scad)
+## 22. [slipover\_box.scad](slipover_box.scad)
 
 Slipover box pieces for the slipover boxes.  
 - [SlipBox](slipover_box.scad#section-slipbox)  
     - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
     - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
-    - [`SlipoverLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverlidwithlabelandcustomshape) Mod
-    - [`SlipoverLidWithLabel()`](slipover_box.scad#module-slipoverlidwithlabel) Mod
+    - [`SlipoverBoxLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverboxlidwithlabelandcustomshape) Mod
+    - [`SlipoverBoxLidWithLabel()`](slipover_box.scad#module-slipoverboxlidwithlabel) Mod
     
 
-## 18. [tesselations.scad](tesselations.scad)
+## 23. [tesselations.scad](tesselations.scad)
 
     - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
     - [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
@@ -367,10 +438,5 @@ Slipover box pieces for the slipover boxes.
     - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
     - [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
     - [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
-    
-
-## 19. [pentagon\_tilings.scad](pentagon_tilings.scad)
-
-    - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
     
 

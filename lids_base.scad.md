@@ -176,7 +176,7 @@ The number of edges on the dense shape.
 
 **Usage:** 
 
-- LidMeshDense(width = 70, length = 50, lid_thickness = 3, boundary = 10, radius = 5, shape_edges = 6);
+- LidMeshDense(path=square([100,50]), lid_thickness = 3, boundary = 10, radius = 5, shape_edges = 6);
 
 **Description:** 
 
@@ -201,7 +201,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 6) {
+    LidMeshDense(path=square([100,50]), lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 6) {
        ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX,  shape_width = $layout_width);
     }
 
@@ -212,7 +212,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshDense(width = 100, length = 50, lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 3) {
+    LidMeshDense(path=square([100,50]), lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 3) {
        ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE,  shape_width = $layout_width);
     }
 
@@ -258,7 +258,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 
 **Usage:** 
 
-- LidMeshRepeating(50, 20, 3, 5, 10);
+- LidMeshRepeating(square([50,20]), 3, 5, 10);
 
 **Description:** 
 
@@ -285,7 +285,7 @@ Sets $layout_width as the layout width
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, layout_width = 10)
+    LidMeshRepeating(path=square([50,50]), lid_thickness = 3, boundary = 5, layout_width = 10)
        difference() {
          circle(r = 7);
          circle(r = 6);
@@ -298,7 +298,7 @@ Sets $layout_width as the layout width
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    LidMeshRepeating(width = 50, length = 50, lid_thickness = 3, boundary = 5, layout_width = 10, inner_control = 2)
+    LidMeshRepeating(path=square([50,50]), lid_thickness = 3, boundary = 5, layout_width = 10, inner_control = 2)
        Voronoi(width = 50, length = 50, thickness = 2, cellsize = 10);
 
 ---

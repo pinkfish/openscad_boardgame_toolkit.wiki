@@ -9,14 +9,24 @@ and using normal difference/union/intersection operations on them.
 
 This also uses code from https://www.thingiverse.com/thing:1008750/files for generating tesselations of pentagons.
 
+## Requirements
+
+* [OpenSCAD dev version](https://openscad.org/downloads.html)
+*     Used for fontmetrics()
+*     fill()
+* fontmetrics() enabled
+* [BSOL2](https://github.com/BelfrySCAD/BOSL2/wiki)
+
 ## API
 
 ### Boxes
 
 * [cap_box.scad](cap_box.scad)
+* [cap_box_polygon.scad](cap_box_polygon.scad)
 * [hinge_box.scad](hinge_box.scad)
 * [inset_box.scad](inset_box.scad)
 * [magnetic_box.scad](magnetic_box.scad)
+* [no_lid.scad](no_list.scad)
 * [sliding_box.scad](sliding_box.scad)
 * [sliding_catch_box.scad](sliding_catch_box.scad)
 * [slipover_box.scad](slipover_box.scad)
@@ -33,11 +43,19 @@ This also uses code from https://www.thingiverse.com/thing:1008750/files for gen
 * [lids_base.scad](lids_base.scad)
 * [slicing.scad](slicing.scad) - divides a model up into sections and applies a join for it.
 
+
 ### Shapes
 
+* [flags.scad](flags.scad)
 * [shapes.scad](shapes.scad)
 * [shapes3d.scad](shapes3d.scad)
-* [flags.scad](flags.scad)
+* [pentagon_tilings.scad](pentagon_tilings.scad)
+* [tesselations.scad](tesselations.scad)
+
+## Lids/labels
+
+* [labels.scad](labels.scad)
+* [lids_base.cad](lids_base.scad)
 
 ## Tutorials
 
