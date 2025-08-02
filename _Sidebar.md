@@ -19,6 +19,7 @@
 - [sliding\_box.scad](sliding_box.scad)
 - [sliding\_catch\_box.scad](sliding_catch_box.scad)
 - [slipover\_box.scad](slipover_box.scad)
+- [slipover\_path\_box.scad](slipover_path_box.scad)
 
 **Basics:** 
 

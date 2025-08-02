@@ -12,9 +12,9 @@ To use, add the following lines to the beginning of your file:
 - [`FingerHoleSegmentCutout()`](#module-fingerholesegmentcutout)
 - [`PolygonBoxLidCatch()`](#module-polygonboxlidcatch)
 - [`MakePathBoxWithCapLid()`](#module-makepathboxwithcaplid)
-- [`CapBoxPathLid()`](#module-capboxpathlid)
-- [`CapBoxPathLidWithLabelAndCustomShape()`](#module-capboxpathlidwithlabelandcustomshape)
-- [`CapBoxPathLidWithLabel()`](#module-capboxpathlidwithlabel)
+- [`CapPathBoxLid()`](#module-cappathboxlid)
+- [`CapPathBoxLidWithLabelAndCustomShape()`](#module-cappathboxlidwithlabelandcustomshape)
+- [`CapPathBoxLidWithLabel()`](#module-cappathboxlidwithlabel)
 
 
 ### Module: FingerHoleSegmentCutout()
@@ -56,7 +56,7 @@ finger holes on the side of the capbox at the correct direction and length.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `path`               | the path to generate for (this should be one line segment)
-`radius`             | the radius of the rounding on the fingerhole
+`offset`             | the offset of the rounding on the fingerhole
 `wall_thickness`     | the thickness of the walls
 `delta`              | how much to offset the segment by
 
@@ -67,7 +67,7 @@ finger holes on the side of the capbox at the correct direction and length.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    PolygonBoxLidCatch(path=[[0,0], [50,50]], radius=5, wall_thickness = 2, delta=0);
+    PolygonBoxLidCatch(path=[[0,0], [50,50]], offset=5, wall_thickness = 2, delta=0);
 
 **Example 2:** 
 
@@ -76,7 +76,7 @@ finger holes on the side of the capbox at the correct direction and length.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    PolygonBoxLidCatch(path=[[0,0], [50,50]], radius=5, wall_thickness = 2, delta=2);
+    PolygonBoxLidCatch(path=[[0,0], [50,50]], offset=5, wall_thickness = 2, delta=2);
 
 ---
 
@@ -143,11 +143,11 @@ deal with the box sizes.
 
 ---
 
-### Module: CapBoxPathLid()
+### Module: CapPathBoxLid()
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxPathLid(path=[[0,0], [0,100], [100,100]], 20);
+**Usage:** CapPathBoxLid(path=[[0,0], [0,100], [100,100]], 20);
 
 
 **Description:** 
@@ -173,38 +173,38 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Example 1:** 
 
-<img align="left" alt="CapBoxPathLid() Example 1" src="images/cap_box_polygon/capboxpathlid.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLid() Example 1" src="images/cap_box_polygon/cappathboxlid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLid(path=[[0,0], [0,100], [100,100]], 30);
+    CapPathBoxLid(path=[[0,0], [0,100], [100,100]], 30);
 
 <br clear="all" /><br/>
 
 **Example 2:** 
 
-<img align="left" alt="CapBoxPathLid() Example 2" src="images/cap_box_polygon/capboxpathlid_2.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLid() Example 2" src="images/cap_box_polygon/cappathboxlid_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLid(path=[[0,0], [0,100], [100,100]], 10);
+    CapPathBoxLid(path=[[0,0], [0,100], [100,100]], 10);
 
 <br clear="all" /><br/>
 
 **Example 3:** 
 
-<img align="left" alt="CapBoxPathLid() Example 3" src="images/cap_box_polygon/capboxpathlid_3.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLid() Example 3" src="images/cap_box_polygon/cappathboxlid_3.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLid(path=[[0,0], [0,100], [100,100]], 10, cap_height = 3);
+    CapPathBoxLid(path=[[0,0], [0,100], [100,100]], 10, cap_height = 3);
 
 ---
 
-### Module: CapBoxPathLidWithLabelAndCustomShape()
+### Module: CapPathBoxLidWithLabelAndCustomShape()
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxPathLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",  text\\_length=50, label\\_width\\_offset=20, label\\_length\\_offset=-20);
+**Usage:** CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",  text\\_length=50, label\\_width\\_offset=20, label\\_length\\_offset=-20);
 
 
 **Description:** 
@@ -232,6 +232,8 @@ child as the shape for repeating on the lid.
 `label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
 `label_border`       | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)
+`label_width_offset` | the width to move the label by (default 0})
+`label_length_offset` | the length to move the label by (default 0)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
@@ -247,12 +249,12 @@ child as the shape for repeating on the lid.
 
 **Example 1:** 
 
-<img align="left" alt="CapBoxPathLidWithLabelAndCustomShape() Example 1" src="images/cap_box_polygon/capboxpathlidwithlabelandcustomshape.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLidWithLabelAndCustomShape() Example 1" src="images/cap_box_polygon/cappathboxlidwithlabelandcustomshape.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
+    CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
         text_length=50, label_width_offset=20,
         label_length_offset=-20) {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
@@ -261,11 +263,11 @@ child as the shape for repeating on the lid.
 
 ---
 
-### Module: CapBoxPathLidWithLabel()
+### Module: CapPathBoxLidWithLabel()
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxPathLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog", text\\_length=50,  label\\_width\\_offset=20,  label\\_length\\_offset=-20);
+**Usage:** CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog", text\\_length=50,  label\\_width\\_offset=20,  label\\_length\\_offset=-20);
 
 
 **Description:** 
@@ -283,6 +285,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
 `label_radius`       | radius of the label corners (default text_width/4)
 `label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
+`label_width_offset` | the width to move the label by (default 0})
+`label_length_offset` | the length to move the label by (default 0)
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
@@ -304,35 +308,35 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Example 1:** 
 
-<img align="left" alt="CapBoxPathLidWithLabel() Example 1" src="images/cap_box_polygon/capboxpathlidwithlabel.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLidWithLabel() Example 1" src="images/cap_box_polygon/cappathboxlidwithlabel.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", text_length=50,  label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", text_length=50,  label_width_offset=20,  label_length_offset=-20);
 
 **Example 2:** 
 
-<img align="left" alt="CapBoxPathLidWithLabel() Example 2" src="images/cap_box_polygon/capboxpathlidwithlabel_2.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLidWithLabel() Example 2" src="images/cap_box_polygon/cappathboxlidwithlabel_2.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",  text_length=50, label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",  text_length=50, label_width_offset=20,  label_length_offset=-20);
 
 **Example 3:** 
 
-<img align="left" alt="CapBoxPathLidWithLabel() Example 3" src="images/cap_box_polygon/capboxpathlidwithlabel_3.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLidWithLabel() Example 3" src="images/cap_box_polygon/cappathboxlidwithlabel_3.png" width="320" height="240">
 
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxPathLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", material_colour =
+    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", material_colour =
     "lightblue", label_colour = "black", text_length=50, label_width_offset=20,  label_length_offset=-20);
 
 **Example 4:** 
 
-<img align="left" alt="CapBoxPathLidWithLabel() Example 4" src="images/cap_box_polygon/capboxpathlidwithlabel_4.png" width="320" height="240">
+<img align="left" alt="CapPathBoxLidWithLabel() Example 4" src="images/cap_box_polygon/cappathboxlidwithlabel_4.png" width="320" height="240">
 
 <br clear="all" />
 
@@ -341,7 +345,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
     default_lid_shape_thickness = 1;
     default_lid_shape_width = 13;
     default_lid_layout_width = 10;
-    CapBoxPathLidWithLabel(path=[[0,0], [0,120], [70,120]], height=30, text_str = "Cards", text_length=50,  label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,120], [70,120]], height=30, text_str = "Cards", text_length=50,  label_width_offset=20,  label_length_offset=-20);
 
 ---
 

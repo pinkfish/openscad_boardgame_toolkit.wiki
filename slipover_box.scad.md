@@ -144,7 +144,6 @@ child as the shape for repeating on the lid.
 `finger_hole_width`  | finger hole on the width side (default true)
 `lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
 `[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
-`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 

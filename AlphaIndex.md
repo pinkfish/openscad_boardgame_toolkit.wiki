@@ -27,9 +27,10 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
-- [`CapBoxPathLid()`](cap_box_polygon.scad#module-capboxpathlid) Mod
-- [`CapBoxPathLidWithLabel()`](cap_box_polygon.scad#module-capboxpathlidwithlabel) Mod
-- [`CapBoxPathLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-capboxpathlidwithlabelandcustomshape) Mod
+- [`CapPathBoxLid()`](cap_box_polygon.scad#module-cappathboxlid) Mod
+- [`CapPathBoxLidWithLabel()`](cap_box_polygon.scad#module-cappathboxlidwithlabel) Mod
+- [`CapPathBoxLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-cappathboxlidwithlabelandcustomshape) Mod
+- [`CATCH_ALL`](base_bgtk.scad#constant-catch_all) Const
 - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
 - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
 - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -85,6 +86,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
+- [`FingerHoleWallSegmentCutout()`](slipover_path_box.scad#module-fingerholewallsegmentcutout) Mod
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
 - [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
 - [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
@@ -157,6 +159,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
 - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
 - [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
+- [`MakePathBoxWithSlipoverLid()`](slipover_path_box.scad#module-makepathboxwithslipoverlid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
@@ -245,6 +248,9 @@ An index of Functions, Modules, and Constants by name.
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
 - [`SlipoverBoxLidWithLabel()`](slipover_box.scad#module-slipoverboxlidwithlabel) Mod
 - [`SlipoverBoxLidWithLabelAndCustomShape()`](slipover_box.scad#module-slipoverboxlidwithlabelandcustomshape) Mod
+- [`SlipoverPathBoxLid()`](slipover_path_box.scad#module-slipoverpathboxlid) Mod
+- [`SlipoverPathBoxLidWithLabel()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabel) Mod
+- [`SlipoverPathBoxLidWithLabelAndCustomShape()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabelandcustomshape) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod

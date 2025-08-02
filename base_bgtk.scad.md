@@ -55,6 +55,7 @@ To use, add the following lines to the beginning of your file:
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
+- [`CATCH_ALL`](#constant-catch_all)
 - [`LABEL_TYPE_FRAMED`](#constant-label_type_framed)
 - [`LABEL_TYPE_FRAMED_SOLID`](#constant-label_type_framed_solid)
 - [`LABEL_TYPE_FRAMED_SHORT`](#constant-label_type_framed_short)
@@ -409,6 +410,14 @@ Catch on the length side
 **Description:** 
 
 Catch on the width side.
+
+---
+
+### Constant: CATCH\_ALL
+
+**Description:** 
+
+Catch on the all sides.
 
 ---
 

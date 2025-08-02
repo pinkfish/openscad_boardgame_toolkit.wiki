@@ -22,6 +22,8 @@ Sliding box pieces for the sliding boxes.
 Sliding catch box pieces for the sliding catch boxes.
 - [slipover\_box.scad](#22-slipover_boxscad) ([docs](slipover_box.scad))
 Slipover box pieces for the slipover boxes.
+- [slipover\_path\_box.scad](#23-slipover_path_boxscad) ([docs](slipover_path_box.scad))
+Slipover box pieces for the slipover boxes with polygon outline.
 
 **Basics:** 
 
@@ -63,7 +65,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
 Various modules to generate board game inserts.
 - [pentagon\_tilings.scad](#16-pentagon_tilingsscad) ([docs](pentagon_tilings.scad))
 
-- [tesselations.scad](#23-tesselationsscad) ([docs](tesselations.scad))
+- [tesselations.scad](#24-tesselationsscad) ([docs](tesselations.scad))
 
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
@@ -90,9 +92,9 @@ Cap box pieces for the cap boxes with polygon outline.
     - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
     - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
     - [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
-    - [`CapBoxPathLid()`](cap_box_polygon.scad#module-capboxpathlid) Mod
-    - [`CapBoxPathLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-capboxpathlidwithlabelandcustomshape) Mod
-    - [`CapBoxPathLidWithLabel()`](cap_box_polygon.scad#module-capboxpathlidwithlabel) Mod
+    - [`CapPathBoxLid()`](cap_box_polygon.scad#module-cappathboxlid) Mod
+    - [`CapPathBoxLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-cappathboxlidwithlabelandcustomshape) Mod
+    - [`CapPathBoxLidWithLabel()`](cap_box_polygon.scad#module-cappathboxlidwithlabel) Mod
     
 
 ## 4. [base\_bgtk.scad](base_bgtk.scad)
@@ -141,6 +143,7 @@ Basic pieces of the board game insert system.
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
+    - [`CATCH_ALL`](base_bgtk.scad#constant-catch_all) Const
     - [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) Const
     - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
     - [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
@@ -428,7 +431,17 @@ Slipover box pieces for the slipover boxes.
     - [`SlipoverBoxLidWithLabel()`](slipover_box.scad#module-slipoverboxlidwithlabel) Mod
     
 
-## 23. [tesselations.scad](tesselations.scad)
+## 23. [slipover\_path\_box.scad](slipover_path_box.scad)
+
+Slipover box pieces for the slipover boxes with polygon outline.  
+    - [`FingerHoleWallSegmentCutout()`](slipover_path_box.scad#module-fingerholewallsegmentcutout) Mod
+    - [`MakePathBoxWithSlipoverLid()`](slipover_path_box.scad#module-makepathboxwithslipoverlid) Mod
+    - [`SlipoverPathBoxLid()`](slipover_path_box.scad#module-slipoverpathboxlid) Mod
+    - [`SlipoverPathBoxLidWithLabelAndCustomShape()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabelandcustomshape) Mod
+    - [`SlipoverPathBoxLidWithLabel()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabel) Mod
+    
+
+## 24. [tesselations.scad](tesselations.scad)
 
     - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
     - [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
