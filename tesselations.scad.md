@@ -2,6 +2,10 @@
 
 This file has all the modules needed to make a variety of tesselations.
 
+To use, add the following lines to the beginning of your file:
+
+    include <boardgame_toolkit.scad>
+
 ## File Contents
 
 - [`EscherLizardSingle()`](#module-escherlizardsingle)
@@ -12,6 +16,8 @@ This file has all the modules needed to make a variety of tesselations.
 - [`VoronoiPoints()`](#function-voronoipoints)
 - [`NormalizeVector()`](#function-normalizevector)
 - [`Vornonoi()`](#module-vornonoi)
+- [`HexagonalTesselation()`](#module-hexagonaltesselation)
+- [`EscherLizardHexTesselation()`](#module-escherlizardhextesselation)
 
 
 ### Module: EscherLizardSingle()
@@ -25,6 +31,15 @@ Creates a single escher lizard.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | the size of the lizard
+
+**Example 1:** 
+
+<img align="left" alt="EscherLizardSingle() Example 1" src="images/tesselations/escherlizardsingle.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardSingle(size=20);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -43,6 +58,15 @@ rotated.
 `size`               | size the lizard
 `thickness`          | thickness of the walls/edges
 
+**Example 1:** 
+
+<img align="left" alt="EscherLizardTrangle() Example 1" src="images/tesselations/escherlizardtrangle.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardTriangle(size=20, thickness=1);
+
+<br clear="all" /><br/>
+
 ---
 
 ### Module: EscherLizardSingleOutline()
@@ -56,6 +80,15 @@ Creates a single escher lizard with an outline.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | the size of the lizard
+
+**Example 1:** 
+
+<img align="left" alt="EscherLizardSingleOutline() Example 1" src="images/tesselations/escherlizardsingleoutline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardSingleOutline(size=20, thickness=1);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -75,6 +108,15 @@ x and a y location.
 `size`               | the size of the lizard
 `thickness`          | the thickness of the lines
 
+**Example 1:** 
+
+<img align="left" alt="EscherLizardRepeatAtLocation() Example 1" src="images/tesselations/escherlizardrepeatatlocation.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardRepeatAtLocation(x=0, y=0, size=20, thickness=1);
+
+<br clear="all" /><br/>
+
 ---
 
 ### Module: EscherLizardRepeat()
@@ -88,6 +130,15 @@ Creates an escher lizard blob that can be repeated.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | the size of the lizard
+
+**Example 1:** 
+
+<img align="left" alt="EscherLizardRepeat() Example 1" src="images/tesselations/escherlizardrepeat.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardRepeat(rows=4, cols=4, size=20, thickness=1);
+
+<br clear="all" /><br/>
 
 ---
 
@@ -125,6 +176,71 @@ Creates a voronoi pattern to use on lids (and elsewhere).
 `cellsize`           | the size of the cells in the space
 `seed`               | the seed to use for the random number (degault [default\_voronoi\_seed](base_bgtk.scad#constant-default_voronoi_seed))
 `allowable`          | how much space to randomize within the cell
+
+**Example 1:** 
+
+<img align="left" alt="Vornonoi() Example 1" src="images/tesselations/vornonoi.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    Voronoi(width=100, length=100, thickness=1.5);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: HexagonalTesselation()
+
+**Description:** 
+
+Make a tessealation around a hex.  It will distort the sides using
+the input sets for each side.  Each goes from -0.5 - 0.5 in the x
+direction using the set of points to create the line.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`points`             | set of three lines to use as points on the hex.
+`radius`             | the radius of the hex.
+
+**Example 1:** 
+
+<img align="left" alt="HexagonalTesselation() Example 1" src="images/tesselations/hexagonaltesselation.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    HexagonalTesselation(
+      points=[
+        [[-0.5, 0], [0, 0.2], [0.5, 0]],
+        [[-0.5, 0], [0, -0.2], [0.5, 0]],
+        [[-0.5, 0], [0.3, 0.2], [0.5, 0]],
+      ]
+    );
+
+<br clear="all" /><br/>
+
+---
+
+### Module: EscherLizardHexTesselation()
+
+**Description:** 
+
+A hex tesselation of the esched lizard, this can be rotated and used
+to fill in hex spaces when doing tesselations.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | the radius of the hex to use
+
+**Example 1:** 
+
+<img align="left" alt="EscherLizardHexTesselation() Example 1" src="images/tesselations/escherlizardhextesselation.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardHexTesselation(radius=29);
+
+<br clear="all" /><br/>
 
 ---
 

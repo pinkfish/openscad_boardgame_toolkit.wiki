@@ -1336,7 +1336,7 @@ The castle used on the flag of portugal
 <img align="left" alt="PortugalCastle() Example 1" src="images/shapes/portugalcastle.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    PortugalCastle(0.2, 50)
+    PortugalCastle(0.2, 50);
 
 <br clear="all" /><br/>
 

@@ -17,7 +17,7 @@ To use, add the following lines to the beginning of your file:
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
     - [`PolygonRadiusFromApothem()`](#function-polygonradiusfromapothem)
-    - [`PolygonRadiusFromApothem()`](#function-polygonradiusfromapothem)
+    - [`PolygonApothemFromRadius()`](#function-polygonapothemfromradius)
     - [`RegularPolygon()`](#module-regularpolygon)
     - [`CircleWithIndents()`](#module-circlewithindents)
     - [`HoleToPosition()`](#function-holetoposition)
@@ -151,7 +151,7 @@ Find the radius of the polygon from apothem.
 
 ---
 
-### Function: PolygonRadiusFromApothem()
+### Function: PolygonApothemFromRadius()
 
 **Description:** 
 

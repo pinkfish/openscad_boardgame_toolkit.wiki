@@ -165,7 +165,7 @@ Various modules to generate board game inserts.
     - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
     - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod
     - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
-    - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
+    - [`PolygonApothemFromRadius()`](components.scad#function-polygonapothemfromradius) Func
     - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
     - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
     - [`HoleToPosition()`](components.scad#function-holetoposition) Func
@@ -451,5 +451,7 @@ Slipover box pieces for the slipover boxes with polygon outline.
     - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
     - [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
     - [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
+    - [`HexagonalTesselation()`](tesselations.scad#module-hexagonaltesselation) Mod
+    - [`EscherLizardHexTesselation()`](tesselations.scad#module-escherlizardhextesselation) Mod
     
 

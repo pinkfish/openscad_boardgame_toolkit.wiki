@@ -76,6 +76,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## E
 
+- [`EscherLizardHexTesselation()`](tesselations.scad#module-escherlizardhextesselation) Mod
 - [`EscherLizardRepeat()`](tesselations.scad#module-escherlizardrepeat) Mod
 - [`EscherLizardRepeatAtLocation()`](tesselations.scad#module-escherlizardrepeatatlocation) Mod
 - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
@@ -95,6 +96,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
 - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
+- [`HexagonalTesselation()`](tesselations.scad#module-hexagonaltesselation) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
 - [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
@@ -175,8 +177,8 @@ An index of Functions, Modules, and Constants by name.
 ## P
 
 - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
+- [`PolygonApothemFromRadius()`](components.scad#function-polygonapothemfromradius) Func
 - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
-- [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
 - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
 - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
 
