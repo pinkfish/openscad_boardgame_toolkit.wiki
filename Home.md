@@ -15,7 +15,7 @@ This also uses code from https://www.thingiverse.com/thing:1008750/files for gen
 *     Used for fontmetrics()
 *     fill()
 * fontmetrics() enabled
-* [BSOL2](https://github.com/BelfrySCAD/BOSL2/wiki)
+* [BOSL2](https://github.com/BelfrySCAD/BOSL2/wiki)
 
 ## API
 
