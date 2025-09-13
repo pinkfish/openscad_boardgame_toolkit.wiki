@@ -140,6 +140,11 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
     - [`SHAPE_TYPE_LEAF`](base_bgtk.scad#constant-shape_type_leaf) Const
     - [`SHAPE_TYPE_LEAF_VEINS`](base_bgtk.scad#constant-shape_type_leaf_veins) Const
+    - [`SHAPE_TYPE_DROP`](base_bgtk.scad#constant-shape_type_drop) Const
+    - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal) Const
+    - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
+    - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
+    - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](base_bgtk.scad#constant-shape_type_rhombi_tri_hexagonal) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -377,9 +382,6 @@ Shapes for all sorts of things.
     - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
-    - [`TesselationLeaf()`](shapes.scad#module-tesselationleaf) Mod
-    - [`TesselationLeafOutline()`](shapes.scad#module-tesselationleafoutline) Mod
-    - [`TesselationLeafOutlineThree()`](shapes.scad#module-tesselationleafoutlinethree) Mod
     
 
 ## 18. [shapes3d.scad](shapes3d.scad)
@@ -444,14 +446,27 @@ Slipover box pieces for the slipover boxes with polygon outline.
 ## 24. [tesselations.scad](tesselations.scad)
 
     - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
-    - [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
+    - [`EscherLizardTriangle()`](tesselations.scad#module-escherlizardtriangle) Mod
+    - [`HexagonalTesselationTriangle()`](tesselations.scad#module-hexagonaltesselationtriangle) Mod
     - [`EscherLizardSingleOutline()`](tesselations.scad#module-escherlizardsingleoutline) Mod
     - [`EscherLizardRepeatAtLocation()`](tesselations.scad#module-escherlizardrepeatatlocation) Mod
     - [`EscherLizardRepeat()`](tesselations.scad#module-escherlizardrepeat) Mod
+    - [`HexagonTesselationRepeatAtLocation()`](tesselations.scad#module-hexagontesselationrepeatatlocation) Mod
+    - [`HexagonTesselationRepeat()`](tesselations.scad#module-hexagontesselationrepeat) Mod
+    - [`TriangleTesselationRepeatAtLocation()`](tesselations.scad#module-triangletesselationrepeatatlocation) Mod
+    - [`TriangleTesselationRepeat()`](tesselations.scad#module-triangletesselationrepeat) Mod
     - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
     - [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
     - [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
     - [`HexagonalTesselation()`](tesselations.scad#module-hexagonaltesselation) Mod
+    - [`SquareTesselation()`](tesselations.scad#module-squaretesselation) Mod
     - [`EscherLizardHexTesselation()`](tesselations.scad#module-escherlizardhextesselation) Mod
+    - [`TesselationDrop()`](tesselations.scad#module-tesselationdrop) Mod
+    - [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
+    - [`TesselationLeafOutline()`](tesselations.scad#module-tesselationleafoutline) Mod
+    - [`TesselationLeafOutlineThree()`](tesselations.scad#module-tesselationleafoutlinethree) Mod
+    - [`DeltoidTrihexagonalTiling()`](tesselations.scad#module-deltoidtrihexagonaltiling) Mod
+    - [`HalfRegularHexagon()`](tesselations.scad#module-halfregularhexagon) Mod
+    - [`RhombiTriHexagonal()`](tesselations.scad#module-rhombitrihexagonal) Mod
     
 

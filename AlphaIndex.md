@@ -70,6 +70,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_voronoi_seed`](base_bgtk.scad#constant-default_voronoi_seed) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
+- [`DeltoidTrihexagonalTiling()`](tesselations.scad#module-deltoidtrihexagonaltiling) Mod
 - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
 - [`DifferenceWithOffset()`](base_bgtk.scad#module-differencewithoffset) Mod
 - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
@@ -81,7 +82,7 @@ An index of Functions, Modules, and Constants by name.
 - [`EscherLizardRepeatAtLocation()`](tesselations.scad#module-escherlizardrepeatatlocation) Mod
 - [`EscherLizardSingle()`](tesselations.scad#module-escherlizardsingle) Mod
 - [`EscherLizardSingleOutline()`](tesselations.scad#module-escherlizardsingleoutline) Mod
-- [`EscherLizardTrangle()`](tesselations.scad#module-escherlizardtrangle) Mod
+- [`EscherLizardTriangle()`](tesselations.scad#module-escherlizardtriangle) Mod
 
 ## F
 
@@ -95,8 +96,12 @@ An index of Functions, Modules, and Constants by name.
 ## H
 
 - [`HalfEye2d()`](shapes.scad#module-halfeye2d) Mod
+- [`HalfRegularHexagon()`](tesselations.scad#module-halfregularhexagon) Mod
 - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
 - [`HexagonalTesselation()`](tesselations.scad#module-hexagonaltesselation) Mod
+- [`HexagonalTesselationTriangle()`](tesselations.scad#module-hexagonaltesselationtriangle) Mod
+- [`HexagonTesselationRepeat()`](tesselations.scad#module-hexagontesselationrepeat) Mod
+- [`HexagonTesselationRepeatAtLocation()`](tesselations.scad#module-hexagontesselationrepeatatlocation) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
 - [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
@@ -187,6 +192,7 @@ An index of Functions, Modules, and Constants by name.
 - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
 - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
 - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
+- [`RhombiTriHexagonal()`](tesselations.scad#module-rhombitrihexagonal) Mod
 - [`Rock2d()`](shapes.scad#module-rock2d) Mod
 - [`RockWall2d()`](shapes.scad#module-rockwall2d) Mod
 - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
@@ -203,8 +209,12 @@ An index of Functions, Modules, and Constants by name.
 - [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
 - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
 - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal) Const
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
+- [`SHAPE_TYPE_DROP`](base_bgtk.scad#constant-shape_type_drop) Const
 - [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
 - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
@@ -227,6 +237,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_PENTAGON_R7`](base_bgtk.scad#constant-shape_type_pentagon_r7) Const
 - [`SHAPE_TYPE_PENTAGON_R8`](base_bgtk.scad#constant-shape_type_pentagon_r8) Const
 - [`SHAPE_TYPE_PENTAGON_R9`](base_bgtk.scad#constant-shape_type_pentagon_r9) Const
+- [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](base_bgtk.scad#constant-shape_type_rhombi_tri_hexagonal) Const
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
@@ -254,6 +265,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SlipoverPathBoxLidWithLabel()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabel) Mod
 - [`SlipoverPathBoxLidWithLabelAndCustomShape()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabelandcustomshape) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
+- [`SquareTesselation()`](tesselations.scad#module-squaretesselation) Mod
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
 - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
@@ -264,14 +276,17 @@ An index of Functions, Modules, and Constants by name.
 ## T
 
 - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
-- [`TesselationLeaf()`](shapes.scad#module-tesselationleaf) Mod
-- [`TesselationLeafOutline()`](shapes.scad#module-tesselationleafoutline) Mod
-- [`TesselationLeafOutlineThree()`](shapes.scad#module-tesselationleafoutlinethree) Mod
+- [`TesselationDrop()`](tesselations.scad#module-tesselationdrop) Mod
+- [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
+- [`TesselationLeafOutline()`](tesselations.scad#module-tesselationleafoutline) Mod
+- [`TesselationLeafOutlineThree()`](tesselations.scad#module-tesselationleafoutlinethree) Mod
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
 - [`Tower2d()`](shapes.scad#module-tower2d) Mod
 - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
+- [`TriangleTesselationRepeat()`](tesselations.scad#module-triangletesselationrepeat) Mod
+- [`TriangleTesselationRepeatAtLocation()`](tesselations.scad#module-triangletesselationrepeatatlocation) Mod
 
 ## U
 

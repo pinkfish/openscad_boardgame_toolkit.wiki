@@ -52,6 +52,11 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_VORONOI`](#constant-shape_type_voronoi)
 - [`SHAPE_TYPE_LEAF`](#constant-shape_type_leaf)
 - [`SHAPE_TYPE_LEAF_VEINS`](#constant-shape_type_leaf_veins)
+- [`SHAPE_TYPE_DROP`](#constant-shape_type_drop)
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL`](#constant-shape_type_deltoid_trihexagonal)
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
+- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
+- [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](#constant-shape_type_rhombi_tri_hexagonal)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
@@ -386,6 +391,46 @@ Make a lid with a voronoi layout.
 
 Make a shape with leaf veins, use a wider shape for this it will take
 forever to render.
+
+---
+
+### Constant: SHAPE\_TYPE\_DROP
+
+**Description:** 
+
+Make a shape that looks a bit like a drop and rendered as a tesselation.
+
+---
+
+### Constant: SHAPE\_TYPE\_DELTOID\_TRIHEXAGONAL
+
+**Description:** 
+
+Make a shape that is a deltoid trihexagon.
+
+---
+
+### Constant: SHAPE\_TYPE\_DELTOID\_TRIHEXAGONAL\_KITE
+
+**Description:** 
+
+Make a shape that is a deltoid trihexagon with kiting.
+
+---
+
+### Constant: SHAPE\_TYPE\_DELTOID\_TRIHEXAGONAL\_KITE
+
+**Description:** 
+
+Make a shape that is a half regular hexagon.
+
+---
+
+### Constant: SHAPE\_TYPE\_RHOMBI\_TRI\_HEXAGONAL
+
+**Description:** 
+
+Make a shape that is a rhombitrihexagon.
 
 ---
 

@@ -269,8 +269,7 @@ Sets $layout_width as the layout width
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the mesh section
-`length`             | the length of the mesh section
+`path`               | the size of the layout grid [x,y]
 `lid_thickness`      | how high the lid is
 `boundary`           | how wide of a boundary edge to put on the side of the lid
 `layout_width`       | the width to use between each shape.

@@ -52,9 +52,6 @@ To use, add the following lines to the beginning of your file:
     - [`ShapeNeedsInnerControl()`](#function-shapeneedsinnercontrol)
     - [`ShapeByType()`](#module-shapebytype)
     - [`PortugalCastle()`](#module-portugalcastle)
-    - [`TesselationLeaf()`](#module-tesselationleaf)
-    - [`TesselationLeafOutline()`](#module-tesselationleafoutline)
-    - [`TesselationLeafOutlineThree()`](#module-tesselationleafoutlinethree)
 
 
 ## Section: Shapes
@@ -1316,6 +1313,68 @@ layout are handled independantly.
     $polygon_y = 0;
     ShapeByType(shape_type = SHAPE_TYPE_ESCHER_LIZARD, shape_thickness = 1, shape_width = 10);
 
+**Example 32:** 
+
+<img align="left" alt="ShapeByType() Example 32" src="images/shapes/shapebytype_32.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_RHOMBI_TRI_HEXAGON, shape_thickness = 1, shape_width = 10);
+
+**Example 33:** 
+
+<img align="left" alt="ShapeByType() Example 33" src="images/shapes/shapebytype_33.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_HALF_REGULAR_HEXAGON, shape_thickness = 1, shape_width = 10);
+
+**Example 34:** 
+
+<img align="left" alt="ShapeByType() Example 34" src="images/shapes/shapebytype_34.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_DROP, shape_thickness = 1, shape_width = 10);
+
+**Example 35:** 
+
+<img align="left" alt="ShapeByType() Example 35" src="images/shapes/shapebytype_35.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(shape_type = SHAPE_TYPE_VORONI, shape_thickness = 1, shape_width = 10);
+
+**Example 36:** 
+
+<img align="left" alt="ShapeByType() Example 36" src="images/shapes/shapebytype_36.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL, shape_thickness = 1, shape_width = 10);
+
+**Example 37:** 
+
+<img align="left" alt="ShapeByType() Example 37" src="images/shapes/shapebytype_37.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE, shape_thickness = 1, shape_width = 10);
+
 ---
 
 ### Module: PortugalCastle()
@@ -1339,55 +1398,6 @@ The castle used on the flag of portugal
     PortugalCastle(0.2, 50);
 
 <br clear="all" /><br/>
-
----
-
-### Module: TesselationLeaf()
-
-**Description:** 
-
-A solid leaf for use with tesselations.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | size of the leaf
-
----
-
-### Module: TesselationLeafOutline()
-
-**Description:** 
-
-A leaf outline for use with tesselations.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | size of the leaf
-`thickness`          | thickness of the sides
-`with_veins`         | show veins in the leaf
-`vein_thickness`     | how thick to make the veins in the leaf
-
----
-
-### Module: TesselationLeafOutlineThree()
-
-**Description:** 
-
-A leaf outline for use with tesselations, this groups into three
-to make layout a lot easier.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | size of the leaf
-`thickness`          | thickness of the sides
-`with_veins`         | show veins in the leaf
-`vein_thickness`     | how thick the veins in the lid are
 
 ---
 
