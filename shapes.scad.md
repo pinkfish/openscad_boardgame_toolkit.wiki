@@ -1322,7 +1322,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(shape_type = SHAPE_TYPE_RHOMBI_TRI_HEXAGON, shape_thickness = 1, shape_width = 10);
+    ShapeByType(shape_type = SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL, shape_thickness = 1, shape_width = 10);
 
 **Example 33:** 
 
@@ -1353,9 +1353,9 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    $polygon_x = 0;
-    $polygon_y = 0;
-    ShapeByType(shape_type = SHAPE_TYPE_VORONI, shape_thickness = 1, shape_width = 10);
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(shape_type = SHAPE_TYPE_VORONOI, shape_thickness = 1, shape_width = 10);
 
 **Example 36:** 
 
@@ -1364,11 +1364,33 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    ShapeByType(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL, shape_thickness = 1, shape_width = 10);
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(shape_type = SHAPE_TYPE_PENROSE_TILING_5, shape_thickness = 1, shape_width = 10);
 
 **Example 37:** 
 
 <img align="left" alt="ShapeByType() Example 37" src="images/shapes/shapebytype_37.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(shape_type = SHAPE_TYPE_PENROSE_TILING_7, shape_thickness = 1, shape_width = 10);
+
+**Example 38:** 
+
+<img align="left" alt="ShapeByType() Example 38" src="images/shapes/shapebytype_38.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    ShapeByType(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL, shape_thickness = 1, shape_width = 10);
+
+**Example 39:** 
+
+<img align="left" alt="ShapeByType() Example 39" src="images/shapes/shapebytype_39.png" width="320" height="240">
 
 <br clear="all" />
 

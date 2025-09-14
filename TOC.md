@@ -67,6 +67,8 @@ Various modules to generate board game inserts.
 
 - [tesselations.scad](#24-tesselationsscad) ([docs](tesselations.scad))
 
+- [penrose\_tilings.scad](#25-penrose_tilingsscad) ([docs](penrose_tilings.scad))
+
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
 
@@ -145,6 +147,8 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
     - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
     - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](base_bgtk.scad#constant-shape_type_rhombi_tri_hexagonal) Const
+    - [`SHAPE_TYPE_PENROSE_TILING_5`](base_bgtk.scad#constant-shape_type_penrose_tiling_5) Const
+    - [`SHAPE_TYPE_PENROSE_TILING_7`](base_bgtk.scad#constant-shape_type_penrose_tiling_7) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
     - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
@@ -468,5 +472,13 @@ Slipover box pieces for the slipover boxes with polygon outline.
     - [`DeltoidTrihexagonalTiling()`](tesselations.scad#module-deltoidtrihexagonaltiling) Mod
     - [`HalfRegularHexagon()`](tesselations.scad#module-halfregularhexagon) Mod
     - [`RhombiTriHexagonal()`](tesselations.scad#module-rhombitrihexagonal) Mod
+    
+
+## 25. [penrose\_tilings.scad](penrose_tiling.scad)
+
+    - [`PenroseTriangles()`](penrose_tiling.scad#function-penrosetriangles) Func
+    - [`PenroseTrianglesDivision()`](penrose_tiling.scad#function-penrosetrianglesdivision) Func
+    - [`r2d()`](penrose_tiling.scad#function-r2d) Func
+    - [`PenroseTiling()`](penrose_tiling.scad#module-penrosetiling) Mod
     
 

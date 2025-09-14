@@ -57,6 +57,8 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
 - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](#constant-shape_type_rhombi_tri_hexagonal)
+- [`SHAPE_TYPE_PENROSE_TILING_5`](#constant-shape_type_penrose_tiling_5)
+- [`SHAPE_TYPE_PENROSE_TILING_7`](#constant-shape_type_penrose_tiling_7)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_LENGTH`](#constant-catch_length)
 - [`CATCH_WIDTH`](#constant-catch_width)
@@ -431,6 +433,22 @@ Make a shape that is a half regular hexagon.
 **Description:** 
 
 Make a shape that is a rhombitrihexagon.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENROSE\_TILING\_5
+
+**Description:** 
+
+Make a shape that is a penrose tiling.
+
+---
+
+### Constant: SHAPE\_TYPE\_PENROSE\_TILING\_7
+
+**Description:** 
+
+Make a shape that is a penrose tiling.
 
 ---
 

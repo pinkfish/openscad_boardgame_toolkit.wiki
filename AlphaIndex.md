@@ -181,6 +181,9 @@ An index of Functions, Modules, and Constants by name.
 
 ## P
 
+- [`PenroseTiling()`](penrose_tiling.scad#module-penrosetiling) Mod
+- [`PenroseTriangles()`](penrose_tiling.scad#function-penrosetriangles) Func
+- [`PenroseTrianglesDivision()`](penrose_tiling.scad#function-penrosetrianglesdivision) Func
 - [`PentagonTesselation()`](pentagon_tilings.scad#module-pentagontesselation) Mod
 - [`PolygonApothemFromRadius()`](components.scad#function-polygonapothemfromradius) Func
 - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
@@ -189,6 +192,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## R
 
+- [`r2d()`](penrose_tiling.scad#function-r2d) Func
 - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
 - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
 - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
@@ -222,6 +226,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_LEAF_VEINS`](base_bgtk.scad#constant-shape_type_leaf_veins) Const
 - [`SHAPE_TYPE_NONE`](base_bgtk.scad#constant-shape_type_none) Const
 - [`SHAPE_TYPE_OCTOGON`](base_bgtk.scad#constant-shape_type_octogon) Const
+- [`SHAPE_TYPE_PENROSE_TILING_5`](base_bgtk.scad#constant-shape_type_penrose_tiling_5) Const
+- [`SHAPE_TYPE_PENROSE_TILING_7`](base_bgtk.scad#constant-shape_type_penrose_tiling_7) Const
 - [`SHAPE_TYPE_PENTAGON_R1`](base_bgtk.scad#constant-shape_type_pentagon_r1) Const
 - [`SHAPE_TYPE_PENTAGON_R10`](base_bgtk.scad#constant-shape_type_pentagon_r10) Const
 - [`SHAPE_TYPE_PENTAGON_R11`](base_bgtk.scad#constant-shape_type_pentagon_r11) Const
