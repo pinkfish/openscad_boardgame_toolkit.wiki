@@ -31,9 +31,11 @@ An index of Functions, Modules, and Constants by name.
 - [`CapPathBoxLidWithLabel()`](cap_box_polygon.scad#module-cappathboxlidwithlabel) Mod
 - [`CapPathBoxLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-cappathboxlidwithlabelandcustomshape) Mod
 - [`CATCH_ALL`](base_bgtk.scad#constant-catch_all) Const
-- [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
+- [`CATCH_BUMPS_LONG`](base_bgtk.scad#constant-catch_bumps_long) Const
+- [`CATCH_BUMPS_SHORT`](base_bgtk.scad#constant-catch_bumps_short) Const
+- [`CATCH_LONG`](base_bgtk.scad#constant-catch_long) Const
 - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
-- [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
+- [`CATCH_SHORT`](base_bgtk.scad#constant-catch_short) Const
 - [`CircleWithIndents()`](components.scad#module-circlewithindents) Mod
 - [`CloudShape2d()`](shapes.scad#module-cloudshape2d) Mod
 - [`Coin2d()`](shapes.scad#module-coin2d) Mod
@@ -52,6 +54,7 @@ An index of Functions, Modules, and Constants by name.
 - [`default_label_solid_background`](base_bgtk.scad#constant-default_label_solid_background) Const
 - [`default_label_type`](base_bgtk.scad#constant-default_label_type) Const
 - [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) Const
+- [`default_lid_catch_type`](lids_base.scad#constant-default_lid_catch_type) Const
 - [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) Const
 - [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) Const
 - [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) Const

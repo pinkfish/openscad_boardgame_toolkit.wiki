@@ -60,9 +60,11 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_PENROSE_TILING_5`](#constant-shape_type_penrose_tiling_5)
 - [`SHAPE_TYPE_PENROSE_TILING_7`](#constant-shape_type_penrose_tiling_7)
 - [`CATCH_NONE`](#constant-catch_none)
-- [`CATCH_LENGTH`](#constant-catch_length)
-- [`CATCH_WIDTH`](#constant-catch_width)
+- [`CATCH_SHORT`](#constant-catch_short)
+- [`CATCH_LONG`](#constant-catch_long)
 - [`CATCH_ALL`](#constant-catch_all)
+- [`CATCH_BUMPS_SHORT`](#constant-catch_bumps_short)
+- [`CATCH_BUMPS_LONG`](#constant-catch_bumps_long)
 - [`LABEL_TYPE_FRAMED`](#constant-label_type_framed)
 - [`LABEL_TYPE_FRAMED_SOLID`](#constant-label_type_framed_solid)
 - [`LABEL_TYPE_FRAMED_SHORT`](#constant-label_type_framed_short)
@@ -460,19 +462,19 @@ No catch associated with the lid.
 
 ---
 
-### Constant: CATCH\_LENGTH
+### Constant: CATCH\_SHORT
 
 **Description:** 
 
-Catch on the length side
+Catch on the shortest side, wedge style
 
 ---
 
-### Constant: CATCH\_WIDTH
+### Constant: CATCH\_LONG
 
 **Description:** 
 
-Catch on the width side.
+Catch on the longest side, wedge style.
 
 ---
 
@@ -480,7 +482,23 @@ Catch on the width side.
 
 **Description:** 
 
-Catch on the all sides.
+Catch on the all sides, wedge style.
+
+---
+
+### Constant: CATCH\_BUMPS\_SHORT
+
+**Description:** 
+
+Small bumbs on the side of the box to hold the lid in place, not a wedge.
+
+---
+
+### Constant: CATCH\_BUMPS\_LONG
+
+**Description:** 
+
+Small bumbs on the side of the box to hold the lid in place, not a wedge.
 
 ---
 

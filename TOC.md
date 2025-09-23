@@ -150,9 +150,11 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_PENROSE_TILING_5`](base_bgtk.scad#constant-shape_type_penrose_tiling_5) Const
     - [`SHAPE_TYPE_PENROSE_TILING_7`](base_bgtk.scad#constant-shape_type_penrose_tiling_7) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
-    - [`CATCH_LENGTH`](base_bgtk.scad#constant-catch_length) Const
-    - [`CATCH_WIDTH`](base_bgtk.scad#constant-catch_width) Const
+    - [`CATCH_SHORT`](base_bgtk.scad#constant-catch_short) Const
+    - [`CATCH_LONG`](base_bgtk.scad#constant-catch_long) Const
     - [`CATCH_ALL`](base_bgtk.scad#constant-catch_all) Const
+    - [`CATCH_BUMPS_SHORT`](base_bgtk.scad#constant-catch_bumps_short) Const
+    - [`CATCH_BUMPS_LONG`](base_bgtk.scad#constant-catch_bumps_long) Const
     - [`LABEL_TYPE_FRAMED`](base_bgtk.scad#constant-label_type_framed) Const
     - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
     - [`LABEL_TYPE_FRAMED_SHORT`](base_bgtk.scad#constant-label_type_framed_short) Const
@@ -276,6 +278,7 @@ Shared lid pieces for making lids.
     - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
     - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
     - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
+    - [`default_lid_catch_type`](lids_base.scad#constant-default_lid_catch_type) Const
     - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
     - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
@@ -305,6 +308,7 @@ Shared lid pieces for making lids.
     - [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) Const
     - [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) Const
     - [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) Const
+    - [`default_lid_catch_type`](lids_base.scad#constant-default_lid_catch_type) Const
     - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
     - [`DenseShapeEdges()`](lids_base.scad#function-denseshapeedges) Func
     - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod

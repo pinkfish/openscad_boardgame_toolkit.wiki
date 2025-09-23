@@ -148,6 +148,7 @@ x and a y location.
 `y`                  | the y location to generate at
 `size`               | the size of the lizard
 `thickness`          | the thickness of the lines
+`outer_offset`       | extra space to put around the shape.
 
 **Example 1:** 
 
@@ -157,6 +158,15 @@ x and a y location.
     EscherLizardRepeatAtLocation(x=0, y=0, size=20, thickness=1);
 
 <br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="EscherLizardRepeatAtLocation() Example 2" src="images/tesselations/escherlizardrepeatatlocation_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    EscherLizardRepeatAtLocation(x=0, y=0, size=20, thickness=1, outer_offset=0.1);
 
 ---
 

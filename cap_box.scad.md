@@ -103,13 +103,12 @@ deal with the box sizes.
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `lid_finger_hold_len` | length of the finger hold sections to cut out (default min(width,lenght)/5)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `last_child_positive` | if the last child in the list is a positive add to the box, not negative (default false)
-`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LENGTH](base_bgtk.scad#constant-catch_length) - length catch, [CATCH\_WIDTH](base_bgtk.scad#constant-catch_width) - width catch (default
-`[CATCH\_LENGTH](base_bgtk.scad#constant-catch_length))`
+`lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_SHORT](base_bgtk.scad#constant-catch_short) - short catch, [CATCH\_LONG](base_bgtk.scad#constant-catch_long) - long catch (default
+`{{CATCH_LONG})`    
 
 **Example 1:** 
 
@@ -162,11 +161,12 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `lid_roudning`       | how much to round the edge of the lid (default wall_thickness / 2)
 `lid_inner_rounding` | how much to round the inside of the box (default calc_lid_wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_catch`          | the type of catch to use, use [CATCH\_BUMPS\_LONG](base_bgtk.scad#constant-catch_bumps_long) for a bumps catch and [CATCH\_SHORT](base_bgtk.scad#constant-catch_short)
+`for a wedge catch.  Default [default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type)`
 
 **Example 1:** 
 
@@ -195,6 +195,15 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <br clear="all" /><br/>
 
+**Example 4:** 
+
+<img align="left" alt="CapBoxLid() Example 4" src="images/cap_box/capboxlid_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    CapBoxLid(100, 50, 10, cap_height = 3, lid_catch  = CATCH_BUMPS_LONG);
+
 ---
 
 ### Module: CapBoxLidWithLabelAndCustomShape()
@@ -221,7 +230,6 @@ child as the shape for repeating on the lid.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `text_str`           | the string to use for the label
 `text_length`        | the length of the text to use (defaults to 3/4 of length/width)
@@ -285,7 +293,6 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `border`             | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)

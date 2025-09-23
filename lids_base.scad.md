@@ -22,6 +22,7 @@ To use, add the following lines to the beginning of your file:
     - [`default_lid_supershape_n3`](#constant-default_lid_supershape_n3)
     - [`default_lid_supershape_a`](#constant-default_lid_supershape_a)
     - [`default_lid_supershape_b`](#constant-default_lid_supershape_b)
+    - [`default_lid_catch_type`](#constant-default_lid_catch_type)
     - [`IsDenseShapeType()`](#function-isdenseshapetype)
     - [`DenseShapeEdges()`](#function-denseshapeedges)
     - [`LidMeshDense()`](#module-lidmeshdense)
@@ -139,6 +140,14 @@ Set this at the top of the file to change the default supershape a element
 **Description:** 
 
 Set this at the top of the file to change the default supershape b element
+
+---
+
+### Constant: default\_lid\_catch\_type
+
+**Description:** 
+
+The default type of catch to use on boxes that support catches.
 
 ---
 
