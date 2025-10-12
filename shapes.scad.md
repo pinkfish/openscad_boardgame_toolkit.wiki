@@ -52,6 +52,8 @@ To use, add the following lines to the beginning of your file:
     - [`ShapeNeedsInnerControl()`](#function-shapeneedsinnercontrol)
     - [`ShapeByType()`](#module-shapebytype)
     - [`PortugalCastle()`](#module-portugalcastle)
+    - [`TrainOutline()`](#module-trainoutline)
+    - [`WagonOutline()`](#module-wagonoutline)
 
 
 ## Section: Shapes
@@ -1418,6 +1420,52 @@ The castle used on the flag of portugal
 
     include <boardgame_toolkit.scad>
     PortugalCastle(0.2, 50);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: TrainOutline()
+
+**Description:** 
+
+Creates a nice train outline to use for stuff.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the train
+
+**Example 1:** 
+
+<img align="left" alt="TrainOutline() Example 1" src="images/shapes/trainoutline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TrainOutline(100);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: WagonOutline()
+
+**Description:** 
+
+Create a wagon outline from the exciting svg.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | the length of the wagon
+
+**Example 1:** 
+
+<img align="left" alt="WagonOutline() Example 1" src="images/shapes/wagonoutline.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    WagonOutline(50);
 
 <br clear="all" /><br/>
 

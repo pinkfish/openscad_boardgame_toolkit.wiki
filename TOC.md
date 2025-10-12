@@ -390,6 +390,8 @@ Shapes for all sorts of things.
     - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
     - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
+    - [`TrainOutline()`](shapes.scad#module-trainoutline) Mod
+    - [`WagonOutline()`](shapes.scad#module-wagonoutline) Mod
     
 
 ## 18. [shapes3d.scad](shapes3d.scad)

@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [E](#e)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [E](#e)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)  [W](#w)
 
 ## A
 
@@ -293,6 +293,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
 - [`Tower2d()`](shapes.scad#module-tower2d) Mod
+- [`TrainOutline()`](shapes.scad#module-trainoutline) Mod
 - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod
 - [`TriangleTesselationRepeat()`](tesselations.scad#module-triangletesselationrepeat) Mod
 - [`TriangleTesselationRepeatAtLocation()`](tesselations.scad#module-triangletesselationrepeatatlocation) Mod
@@ -306,4 +307,8 @@ An index of Functions, Modules, and Constants by name.
 
 - [`Vornonoi()`](tesselations.scad#module-vornonoi) Mod
 - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
+
+## W
+
+- [`WagonOutline()`](shapes.scad#module-wagonoutline) Mod
 
