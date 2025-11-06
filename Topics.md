@@ -134,6 +134,7 @@ An index of topics, with related functions, modules, and constants.
 ### SlidingBox
 
 - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
+- [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
@@ -149,6 +150,7 @@ An index of topics, with related functions, modules, and constants.
 
 ### SlidingLid
 
+- [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod

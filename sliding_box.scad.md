@@ -10,6 +10,7 @@ To use, add the following lines to the beginning of your file:
 
 1. [Section: SlidingBox](#section-slidingbox)
     - [`SlidingLid()`](#module-slidinglid)
+    - [`SlidingBoxLidWithCustomShape()`](#module-slidingboxlidwithcustomshape)
     - [`SlidingBoxLidWithLabelAndCustomShape()`](#module-slidingboxlidwithlabelandcustomshape)
     - [`SlidingBoxLidWithLabel`](#module-slidingboxlidwithlabel)
     - [`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid)
@@ -68,6 +69,50 @@ to insert.
     SlidingLid(width=100, length=100, lid_thickness=3, wall_thickness = 2, lid_on_length = true)
       translate([ 10, 10, 0 ])
         LidMeshHex(width = 100, length = 100, lid_thickness = 3, boundary = 10, radius = 12);
+
+---
+
+### Module: SlidingBoxLidWithCustomShape()
+
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
+
+**Usage:** SlidingBoxLidWithCustomShape(100, 50);
+
+
+**Description:** 
+
+Lid for a sliding lid box.  This uses the first
+child as the shape for repeating on the lid and the rest as children for the lid.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | outside width of the box
+`length`             | outside length of the box
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+`lid_on_length`      | lid along the length of the box (default false)
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+
+**Example 1:** 
+
+<img align="left" alt="SlidingBoxLidWithCustomShape() Example 1" src="images/sliding_box/slidingboxlidwithcustomshape.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingBoxLidWithCustomShape(100, 50) {
+      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+    }
 
 ---
 

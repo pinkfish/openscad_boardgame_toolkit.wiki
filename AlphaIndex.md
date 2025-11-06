@@ -260,6 +260,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
+- [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
