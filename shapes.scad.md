@@ -857,6 +857,25 @@ Makes a single eye for use in various things where eyes are needed.  This is a h
 
 <br clear="all" /><br/>
 
+**Example 3:** 
+
+<img align="left" alt="HalfEye2d() Example 3" src="images/shapes/halfeye2d_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    translate([-6, 0, 0]) HalfEye2d(60);
+    translate([6, 0, 0]) mirror([1, 0]) HalfEye2d(60);
+    // Nose.
+    translate([0, -4, 0]) {
+      circle(d=3);
+      translate([0, -2]) {
+        rect([1, 3]);
+        translate([-3, -1.5]) ring(r1=2.5, r2=3, angle=[360, 180], n=32);
+        translate([3, -1.5]) mirror([1, 0]) ring(r1=2.5, r2=3, angle=[360, 180], n=32);
+      }
+    }
+
 ---
 
 ### Module: SideEye2d()
@@ -889,6 +908,21 @@ Makes a single eye for use in various things where eyes are needed.  This is a h
 
     include <boardgame_toolkit.scad>
     SideEye2d(90);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="SideEye2d() Example 3" src="images/shapes/sideeye2d_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    translate([6, 0, 0]) SideEye2d(90);
+    translate([-6, 0, 0]) SideEye2d(90);
+    translate([0, -4, 0]) {
+      translate([1, 0.6]) rotate(30) rect([4, 1]);
+      translate([-1, 0.6]) rotate(150) rect([4, 1]);
+      circle(d=3);
+    }
 
 <br clear="all" /><br/>
 
