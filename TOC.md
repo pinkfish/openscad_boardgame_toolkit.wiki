@@ -84,8 +84,10 @@ Cap box pieces for the cap boxes.
     - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
     - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
     - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
+    - [`CapBoxLidWithCustomShape()`](cap_box.scad#module-capboxlidwithcustomshape) Mod
     - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
     - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
+    - [`CapBoxLidWithShape()`](cap_box.scad#module-capboxlidwithshape) Mod
     
 
 ## 3. [cap\_box\_polygon.scad](cap_box_polygon.scad)

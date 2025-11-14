@@ -25,8 +25,10 @@ An index of Functions, Modules, and Constants by name.
 - [`CapBoxDefaultFingerHoldLen()`](cap_box.scad#function-capboxdefaultfingerholdlen) Func
 - [`CapBoxDefaultLidWallThickness()`](cap_box.scad#function-capboxdefaultlidwallthickness) Func
 - [`CapBoxLid()`](cap_box.scad#module-capboxlid) Mod
+- [`CapBoxLidWithCustomShape()`](cap_box.scad#module-capboxlidwithcustomshape) Mod
 - [`CapBoxLidWithLabel()`](cap_box.scad#module-capboxlidwithlabel) Mod
 - [`CapBoxLidWithLabelAndCustomShape()`](cap_box.scad#module-capboxlidwithlabelandcustomshape) Mod
+- [`CapBoxLidWithShape()`](cap_box.scad#module-capboxlidwithshape) Mod
 - [`CapPathBoxLid()`](cap_box_polygon.scad#module-cappathboxlid) Mod
 - [`CapPathBoxLidWithLabel()`](cap_box_polygon.scad#module-cappathboxlidwithlabel) Mod
 - [`CapPathBoxLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-cappathboxlidwithlabelandcustomshape) Mod
