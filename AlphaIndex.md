@@ -265,6 +265,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
+- [`SlidingBoxLidWithShape`](sliding_box.scad#module-slidingboxlidwithshape) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
 - [`SlidingCatchBoxLidWithLabelAndCustomShape()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabelandcustomshape) Mod

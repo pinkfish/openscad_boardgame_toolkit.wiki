@@ -139,6 +139,7 @@ An index of topics, with related functions, modules, and constants.
 - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
+- [`SlidingBoxLidWithShape`](sliding_box.scad#module-slidingboxlidwithshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
 
@@ -155,6 +156,7 @@ An index of topics, with related functions, modules, and constants.
 - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
+- [`SlidingBoxLidWithShape`](sliding_box.scad#module-slidingboxlidwithshape) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
 

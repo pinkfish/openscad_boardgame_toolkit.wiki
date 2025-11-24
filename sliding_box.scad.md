@@ -13,6 +13,7 @@ To use, add the following lines to the beginning of your file:
     - [`SlidingBoxLidWithCustomShape()`](#module-slidingboxlidwithcustomshape)
     - [`SlidingBoxLidWithLabelAndCustomShape()`](#module-slidingboxlidwithlabelandcustomshape)
     - [`SlidingBoxLidWithLabel`](#module-slidingboxlidwithlabel)
+    - [`SlidingBoxLidWithShape`](#module-slidingboxlidwithshape)
     - [`MakeBoxWithSlidingLid()`](#module-makeboxwithslidinglid)
 
 
@@ -223,6 +224,52 @@ grid. The children to this as also pulled out of the lid so can be used to build
 
 ---
 
+### Module: SlidingBoxLidWithShape
+
+**Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
+
+**Usage:** 
+
+- SlidingBoxLidWithShape(width = 100, length = 100, lid_thickness = 3);
+
+**Description:** 
+
+This is a composite method that joins together the other pieces to make a simple lid with a label and a hex
+grid. The children to this as also pulled out of the lid so can be used to build more complicated lids.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box (outside dimension)
+`length`             | length of the box (outside dimension)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`lid_boundary`       | how much boundary should be around the pattern (default 10)
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
+`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
+`[m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room)`
+`lid_on_length`      | lid along the length of the box (default false)
+`label_colour`       | the color of the label (default undef)
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+
+**Example 1:** 
+
+<img align="left" alt="SlidingBoxLidWithShape Example 1" src="images/sliding_box/slidingboxlidwithshape.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    SlidingBoxLidWithShape(
+        width = 100, length = 100, lid_thickness = 3);
+
+<br clear="all" /><br/>
+
+---
+
 ### Module: MakeBoxWithSlidingLid()
 
 **Topics:** [SlidingBox](Topics#slidingbox)
@@ -255,7 +302,8 @@ deal with the box sizes.
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`last_child_positive` | if the last child should be a positive addition to the box (default false)
+`positive_only_children` | the list of children to be positive only
+`positive_negative_children` | the list of children to be positive and negative
 
 **Example 1:** 
 

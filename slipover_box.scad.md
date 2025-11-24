@@ -46,7 +46,8 @@ deal with the box sizes.
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`last_child_postitive` | if the last child in the list should be a postive, not negative
+`positive_only_children` | the list of children to be positive only
+`positive_negative_children` | the list of children to be positive and negative
 `lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LONG](base_bgtk.scad#constant-catch_long) - length catch, [CATCH\_SHORT](base_bgtk.scad#constant-catch_short) - width catch (default
 `[default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))`
 

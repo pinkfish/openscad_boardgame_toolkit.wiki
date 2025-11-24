@@ -423,6 +423,7 @@ Sliding box pieces for the sliding boxes.
     - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
     - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
     - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
+    - [`SlidingBoxLidWithShape`](sliding_box.scad#module-slidingboxlidwithshape) Mod
     - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
     
 

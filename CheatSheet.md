@@ -114,6 +114,8 @@ Constants: [`australia_map_length`](shapes.scad#constant-australia_map_length) [
 ><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_str</code>  
 ><code>= "Trains");</code>  
 
+><code>[SlidingBoxLidWithShape](sliding_box.scad#module-slidingboxlidwithshape)(width = 100, length = 100, lid\_thickness = 3);</code>  
+
 ><code>[MakeBoxWithSlidingLid](sliding_box.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
 
 
