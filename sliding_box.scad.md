@@ -304,6 +304,7 @@ deal with the box sizes.
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `positive_only_children` | the list of children to be positive only
 `positive_negative_children` | the list of children to be positive and negative
+`positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
 
 **Example 1:** 
 

@@ -21,6 +21,7 @@ To use, add the following lines to the beginning of your file:
 - [`default_material_colour`](#constant-default_material_colour)
 - [`default_label_colour`](#constant-default_label_colour)
 - [`default_label_background_colour`](#constant-default_label_background_colour)
+- [`default_positive_colour`](#constant-default_positive_colour)
 - [`DefaultValue()`](#function-defaultvalue)
 - [`SHAPE_TYPE_DENSE_HEX`](#constant-shape_type_dense_hex)
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](#constant-shape_type_dense_triangle)
@@ -139,6 +140,14 @@ The default colour to use for the label when making boxes.
 **Description:** 
 
 The default colour to use for the label background when making boxes.
+
+---
+
+### Constant: default\_positive\_colour
+
+**Description:** 
+
+The default colour to use for postivie pieces.
 
 ---
 

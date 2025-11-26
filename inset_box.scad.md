@@ -253,6 +253,9 @@ of the box to make for easier arithmatic.  Inside the children of the box you ca
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
+`positive_only_children` | the list of children to be positive only
+`positive_negative_children` | the list of children to be positive and negative
+`positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
 
 **Example 1:** 
 
@@ -472,6 +475,9 @@ deal with the box sizes.
 `rabbit_depth`       | extrustion depth of the rabbit (default 1.5)
 `size_spacing`       | wiggle room to use when generatiung box (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`positive_only_children` | the list of children to be positive only
+`positive_negative_children` | the list of children to be positive and negative
+`positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
 
 **Example 1:** 
 
