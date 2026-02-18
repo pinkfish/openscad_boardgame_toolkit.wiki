@@ -99,8 +99,7 @@ deal with the box sizes.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
+`path`               | the path to generate for (this should be one line segment)
 `height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
@@ -159,8 +158,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
+`path`               | the path to generate for (this should be one line segment)
 `height`             | outside height of the box
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))

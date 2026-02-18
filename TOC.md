@@ -339,6 +339,8 @@ Magnetic box pieces for the magnetic boxes.
 
 Boxes with no lids.  
     - [`MakeBoxWithNoLid()`](no_lid.scad#module-makeboxwithnolid) Mod
+    - [`MakePathBoxWithNoLid()`](no_lid.scad#module-makepathboxwithnolid) Mod
+    - [`FingerHoleWallSegment()`](no_lid.scad#module-fingerholewallsegment) Mod
     
 
 ## 16. [pentagon\_tilings.scad](pentagon_tilings.scad)

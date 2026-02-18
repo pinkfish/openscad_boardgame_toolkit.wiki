@@ -94,6 +94,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
+- [`FingerHoleWallSegment()`](no_lid.scad#module-fingerholewallsegment) Mod
 - [`FingerHoleWallSegmentCutout()`](slipover_path_box.scad#module-fingerholewallsegmentcutout) Mod
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
 - [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
@@ -172,6 +173,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
 - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod
 - [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
+- [`MakePathBoxWithNoLid()`](no_lid.scad#module-makepathboxwithnolid) Mod
 - [`MakePathBoxWithSlipoverLid()`](slipover_path_box.scad#module-makepathboxwithslipoverlid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod

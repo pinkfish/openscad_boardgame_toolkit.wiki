@@ -9,6 +9,8 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 - [`MakeBoxWithNoLid()`](#module-makeboxwithnolid)
+- [`MakePathBoxWithNoLid()`](#module-makepathboxwithnolid)
+- [`FingerHoleWallSegment()`](#module-fingerholewallsegment)
 
 
 ### Module: MakeBoxWithNoLid()
@@ -23,8 +25,14 @@ Makes a box with no lid, useful for spacers and other things in games.
 -------------------- | ------------
 `width`              | width of the box (outside width)
 `length`             | length of the box (outside length)
+`height`             | height of the box (outside height)
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `material_colour`    | the material colour to use (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`make_finger_width`  | makes finger dip on the width (default false)
+`make_finger_length` | makes finger dip on the length (default true)
+`finger_hole_size`   | size of the finger dip (default 20)
+`hollow`             | make the inside hollow (default false)
 
 **Example 1:** 
 
@@ -43,6 +51,86 @@ Makes a box with no lid, useful for spacers and other things in games.
 
     include <boardgame_toolkit.scad>
     MakeBoxWithNoLid(width=100, length=50, height=20, hollow=true);
+
+---
+
+### Module: MakePathBoxWithNoLid()
+
+**Description:** 
+
+Makes a box with no lid using a polygon layout, useful for spacers and other things in games.  Be
+aware that you might get errors generating and you will need to use $fn to reduce the number of points
+to make the corners work
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`path`               | the path to generate for (this should be one line segment)
+`height`             | the height of the box (outside height)
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
+`material_colour`    | the material colour to use (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`make_finger_width`  | makes finger dip on the width (default false)
+`make_finger_length` | makes finger dip on the length (default true)
+`finger_hole_size`   | size of the finger dip (default 20)
+`hollow`             | make the inside hollow (default false)
+
+**Example 1:** 
+
+<img align="left" alt="MakePathBoxWithNoLid() Example 1" src="images/no_lid/makepathboxwithnolid.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakePathBoxWithNoLid(path=[[0,0], [50,0], [50,50], [0,50]], height=20);
+
+**Example 2:** 
+
+<img align="left" alt="MakePathBoxWithNoLid() Example 2" src="images/no_lid/makepathboxwithnolid_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakePathBoxWithNoLid(path=[[0,0], [50,0], [50,50], [0,50]], height=20, hollow=true);
+
+---
+
+### Module: FingerHoleWallSegment()
+
+**Description:** 
+
+Makes a single segment for use in the no lid wall.  It will make the rounded
+finger wall holes on the side of the box at the correct direction and length.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`path`               | the path to generate for (this should be one line segment)
+`finger_hole_size`   | the size of the finger hole
+`finger_hole_height` | the height of the fingerhole
+`wall_thickness`     | the thickness of the walls
+`make_finger_width`  | makes finger dip on the width (default false)
+`make_finger_length` | makes finger dip on the length (default true)
+
+**Example 1:** 
+
+<img align="left" alt="FingerHoleWallSegment() Example 1" src="images/no_lid/fingerholewallsegment.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, wall_thickness=2, make_finger_width=true);
+
+**Example 2:** 
+
+<img align="left" alt="FingerHoleWallSegment() Example 2" src="images/no_lid/fingerholewallsegment_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, wall_thickness=2, make_finger_length=true);
 
 ---
 

@@ -143,6 +143,7 @@ child as the shape for repeating on the lid.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`label_colour`       | the colour of the label (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
@@ -203,6 +204,7 @@ build more complicated lids.
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
+`label_colour`       | the color of the label (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 
 **Example 1:** 
 
@@ -361,6 +363,7 @@ lid and the following items as children to the lid itself.
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
+`label_colour`       | the color of the label (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 
 **Example 1:** 
 
@@ -424,6 +427,7 @@ build more complicated lids.
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `finger_hole_size`   | size of the finger hole to use in the lid (default 10)
+`label_colour`       | the color of the label (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 
 **Example 1:** 
 
