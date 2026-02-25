@@ -203,8 +203,9 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",  text\\_length=50, label\\_width\\_offset=20, label\\_length\\_offset=-20);
+**Usage:** CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",
 
+- label_options=MakeLabelOptions( text_length=50, label_diff=[20, -20]));
 
 **Description:** 
 
@@ -225,14 +226,6 @@ child as the shape for repeating on the lid.
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `text_str`           | the string to use for the label
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_border`       | border of the item (default 2)
-`label_offset`       | offset in from the edge for the label (default 4)
-`label_width_offset` | the width to move the label by (default 0})
-`label_length_offset` | the length to move the label by (default 0)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
@@ -240,11 +233,8 @@ child as the shape for repeating on the lid.
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `inner_control`      | if the shape needs inner control (default false)
-`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -254,8 +244,7 @@ child as the shape for repeating on the lid.
 
     include <boardgame_toolkit.scad>
     CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
-        text_length=50, label_width_offset=20,
-        label_length_offset=-20) {
+        label_options=MakeLabelOptions(text_length=50, label_diff=[20,20])) {
       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
     }
@@ -266,8 +255,9 @@ child as the shape for repeating on the lid.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog", text\\_length=50,  label\\_width\\_offset=20,  label\\_length\\_offset=-20);
+**Usage:** CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",
 
+- label_options=MakeLabelOptions( text_length=50, label_diff=[20, -20]));
 
 **Description:** 
 
@@ -280,12 +270,6 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `path`               | the path dor the outside ot the box
 `height`             | outside height of the box
 `text_str`           | the string to use for the label
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_width_offset` | the width to move the label by (default 0})
-`label_length_offset` | the length to move the label by (default 0)
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
@@ -293,17 +277,12 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
-`border`             | border of the item (default 2)
-`label_offset`       | offset in from the edge for the label (default 4)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
-`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
 
 **Example 1:** 
 
@@ -312,7 +291,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", text_length=50,  label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
+      label_options=MakeLabelOptions( text_length=50, label_diff=[20, -20]));
 
 **Example 2:** 
 
@@ -321,7 +301,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",  text_length=50, label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
+      label_options=MakeLabelOptions( text_length=50, label_diff=[20, -20]));
 
 **Example 3:** 
 
@@ -331,7 +312,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
     include <boardgame_toolkit.scad>
     CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog", material_colour =
-    "lightblue", label_colour = "black", text_length=50, label_width_offset=20,  label_length_offset=-20);
+    "lightblue", label_options=MakeLabelOptions(label_colour = "black", text_length=50, label_diff=[20, -20]));
 
 **Example 4:** 
 
@@ -344,7 +325,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
     default_lid_shape_thickness = 1;
     default_lid_shape_width = 13;
     default_lid_layout_width = 10;
-    CapPathBoxLidWithLabel(path=[[0,0], [0,120], [70,120]], height=30, text_str = "Cards", text_length=50,  label_width_offset=20,  label_length_offset=-20);
+    CapPathBoxLidWithLabel(path=[[0,0], [0,120], [70,120]], height=30, text_str = "Cards", label_options=MakeLabelOptions(text_length=50));
 
 ---
 

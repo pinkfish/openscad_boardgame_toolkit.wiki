@@ -9,6 +9,7 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Labels](#section-labels)
+    - [`MakeLabelOptions()`](#function-makelabeloptions)
     - [`MakeStripedGrid()`](#module-makestripedgrid)
     - [`Make3dStripedGrid()`](#module-make3dstripedgrid)
     - [`MakeMainLidLabelSolid()`](#module-makemainlidlabelsolid)
@@ -20,6 +21,23 @@ To use, add the following lines to the beginning of your file:
 ## Section: Labels
 
 Building blocks for making labels.
+
+### Function: MakeLabelOptions()
+
+**Topics:** [Label](Topics#label)
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`text_scale`         | the scale of the font to use
+`font`               | the font to use for the text (default [default\_label\_font](base_bgtk.scad#constant-default_label_font))
+`label_colour`       | the label colour to use (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
+`solid_background`   | if the background should be solid (default false)
+`label_background_colour` | the colour to use for the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`label_diff`         | how much to move the label (default [0, 0])
+
+---
 
 ### Module: MakeStripedGrid()
 
@@ -122,6 +140,7 @@ or solid grid in the background to keep the label in place.
 `label_colour`       | the label colour to use (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
 `solid_background`   | if the background should be solid (default false)
 `label_background_colour` | the colour to use for the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`label_diff`         | how much to move the label (default [0, 0])
 
 **Example 1:** 
 
@@ -130,7 +149,8 @@ or solid grid in the background to keep the label in place.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeMainLidLabelSolid(width = 20, length = 80, lid_thickness = 2, label = "Australia");
+    MakeMainLidLabelSolid(width = 20, length = 80, lid_thickness = 2, label = "Australia",
+      options=MakeLabelOptions());
 
 **Example 2:** 
 
@@ -140,7 +160,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeMainLidLabelSolid(width = 20, length = 80, lid_thickness = 2, label = "Australia",
-    full_height = true);
+      options=MakeLabelOptions(full_height=true));
 
 **Example 3:** 
 
@@ -150,7 +170,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeMainLidLabelSolid(width = 20, length = 80, lid_thickness = 2,label = "Australia",
-    full_height = true, label_colour = "blue");
+      options=MakeLabelOptions(full_height = true, label_colour = "blue"));
 
 ---
 
@@ -175,14 +195,7 @@ or solid grid in the background to keep the label in place.
 `length`             | length of the label section
 `lid_thickness`      | height of the lid/label
 `label`              | the text of the label
-`border`             | how wide the border is around the label (default 2)
-`offset`             | how far in from the sides the text should be (default 4)
-`font`               | the font to use for the text (default [default\_label\_font](base_bgtk.scad#constant-default_label_font))
-`radius`             | the radius of the corners on the label section (default 5)
-`full_height`        | full height of the lid (default false)
-`label_colour`       | the label colour to use (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
-`solid_background`   | if the background should be solid (default false)
-`label_background_colour` | the colour to use for the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`options`            | the options associated with the labels
 
 **Example 1:** 
 
@@ -191,7 +204,8 @@ or solid grid in the background to keep the label in place.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeMainLidLabelStriped(width = 20, length = 80, lid_thickness = 2, label = "Australia");
+    MakeMainLidLabelStriped(width = 20, length = 80, lid_thickness = 2, label = "Australia",
+      options=MakeLabelOptions());
 
 **Example 2:** 
 
@@ -201,7 +215,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeMainLidLabelStriped(width = 20, length = 80, lid_thickness = 2, label = "Australia",
-    full_height = true);
+      options=MakeLabelOptions(full_height = true));
 
 **Example 3:** 
 
@@ -211,7 +225,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeMainLidLabelStriped(width = 20, length = 80, lid_thickness = 2,label = "Australia",
-    full_height = true, label_colour = "blue");
+      options=MakeLabelOptions(full_height = true, label_colour = "blue"));
 
 ---
 
@@ -236,16 +250,7 @@ or solid grid in the background to keep the label in place.
 `length`             | length of the label section
 `lid_thickness`      | height of the lid/label
 `label`              | the text of the label
-`text_scale`         | the scale of the font to use (default 1.0)
-`border`             | how wide the border is around the label (default 2)
-`offset`             | how far in from the sides the text should be (default 4)
-`font`               | the font to use for the text (default [default\_label\_font](base_bgtk.scad#constant-default_label_font))
-`radius`             | the radius of the corners on the label section (default 5)
-`full_height`        | full height of the lid (default false)
-`label_colour`       | the label colour to use (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
-`solid_background`   | if the background should be solid (default false)
-`label_background_colour` | the colour to use for the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
-`finger_holes`       | put in finger holes around the label {{default true}}
+`options`            | the options associated with the labels
 
 **Example 1:** 
 
@@ -254,7 +259,8 @@ or solid grid in the background to keep the label in place.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeFramedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia");
+    MakeFramedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia",
+      options=MakeLabelOptions());
 
 **Example 2:** 
 
@@ -264,7 +270,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeFramedLidLabel(width = 20, length = 80, lid_thickness = 2, label = "Australia",
-    full_height = true);
+      options=MakeLabelOptions(full_height = true));
 
 **Example 3:** 
 
@@ -274,7 +280,7 @@ or solid grid in the background to keep the label in place.
 
     include <boardgame_toolkit.scad>
     MakeFramedLidLabel(width = 20, length = 80, lid_thickness = 2,label = "Australia",
-    full_height = true, label_colour = "blue");
+      options=MakeLabelOptions(full_height = true, label_colour = "blue"));
 
 ---
 
@@ -298,11 +304,7 @@ Makes a label with just the text and no frame.
 `length`             | length of the box without the walls
 `lid_thickness`      | height of the lid/label
 `label`              | the text of the label
-`text_scale`         | the scale of the font to use
-`font`               | the font to use for the text (default [default\_label\_font](base_bgtk.scad#constant-default_label_font))
-`label_colour`       | the label colour to use (default [default\_label\_colour](base_bgtk.scad#constant-default_label_colour))
-`solid_background`   | if the background should be solid (default false)
-`label_background_colour` | the colour to use for the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
+`options`            | the options associated with the labels
 
 **Example 1:** 
 
@@ -312,7 +314,7 @@ Makes a label with just the text and no frame.
 
     include <boardgame_toolkit.scad>
     MakeFramelessLidLabel(width = 40, length = 80, lid_thickness = 2, label = "Australia",
-       label_type = LABEL_TYPE_FRAMELESS, font="Stencil Std:style=Bold");
+        options=MakeLabelOptions(font="Stencil Std:style=Bold", label_type = LABEL_TYPE_FRAMELESS,));
 
 **Example 2:** 
 
@@ -322,7 +324,8 @@ Makes a label with just the text and no frame.
 
     include <boardgame_toolkit.scad>
     MakeFramelessLidLabel(width = 40, length = 80, lid_thickness = 2, label = "Australia",
-       label_colour = "blue", label_type = LABEL_TYPE_FRAMELESS_ANGLE, font="Stencil Std:style=Bold");
+       options=MakeLabelOptions(font="Stencil Std:style=Bold",
+          label_colour = "blue", label_type = LABEL_TYPE_FRAMELESS_ANGLE, ));
 
 ---
 

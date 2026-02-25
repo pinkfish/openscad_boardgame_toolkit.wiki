@@ -256,6 +256,7 @@ Various modules to generate board game inserts.
 
 Shared label pieces.  
 - [Labels](labels.scad#section-labels)  
+    - [`MakeLabelOptions()`](labels.scad#function-makelabeloptions) Func
     - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
     - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
     - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod

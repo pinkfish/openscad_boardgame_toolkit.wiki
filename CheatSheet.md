@@ -1,5 +1,14 @@
 # BoardGame Insert Cheat Sheet
 
+## LibFile: cap\_box\_polygon.scad
+
+### Section: 
+
+><code>label\_options=MakeLabelOptions( text\_length=50, label\_diff=[20, -20]));</code>  
+
+><code>label\_options=MakeLabelOptions( text\_length=50, label\_diff=[20, -20]));</code>  
+
+
 ## LibFile: base\_bgtk.scad
 
 ### Section: 

@@ -148,14 +148,6 @@ child as the shape for repeating on the lid.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `text_str`           | the string to use for the label
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_border`       | border of the item (default 2)
-`label_offset`       | offset in from the edge for the label (default 4)
-`label_width_offset` | the width to move the label by (default 0})
-`label_length_offset` | the length to move the label by (default 0)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
@@ -165,7 +157,6 @@ child as the shape for repeating on the lid.
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LONG](base_bgtk.scad#constant-catch_long) - length catch, [CATCH\_SHORT](base_bgtk.scad#constant-catch_short) - width catch (default
 `[default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))`
 
@@ -195,9 +186,11 @@ child as the shape for repeating on the lid.
      material_colour="orange",
      foot=2,
      text_str="frog",
-     text_length=50,
-     text_scale=0.5,
-     label_width_offset=-28
+     label_options=MakeLabelOptions(
+          text_length=50,
+          text_scale=0.5,
+          label_diff=[-28, 0]
+      )
      ) {
        ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
           supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
@@ -224,20 +217,11 @@ child as the shape for repeating on the lid.
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `foot`               | size of the foot on the box.
 `text_str`           | the string to use for the label
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_width_offset` | the width to move the label by (default 0})
-`label_length_offset` | the length to move the label by (default 0)
-`border`             | border of the item (default 2)
-`offset`             | offset in from the edge for the label (default 4)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 `lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LONG](base_bgtk.scad#constant-catch_long) - length catch, [CATCH\_SHORT](base_bgtk.scad#constant-catch_short) - width catch (default
 `[default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))`
 
@@ -267,9 +251,10 @@ child as the shape for repeating on the lid.
      material_colour="orange",
      foot=2,
      text_str="frog",
-     text_length=50,
-     text_scale=0.5,
-     label_width_offset=-28
+     label_options=MakeLabelOptions(
+       text_length=50,
+       text_scale=0.5,
+       label_diff=[-20,-28])
      );
 
 ---

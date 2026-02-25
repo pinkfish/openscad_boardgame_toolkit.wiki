@@ -92,6 +92,7 @@ An index of topics, with related functions, modules, and constants.
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
 - [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
 - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
+- [`MakeLabelOptions()`](labels.scad#function-makelabeloptions) Func
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
 - [`MakeMainLidLabelStriped()`](labels.scad#module-makemainlidlabelstriped) Mod

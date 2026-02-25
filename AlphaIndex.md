@@ -168,6 +168,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
 - [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
 - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
+- [`MakeLabelOptions()`](labels.scad#function-makelabeloptions) Func
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
