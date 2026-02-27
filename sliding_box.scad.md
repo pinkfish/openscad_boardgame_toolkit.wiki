@@ -95,8 +95,6 @@ child as the shape for repeating on the lid and the rest as children for the lid
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
@@ -111,8 +109,8 @@ child as the shape for repeating on the lid and the rest as children for the lid
 
     include <boardgame_toolkit.scad>
     SlidingBoxLidWithCustomShape(100, 50) {
-      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
-         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+      ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
 
 ---
@@ -146,15 +144,11 @@ child as the shape for repeating on the lid.
 `label_border`       | border of the item (default 2)
 `label_offset`       | offset in from the edge for the label (default 4)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_on_length`      | lid along the length of the box (default false)
-`label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -164,8 +158,8 @@ child as the shape for repeating on the lid.
 
     include <boardgame_toolkit.scad>
     SlidingBoxLidWithLabelAndCustomShape(100, 50, text_str = "Frog") {
-      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
-         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+      ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
 
 ---
@@ -195,22 +189,12 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_border`       | how wide the border strip on the label should be (default 2)
-`label_offset`       | how far inside the border the label should be (default 4)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room)`
 `lid_on_length`      | lid along the length of the box (default false)
-`label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 
@@ -248,15 +232,11 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `lid_boundary`       | how much boundary should be around the pattern (default 10)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | how much of an offset to use in generate the slides spacing on all four sides defaults to
 `[m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room)`
 `lid_on_length`      | lid along the length of the box (default false)
-`label_colour`       | the color of the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
 
 **Example 1:** 
 

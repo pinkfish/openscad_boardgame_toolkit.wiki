@@ -177,6 +177,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakePathBoxWithNoLid()`](no_lid.scad#module-makepathboxwithnolid) Mod
 - [`MakePathBoxWithSlipoverLid()`](slipover_path_box.scad#module-makepathboxwithslipoverlid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
+- [`MakeShapeObject()`](shapes.scad#function-makeshapeobject) Func
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 

@@ -211,7 +211,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 
     include <boardgame_toolkit.scad>
     LidMeshDense(path=square([100,50]), lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 6) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX,  shape_width = $layout_width);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_HEX,  shape_width = $layout_width));
     }
 
 **Example 2:** 
@@ -222,7 +222,7 @@ Make a hex mesh for the lid.  This makes a nice pattern for use on the lids.
 
     include <boardgame_toolkit.scad>
     LidMeshDense(path=square([100,50]), lid_thickness = 3, boundary = 10, radius = 10, shape_edges = 3) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE,  shape_width = $layout_width);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_TRIANGLE,  shape_width = $layout_width));
     }
 
 ---
@@ -341,7 +341,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10, dense = true) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = $layout_width);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 2, shape_width = $layout_width));
     }
 
 **Example 2:** 
@@ -352,7 +352,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 14));
     }
 
 **Example 3:** 
@@ -363,7 +363,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 70, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_HEX, shape_thickness = 1, shape_width = 11));
     }
 
 **Example 4:** 
@@ -374,7 +374,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DENSE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width));
     }
 
 **Example 5:** 
@@ -385,7 +385,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 14));
     }
 
 **Example 6:** 
@@ -396,7 +396,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_TRIANGLE, shape_thickness = 2, shape_width = $layout_width));
     }
 
 **Example 7:** 
@@ -407,7 +407,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_HEX, shape_thickness = 1, shape_width = 14));
     }
 
 **Example 8:** 
@@ -418,7 +418,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 16));
     }
 
 **Example 9:** 
@@ -429,7 +429,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, shape_aspect_ratio=1.25);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 13, shape_aspect_ratio=1.25));
     }
 
 **Example 10:** 
@@ -440,7 +440,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, shape_aspect_ratio=1);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_OCTOGON, shape_thickness = 1, shape_width = 10.5, shape_aspect_ratio=1));
     }
 
 **Example 11:** 
@@ -451,7 +451,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11));
     }
 
 **Example 12:** 
@@ -463,7 +463,7 @@ non-dense layouts.
     include <boardgame_toolkit.scad>
     default_lid_shape_rounding = 3;
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SQUARE, shape_thickness = 2, shape_width = 11));
     }
 
 **Example 13:** 
@@ -474,7 +474,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = $layout_width+1);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_CLOUD, shape_thickness = 2, shape_width = $layout_width+1));
     }
 
 **Example 14:** 
@@ -485,7 +485,7 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2));
     }
 
 **Example 15:** 
@@ -496,8 +496,8 @@ non-dense layouts.
 
     include <boardgame_toolkit.scad>
     LidMeshBasic(width = 100, length = 50, lid_thickness = 2, boundary = 10, layout_width = 10) {
-       ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
-        supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+        supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
 
 ---

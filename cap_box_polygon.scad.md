@@ -245,8 +245,8 @@ child as the shape for repeating on the lid.
     include <boardgame_toolkit.scad>
     CapPathBoxLidWithLabelAndCustomShape(path=[[0,0], [0,100], [100,100]], height=30, text_str = "Frog",
         label_options=MakeLabelOptions(text_length=50, label_diff=[20,20])) {
-      ShapeByType(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
-         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15);
+      ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
+         supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
 
 ---

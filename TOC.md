@@ -353,6 +353,7 @@ Boxes with no lids.
 
 Shapes for all sorts of things.  
 - [Shapes](shapes.scad#section-shapes)  
+    - [`MakeShapeObject()`](shapes.scad#function-makeshapeobject) Func
     - [`Sword2d()`](shapes.scad#module-sword2d) Mod
     - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
     - [`Crossbow2d()`](shapes.scad#module-crossbow2d) Mod
