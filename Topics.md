@@ -62,6 +62,8 @@ An index of topics, with related functions, modules, and constants.
 ### Flags
 
 - [`AustralianFlag()`](flags.scad#module-australianflag) Mod
+- [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
+- [`PortugeseFlag()`](flags.scad#module-portugeseflag) Mod
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
 - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
@@ -101,6 +103,7 @@ An index of topics, with related functions, modules, and constants.
 ### MagneticLid
 
 - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
+- [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
 - [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
 - [`MakeBoxWithMagneticLid`](magnetic_box.scad#module-makeboxwithmagneticlid) Mod
 - [`MakeBoxWithMagneticLidInsideSpace()`](magnetic_box.scad#module-makeboxwithmagneticlidinsidespace) Mod
@@ -146,7 +149,6 @@ An index of topics, with related functions, modules, and constants.
 
 ### SlidingCatch
 
-- [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
 - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod

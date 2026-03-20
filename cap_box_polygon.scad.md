@@ -59,6 +59,7 @@ finger holes on the side of the capbox at the correct direction and length.
 `offset`             | the offset of the rounding on the fingerhole
 `wall_thickness`     | the thickness of the walls
 `delta`              | how much to offset the segment by
+`lid_catch`          | the type of catch to use
 
 **Example 1:** 
 
@@ -164,10 +165,10 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
-`lid_roudning`       | how much to round the edge of the lid (default wall_thickness / 2)
+`lid_wall_thickness` | the thickness of the walls in the lid (default wall_thickness / 2)
+`lid_rounding`       | how much to round the edge of the lid (default wall_thickness / 2)
 `lid_inner_rounding` | how much to round the inside of the box (default calc_lid_wall_thickness/2)
+`lid_catch`          | the type of catch to use
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
@@ -223,18 +224,16 @@ child as the shape for repeating on the lid.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`lid_wall_thickness` | the thickness of the walls in the lid (default wall_thickness / 2)
 `text_str`           | the string to use for the label
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`inner_control`      | if the shape needs inner control (default false)
+`pattern_inner_control` | if the shape needs inner control (default false)
+`label_options`      | options for the label
+`label_background_colour` | the colour of the label background
 
 **Example 1:** 
 
@@ -257,7 +256,7 @@ child as the shape for repeating on the lid.
 
 **Usage:** CapPathBoxLidWithLabel(path=[[0,0], [0,100], [100,100]], height=30, text\\_str = "Frog",
 
-- label_options=MakeLabelOptions( text_length=50, label_diff=[20, -20]));
+- label_options=MakeLabelOptions(text_length=50, label_diff=[20, -20]));
 
 **Description:** 
 
@@ -274,15 +273,14 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_wall_thickness` | the thickness of the walls in the lid (default wall_thickness / 2)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_inner_rounding` | how much to round the inside of the box
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_options`      | options for the label
+`shape_options`      | options for the shape
 
 **Example 1:** 
 

@@ -33,11 +33,11 @@ Makes a box with holes for the round magnets in the corners. Inside the children
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
+`size`               | [width, length, height] outside size of the box
 `magnet_diameter`    | diameter of the magnet
 `magnet_thickness`   | thickness of the magnet
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`magnet_border`      | how far around the edges of the magnet the space should be (default 1.5)
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
@@ -49,7 +49,7 @@ Makes a box with holes for the round magnets in the corners. Inside the children
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithMagneticLid(width = 100, length = 50, height = 20, magnet_diameter = 5, magnet_thickness = 1);
+    MakeBoxWithMagneticLid(size = [100, 50, 20], magnet_diameter = 5, magnet_thickness = 1);
 
 ---
 
@@ -57,7 +57,7 @@ Makes a box with holes for the round magnets in the corners. Inside the children
 
 **Topics:** [MagneticLid](Topics#magneticlid)
 
-**Usage:** MakeBoxWithMagneticLidInsideSpace(100, 20, 20, 4, 1);
+**Usage:** MakeBoxWithMagneticLidInsideSpace([100, 50, 20], 5, 1);
 
 
 **Description:** 
@@ -69,8 +69,7 @@ for the magnet safely.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
+`size`               | [width, length, height] outside size of the box
 `magnet_diameter`    | diameter of the magnet
 `magnet_thickness`   | thickness of the magnet
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
@@ -87,7 +86,7 @@ for the magnet safely.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithMagneticLidInsideSpace(width = 100, length = 50, height = 20, magnet_diameter = 5, magnet_thickness =
+    MakeBoxWithMagneticLidInsideSpace(size = [100, 50, 20], magnet_diameter = 5, magnet_thickness =
     1);
 
 **Example 2:** 
@@ -97,8 +96,8 @@ for the magnet safely.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithMagneticLid(width = 100, length = 50, height = 20, magnet_diameter = 5, magnet_thickness = 1)
-      MakeBoxWithMagneticLidInsideSpace(width = 100, length = 50, height = 20, magnet_diameter = 5, magnet_thickness =
+    MakeBoxWithMagneticLid(size = [100, 50, 20], magnet_diameter = 5, magnet_thickness = 1)
+      MakeBoxWithMagneticLidInsideSpace(size = [100, 50, 20], magnet_diameter = 5, magnet_thickness =
       1);
 
 **Example 3:** 
@@ -108,8 +107,8 @@ for the magnet safely.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithMagneticLid(width = 100, length = 50, height = 20, magnet_diameter = 5, magnet_thickness = 1)
-      MakeBoxWithMagneticLidInsideSpace(width = 100, length = 50, height = 20, magnet_diameter = 5,
+    MakeBoxWithMagneticLid(size = [100, 50, 20], magnet_diameter = 5, magnet_thickness = 1)
+      MakeBoxWithMagneticLidInsideSpace(size = [100, 50, 20], magnet_diameter = 5,
       magnet_thickness = 1, full_height = false);
 
 ---
@@ -118,20 +117,21 @@ for the magnet safely.
 
 **Topics:** [MagneticLid](Topics#magneticlid)
 
-**Usage:** MagneticBoxLid(100, 50, 5, 1);
+**Usage:** MagneticBoxLid([100, 50], 5, 1);
 
 
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
+`size`               | [width, length] of the lid
+`magnet_diameter`    | diameter of the magnet
+`magnet_thickness`   | thickness of the magnet
+`magnet_border`      | how far around the edges of the magnet the space should be (default 1.5)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`top_thickness`      | the thickness of the all above the catch (default 2)
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness)
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
@@ -139,7 +139,7 @@ for the magnet safely.
 <img align="left" alt="MagneticBoxLid() Example 1" src="images/magnetic_box/magneticboxlid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MagneticBoxLid(100, 50, 5, 1);
+    MagneticBoxLid([100, 50], 5, 1);
 
 <br clear="all" /><br/>
 
@@ -149,7 +149,7 @@ for the magnet safely.
 
 **Topics:** [MagneticLid](Topics#magneticlid)
 
-**Usage:** MagneticBoxLidWithLabelAndCustomShape(100, 50,  5, 1, text\\_str = "Frog");
+**Usage:** MagneticBoxLidWithLabelAndCustomShape([100, 50], 5, 1, text\\_str = "Frog");
 
 
 **Description:** 
@@ -161,21 +161,22 @@ child as the shape for repeating on the lid.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | outside length of the box
-`lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`size`               | [width, length] of the lid
+`magnet_diameter`    | diameter of the magnet
+`magnet_thickness`   | thickness of the magnet
 `text_str`           | the string to use for the label
+`lid_boundary`       | boundary around the outside for the lid (default 10)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
+`pattern_inner_control` | if the pattern needs inner control (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_options`      | options for the label (default undef)
 
 **Example 1:** 
 
@@ -184,7 +185,7 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MagneticBoxLidWithLabelAndCustomShape(100, 50, 5, 1, text_str = "Frog") {
+    MagneticBoxLidWithLabelAndCustomShape([100, 50], 5, 1, text_str = "Frog") {
       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
@@ -193,41 +194,41 @@ child as the shape for repeating on the lid.
 
 ### Module: MagneticBoxLidWithLabel()
 
-**Topics:** [SlidingCatch](Topics#slidingcatch)
+**Topics:** [MagneticLid](Topics#magneticlid)
 
-**Usage:** MagneticBoxLidWithLabel(100, 50, 5, 1, text\\_str = "Frog");
+**Usage:** MagneticBoxLidWithLabel([100, 50], 5, 1, text\\_str = "Frog");
 
 
 **Description:** 
 
-Lid for a sliding catch with a label on top of it.
+Lid for a magnetic box with a label on top of it.
 
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`lid_boundary`       | boundary around the outside for the lid (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
-`top_thickness`      | thickness of the top above the lid (default 1)
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`size`               | [width, length] of the lid
+`magnet_diameter`    | diameter of the magnet
+`magnet_thickness`   | thickness of the magnet
 `text_str`           | the string to use for the label
+`magnet_border`      | how far around the edges of the magnet the space should be (default 1.5)
+`lid_boundary`       | boundary around the outside for the lid (default 10)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`label_options`      | options for the label (default undef)
+`shape_options`      | options for the shape (default undef)
 
 **Example 1:** 
 
 <img align="left" alt="MagneticBoxLidWithLabel() Example 1" src="images/magnetic_box/magneticboxlidwithlabel.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MagneticBoxLidWithLabel(100, 50, 5, 1, text_str = "Frog");
+    MagneticBoxLidWithLabel([100, 50], 5, 1, text_str = "Frog");
 
 <br clear="all" /><br/>
 

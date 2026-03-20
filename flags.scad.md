@@ -17,6 +17,7 @@ To use, add the following lines to the beginning of your file:
     - [`AustralianFlag()`](#module-australianflag)
     - [`SwedenFlag()`](#module-swedenflag)
     - [`UnitedStatesFlag()`](#module-unitedstatesflag)
+    - [`PortugeseFlag()`](#module-portugeseflag)
 
 
 ## Section: Flags
@@ -24,12 +25,25 @@ To use, add the following lines to the beginning of your file:
 
 ### Module: FlagBackgroundAndBorder()
 
+**Topics:** [Flags](Topics#flags)
+
 **Description:** 
 
 Makes a background to the flag with the specified border.  The first child is used to subtract
 from the background while the second child renders the inside of the flag.
 
 **Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the background
+`height`             | height of the background
+`background_color`   | color of the background
+`width`              | width of background (default length/2)
+`background`         | generate the background (default true)
+`border`             | size of border to generate (default 0)
+`solid_background`   | generate a solid background for MMU (default false)
+`grid_spacing`       | spacing for the striped grid (default 1.5)
 
 ---
 
@@ -46,8 +60,7 @@ Flag of the St Andrews Cross to use for anything.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `length`             | length of the flag
-`white_height`       | height of the white parts
-`red_height`         | height of the red parts
+`height`             | height of the cross
 
 **Example 1:** 
 
@@ -91,8 +104,7 @@ Flag of the St Patricks Cross to use for anything.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `length`             | length of the flag
-`white_height`       | height of the white parts
-`red_height`         | height of the red parts
+`height`             | height of the cross
 
 **Example 1:** 
 
@@ -135,7 +147,7 @@ Flag of the St Georges Cross to use for anything.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`length`             | lenght of the flag
+`length`             | length of the flag
 `white_height`       | height of the white parts
 `red_height`         | height of the red parts
 
@@ -183,6 +195,8 @@ Flag of Great Britan to use for anything.
 `length`             | length of the flag
 `white_height`       | height of the white parts
 `red_height`         | height of the red parts
+`background`         | put in a blue background with stripes (default true)
+`border`             | border to put on the flag (this goes outside the length) (default 0)
 
 **Example 1:** 
 
@@ -225,9 +239,13 @@ Flag of Australia to use for anything.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`length`             | lenght of the flag
+`length`             | length of the flag
 `white_height`       | height of the white parts
 `red_height`         | height of the red parts
+`blue_height`        | height of the blue parts
+`border`             | border to put on the flag (this goes outside the length) (default 0)
+`background`         | put in a blue background with stripes (default true)
+`solid_background`   | generate the flag for an mmu, solid background (default false)
 
 **Example 1:** 
 
@@ -280,8 +298,11 @@ Flag of Sweden to use for anything.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `length`             | length of the flag
-`white_height`       | height of the white parts
-`red_height`         | height of the red parts
+`height`             | height of the flag
+`background`         | put in a blue background with stripes (default true)
+`border`             | border to put on the flag (this goes outside the length) (default 0)
+`solid_background`   | generate a solid background for MMU (default 0)
+`layer_thickness`    | thickness of layers for MMU (default default_slicing_layer_height)
 
 **Example 1:** 
 
@@ -327,6 +348,11 @@ Flag of the united states to use for anything.
 `length`             | length of the flag
 `white_height`       | height of the white parts
 `red_height`         | height of the red parts
+`blue_height`        | height of the blue parts
+`background`         | put in a blue background with stripes (default true)
+`border`             | border to put on the flag (this goes outside the length) (default 0)
+`solid_background`   | a solid background (setup for mmu)
+`layer_thickness`    | thickness of layers for MMU (default default_slicing_layer_height)
 
 **Example 1:** 
 
@@ -352,6 +378,34 @@ Flag of the united states to use for anything.
 
     include <boardgame_toolkit.scad>
     UnitedStatesFlag(100, 4, 2, 1, background = false);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: PortugeseFlag()
+
+**Topics:** [Flags](Topics#flags)
+
+**Description:** 
+
+Flag of Portugal to use for anything.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`length`             | length of the flag
+`height`             | height of the flag
+`background`         | put in a green/red background with stripes (default true)
+`border`             | border to put on the flag (this goes outside the length) (default 0)
+
+**Example 1:** 
+
+<img align="left" alt="PortugeseFlag() Example 1" src="images/flags/portugeseflag.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    PortugeseFlag(100, 5);
 
 <br clear="all" /><br/>
 

@@ -144,40 +144,41 @@ easier to join onto other parts of the system.
 
 ### Module: HingeBoxLidLabel()
 
+**Usage:** HingeBoxLidLabel(size=[100, 50], text\\_str="Cards");
+
+
 **Description:** 
 
-Makes a label for one side of a hinge box.
+Makes a lid for one side of a hinge box with a label and pattern.  This uses the
+$inner_width and $inner_length from the main hinge box creation.
 
 **Arguments:** 
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`lid_boundary`       | boundary around the outside for the lid (default 10)
-`cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `text_str`           | the string to use for the label
-`text_length`        | the length of the text to use (defaults to 3/4 of length/width)
-`text_scale`         | the scale of the text, making it higher or shorter on the width (default 1.0)
-`label_radius`       | radius of the label corners (default text_width/4)
-`label_type`         | the type of the label (default [default\_label\_type](base_bgtk.scad#constant-default_label_type))
-`label_border`       | border of the item (default 2)
-`label_offset`       | offset in from the edge for the label (default 4)
+`lid_boundary`       | boundary around the outside for the lid (default 10)
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
-`shape_thickness`    | how wide the pieces are (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
-`size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`lid_pattern_dense`  | if the layout is dense (default false)
-`lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`label_colour`       | the color of the label (default undef)
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default 1.0)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`lid_rounding`       | how much rounding on the edge of the lid (default undef)
+`lid_inner_rounding` | how much rounding on the inside (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`label_background_colour` | the colour of the label background (default [default\_label\_background\_colour](base_bgtk.scad#constant-default_label_background_colour))
-`inner_control`      | if the shape needs inner control (default false)
-`finger_hole_size`   | size of the finger hole to use in the lid (default 10)
+`size_spacing`       | extra spacing to apply between pieces (default [default\_slicing\_layer\_height](base_bgtk.scad#constant-default_slicing_layer_height))
+`label_options`      | options for the label (default undef)
+`shape_options`      | options for the shape (default undef)
+
+**Example 1:** 
+
+<img align="left" alt="HingeBoxLidLabel() Example 1" src="images/hinge_box/hingeboxlidlabel.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    $inner_width = 100;
+    $inner_length = 50;
+    HingeBoxLidLabel(text_str="Cards");
+
+<br clear="all" /><br/>
 
 ---
 
@@ -185,7 +186,7 @@ Makes a label for one side of a hinge box.
 
 **Topics:** [Hinges](Topics#hinges), [HingeBox](Topics#hingebox)
 
-**Usage:** MakeBoxAndLidWithInsetHinge(100, 50, 20);
+**Usage:** MakeBoxAndLidWithInsetHinge(size=[100, 50, 20]);
 
 
 **Description:** 
@@ -200,20 +201,28 @@ is in the lid and child 3+ are lid pieces.  Inside the children of the box you c
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside with of the box
-`length`             | outside length of the box
-`height`             | outside height of the box
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`size`               | outside size of the box [width, length, height]
+`hinge_diameter`     | diameter of the hinge (default 6)
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
+`hinge_offset`       | offset for the hinge mechanism (default 0.5)
+`gap`                | gap between the two box halves (default 1)
+`side_gap`           | gap on the sides of the hinge (default 3)
+`print_layer_height` | height of the print layers (default 0.2)
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`prism_width`        | width of the prism for the tab (default 0.75)
+`tab_offset`         | offset for the tab (default 0.2)
+`tab_length`         | length of the tab (default 10)
+`tab_height`         | height of the tab (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`spacing`            | wiggle room between moving parts (default 0.2)
 
 **Example 1:** 
 
 <img align="left" alt="MakeBoxWithInsetHinge() Example 1" src="images/hinge_box/makeboxwithinsethinge.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MakeBoxAndLidWithInsetHinge(100, 50, 20);
+    MakeBoxAndLidWithInsetHinge(size=[100, 50, 20]);
 
 <br clear="all" /><br/>
 

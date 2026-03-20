@@ -214,6 +214,7 @@ Flags for a selection of countries.
     - [`AustralianFlag()`](flags.scad#module-australianflag) Mod
     - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
     - [`UnitedStatesFlag()`](flags.scad#module-unitedstatesflag) Mod
+    - [`PortugeseFlag()`](flags.scad#module-portugeseflag) Mod
     
 
 ## 8. [dividers.scad](dividers.scad)

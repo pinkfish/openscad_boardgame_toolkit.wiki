@@ -42,7 +42,7 @@ toolkit for making polygons and laying them out.
 
 **Usage:** 
 
-- RoundedBoxOnLength(100, 50, 10, 5);
+- RoundedBoxOnLength([100, 50, 10], 5);
 
 **Description:** 
 
@@ -52,9 +52,7 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the cube
-`length`             | of the cube
-`height`             | of the cube
+`size`               | [width, length, height] of the cube
 `radius`             | radius of the curve on the edges
 
 **Example 1:** 
@@ -62,7 +60,7 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 <img align="left" alt="RoundedBoxOnLength() Example 1" src="images/components/roundedboxonlength.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    RoundedBoxOnLength(30, 20, 10, 7);
+    RoundedBoxOnLength([30, 20, 10], 7);
 
 <br clear="all" /><br/>
 
@@ -74,7 +72,7 @@ Creates a rounded box for use in the board game insert with a nice radius on two
 
 **Usage:** 
 
-- RoundedBoxAllSides(30,20,10,5);
+- RoundedBoxAllSides([30,20,10],5);
 
 **Description:** 
 
@@ -84,9 +82,7 @@ Creates a rounded box with all the sides rounded.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the cube
-`length`             | of the cube
-`height`             | of the cube
+`size`               | [width, length, height] of the cube
 `radius`             | radius of the curve on the edges
 
 **Example 1:** 
@@ -94,7 +90,7 @@ Creates a rounded box with all the sides rounded.
 <img align="left" alt="RoundedBoxAllSides() Example 1" src="images/components/roundedboxallsides.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    RoundedBoxAllSides(30, 20, 10, 7);
+    RoundedBoxAllSides([30,30,10], radius=5);
 
 <br clear="all" /><br/>
 
@@ -116,9 +112,7 @@ Create a grid of rounded boxes, this is useful for inserting a number of contain
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the space (total, inside will be divided by this)
-`length`             | of the space (total, inside will be divided by this)
-`height`             | of the space
+`size`               | [width, length, height] of the space (total, inside will be divided by this)
 `radius`             | radius of the curve on the edges
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
@@ -130,7 +124,7 @@ Create a grid of rounded boxes, this is useful for inserting a number of contain
 <img align="left" alt="RoundedBoxGrid() Example 1" src="images/components/roundedboxgrid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    RoundedBoxGrid(30, 20, 10, 7, rows=2, cols=1);
+    RoundedBoxGrid([30, 20, 10], 7, rows=2, cols=1);
 
 <br clear="all" /><br/>
 
@@ -182,12 +176,13 @@ Creates a regular polygon with specific height/width and number of edges.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | total width of the piece, this is equivilant to the apothem of a polygon * 2
+`width`              | total width of the piece, this is equivalent to the apothem of a polygon * 2
 `height`             | how high to create the item
 `shape_edges`        | number of edges for the polygon
 `finger_holes`       | finger holes to put on the specific edges, from 0-shapeedges
 `finger_hole_height` | height of the finger holes
 `finger_hole_radius` | the radius of the finger holes
+`rounding`           | rounding to apply to the polygon edges (default 0)
 
 **Example 1:** 
 
@@ -221,9 +216,14 @@ Makes a nice cylinder with finger holes bits at the spexific angles.
 -------------------- | ------------
 `radius`             | radius of the circle
 `height`             | of the cylinder
+`d`                  | diameter of the cylinder (alternative to radius)
+`r`                  | radius of the cylinder (alternative to radius)
+`h`                  | height of the cylinder (alternative to height)
 `finger_holes`       | finger holes at the specified degrees.
 `finger_hole_height` | how much to move it up from the bottom
 `finger_hole_radius` | the radius to use for the finger holes
+`cyl_fn`             | $fn value for the cylinder
+`anchor`             | BOSL2 anchor
 
 **Example 1:** 
 
@@ -263,28 +263,51 @@ The holes are at:
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`size`               | size of the cuboid
+`size`               | [x,y,z] size of the cuboid
 `finger_holes`       | finger holes at the specified places
+`finger_positions`   | specific BOSL2 positions for finger holes
 `finger_hole_height` | how much to move it up from the bottom finger_hole_radius =
 `the radius to use for the finger holes`
+`rounding`           | rounding to use on the hole edges
+`chamfer`            | chamfer to use on the hole edges
+`edges`              | which edges to round/chamfer
+`anchor`             | BOSL2 anchor
 
 **Example 1:** 
 
 <img align="left" alt="CuboidWithIndentsBottom() Example 1" src="images/components/cuboidwithindentsbottom.png" width="320" height="240">
 
-    include <boardgame_toolkit.scad>
-    CuboidWithIndentsBottom([15, 10, 5], finger_holes = [1, 5]);
+<br clear="all" />
 
-<br clear="all" /><br/>
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 10], finger_holes = [1, 5], finger_hole_radius=3);
 
 **Example 2:** 
 
 <img align="left" alt="CuboidWithIndentsBottom() Example 2" src="images/components/cuboidwithindentsbottom_2.png" width="320" height="240">
 
-    include <boardgame_toolkit.scad>
-    CuboidWithIndentsBottom([15, 10, 5], finger_holes = [0, 4]);
+<br clear="all" />
 
-<br clear="all" /><br/>
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 10], finger_holes = [0, 4], finger_hole_radius=3);
+
+**Example 3:** 
+
+<img align="left" alt="CuboidWithIndentsBottom() Example 3" src="images/components/cuboidwithindentsbottom_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 10], finger_holes = [0, 4], rounding=2, finger_hole_radius=3, edges=[FRONT+RIGHT, FRONT+LEFT]);
+
+**Example 4:** 
+
+<img align="left" alt="CuboidWithIndentsBottom() Example 4" src="images/components/cuboidwithindentsbottom_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    CuboidWithIndentsBottom([15, 10, 10], finger_holes = [0, 4], chamfer=2, finger_hole_radius=3, edges=[FRONT+RIGHT, FRONT+LEFT]);
 
 ---
 
@@ -311,8 +334,11 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
 `spacing`            | spacing between shapres
+`shape_edges`        | number of edges for the polygon (default 6)
 `aspect_ratio`       | ratio between shape and width, the dy is * this (default 1.0)
 `inner_control`      | if the layout is controled by the client using $polygon_x and $polygon_y as the layout (defaul false)
+`space_width`        | width of the space for inner_control 2
+`space_length`       | length of the space for inner_control 2
 
 **Example 1:** 
 
@@ -349,6 +375,8 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 `radius`             | this is the radius of the polygon, distance from center to edges
 `rows`               | number of rows to generate
 `cols`               | number of cols to generate
+`shape_edges`        | number of edges for the polygon (default 6)
+`inner_control`      | if the layout is controlled by the client (default false)
 `spacing`            | spacing between shapres
 
 **Example 1:** 
@@ -386,6 +414,8 @@ inside the box.
 `spacing`            | space between the tiles
 `tile_width`         | width of the tiles
 `push_block_height`  | height of the pushblock to use (default 0)
+`wall_thickness`     | thickness of the walls (default 2)
+`inner_control`      | if the layout is controlled by the client (default false)
 
 **Example 1:** 
 
@@ -422,7 +452,6 @@ middle.
 `rounding_radius`    | rounding radius at the top of the hole (default 3)
 `orient`             | orintation of the hole, from BOSL2 (default UP)
 `spin`               | spin of the hole, from BOSL2 (default 0)
-`anchor`             | location to anchor everything (from BOSL2)
 
 **Example 1:** 
 

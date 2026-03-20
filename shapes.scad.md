@@ -68,6 +68,7 @@ Shapes to use in boxes and stuff.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `shape_type`         | The type of shape to use (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
+`shape_thickness`    | thickness of the shape (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `shape_width`        | width of the shape (default [default\_lid\_shape\_width](lids_base.scad#constant-default_lid_shape_width))
 `shape_thickness`    | thickness of the shape (default [default\_lid\_shape\_thickness](lids_base.scad#constant-default_lid_shape_thickness))
 `shape_aspect_ratio` | aspect ratio of the shape (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
@@ -200,7 +201,7 @@ An outline of a 2d crossbow shape.
 
 **Description:** 
 
-An outline of a 2d crossbow shape.
+A 2d sledgehammer shape.
 
 **Arguments:** 
 
@@ -228,7 +229,7 @@ An outline of a 2d crossbow shape.
 
 **Description:** 
 
-An outline of a 2d crossbow shape.
+An outline of a 2d sledgehammer shape.
 
 **Arguments:** 
 
@@ -237,7 +238,7 @@ An outline of a 2d crossbow shape.
 `length`             | length of the cross bpw.
 `width`              | width of the cross bow
 `handle_width`       | width of the handle bit (default width/4)
-`head_lenght`        | length of the head (default length/3.5)
+`head_length`        | length of the head (default length/3.5)
 `rounding_head`      | rounding amoubnt on the head (default 2)
 `rounding_handle`    | rounding amount on the handle (default 1)
 `line_width`         | width of the lione (default 1)
@@ -349,6 +350,7 @@ An nice 2d bag outline shape.
 `main_round_diameter` | round diameter of the middle bulge bit (default size/2)
 `neck_width`         | width of the neck of the bag (default size/6)
 `line_width`         | width of the line to use for the outline
+`line_width`         | width of the line to use for the outline
 
 **Example 1:** 
 
@@ -371,7 +373,8 @@ An nice 2d torch shape.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`size`               | size of the torch
+`length`             | length of the torch
+`width`              | width of the torch
 `handle_width`       | the width of the handle (default width/2)
 `head_length`        | length of the head (default length/7)
 
@@ -396,7 +399,8 @@ An nice 2d torch outline shape.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`size`               | size of the torch
+`length`             | length of the torch
+`width`              | width of the torch
 `handle_width`       | the width of the handle (default width/2)
 `head_length`        | length of the head (default length/7)
 `line_width`         | width of the line (default 1)
@@ -578,8 +582,8 @@ Makes a rock shape to use in walls and things.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the rock
 `length`             | length of the rock
+`width`              | width of the rock
 `rounding`           | rounding on the edge of the rock (default min(width,lenght)/5)
 
 ---
@@ -638,6 +642,7 @@ Makes a nice rock wall
 `size`               | size of the rock wall
 `num_rows`           | number of rows (default 10)
 `num_cols`           | numer of cols (default 40)
+`spacing`            | spacing between rocks (default size/200)
 
 **Example 1:** 
 
@@ -686,6 +691,7 @@ Makes a nice 2d saw blade.
 -------------------- | ------------
 `size`               | size of the saw blade
 `inner_spindle_size` | size of the inside spindle (default size/10)
+`outer_width`        | width of the outline (default 1)
 
 **Example 1:** 
 

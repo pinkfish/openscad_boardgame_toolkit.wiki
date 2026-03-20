@@ -7,9 +7,10 @@ A few different types of lids that can be used with the system.
 ```openscad
 include <boardgame_toolkit.scad>
 
-SlidingLid(width = 100, length = 50);
+SlidingLid(size = [100, 50]);
 ```
 ![Figure 1](images/tutorials/lid_types_1.png)
+
 
 ## Sliding lid with label
 
@@ -17,8 +18,7 @@ SlidingLid(width = 100, length = 50);
 include <boardgame_toolkit.scad>
 
 SlidingBoxLidWithLabel(
-        width = 150, length = 50, lid_thickness = 3, text_width = 70,
-        text_height = 20, text_str = "Happy Fluff", label_rotated = false);
+    size = [150, 50], lid_thickness = 3, text_str = "Happy Fluff");
 ```
 ![Figure 2](images/tutorials/lid_types_2.png)
 
@@ -28,7 +28,7 @@ SlidingBoxLidWithLabel(
 ```openscad
 include <boardgame_toolkit.scad>
 
-InsetLidTabbed(width = 100, length = 50);
+InsetLidTabbed(size = [100, 50]);
 ```
 ![Figure 3](images/tutorials/lid_types_3.png)
 
@@ -39,8 +39,8 @@ InsetLidTabbed(width = 100, length = 50);
 include <boardgame_toolkit.scad>
 
 InsetLidTabbedWithLabel(
-        width = 50, length = 150, lid_thickness = 3, text_width = 70,
-        text_height = 20, text_str = "Happy Fluff", label_rotated = true);
+        size = [50, 150], lid_thickness = 3, 
+        text_str = "Happy Fluff");
 ```
 ![Figure 4](images/tutorials/lid_types_4.png)
 
@@ -51,8 +51,8 @@ InsetLidTabbedWithLabel(
 include <boardgame_toolkit.scad>
 
 SlidingBoxLidWithLabel(
-        width = 50, length = 150, lid_thickness = 3, text_width = 70,
-        text_height = 20, text_str = "Happy", label_rotated = true) {
+        size = [50, 150], lid_thickness = 3, 
+        text_str = "Happy") {
         translate([ 45, 5, 0 ]) linear_extrude(height = 3) rotate([0,0,90]) scale(0.3) difference()
         {
             fill() import("svg/australia.svg");
@@ -76,10 +76,10 @@ wall_thickness = 3;
 
 module MakeLid(str)
 {
-    CapBoxLidWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length, height = canvas_piece_box_height,
-                        text_width = len(str) * 10 + 5, text_height = 15, text_str = str, label_rotated = true,
+    CapBoxLidWithLabel(size = [canvas_piece_box_width, canvas_piece_box_length, 2],
+                        text_str = str,
                         wall_thickness = wall_thickness, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
-                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+                        shape_options=MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7));
 }
 MakeLid("Red");
 ```
@@ -100,11 +100,10 @@ wall_thickness = 3;
 
 module MakeLid(str)
 {
-    SlipoverLidWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length, foot = 2, 
-                        height = canvas_piece_box_height,
-                        text_width = len(str) * 10 + 5, text_height = 15, text_str = str, label_rotated = true,
+    SlipoverBoxLidWithLabel(size = [canvas_piece_box_width, canvas_piece_box_length, canvas_piece_box_height], foot = 2, 
+                        text_str = str,
                         wall_thickness = wall_thickness, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
-                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+                        shape_options=MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7));
 }
 MakeLid("Red");
 ```
@@ -126,10 +125,10 @@ wall_thickness = 3;
 
 module MakeLid(str)
 {
-    MagneticBoxLidWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length, magnet_diameter = 5,
-                        magnet_thickness = 1, text_width = len(str) * 10 + 5, text_height = 15, text_str = str, 
-                        label_rotated = true, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
-                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+    MagneticBoxLidWithLabel(size = [canvas_piece_box_width, canvas_piece_box_length], magnet_diameter = 5,
+                        magnet_thickness = 1, text_str = str, 
+                        lid_thickness = 2, lid_boundary = 5, layout_width = 5,
+                        shape_options=MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7));
 }
 MakeLid("Red");
 ```
@@ -150,10 +149,9 @@ wall_thickness = 3;
 
 module MakeLid(str)
 {
-    SlidingCatchBoxLidWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length,
-                        text_width = len(str) * 10 + 5, text_height = 15, text_str = str, 
-                        label_rotated = true, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
-                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+    SlidingCatchBoxLidWithLabel(size = [canvas_piece_box_width, canvas_piece_box_length],
+                        text_str = str, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
+                        shape_options=MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7));
 }
 MakeLid("Red");
 ```
@@ -172,13 +170,11 @@ canvas_piece_box_length = 73;
 canvas_piece_box_height = 29;
 wall_thickness = 3;
 
-
 module MakeLid(str)
 {
-    InsetLidRabbitWithLabel(width = canvas_piece_box_width, length = canvas_piece_box_length,
-                        text_width = len(str) * 10 + 5, text_height = 15, text_str = str, 
-                        label_rotated = true, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
-                        shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7);
+    InsetLidRabbitClipWithLabel(size = [canvas_piece_box_width, canvas_piece_box_length],
+                        text_str = str, lid_thickness = 2, lid_boundary = 5, layout_width = 5,
+                        shape_options=MakeShapeObject(shape_type = SHAPE_TYPE_CIRCLE, shape_thickness = 2, shape_width = 7));
 }
 MakeLid("Red");
 ```

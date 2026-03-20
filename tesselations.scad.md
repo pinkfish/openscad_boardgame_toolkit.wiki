@@ -180,7 +180,10 @@ Creates an escher lizard blob that can be repeated.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`rows`               | number of rows to generate
+`cols`               | number of columns to generate
 `size`               | the size of the lizard
+`thickness`          | the thickness of the lines
 
 **Example 1:** 
 
@@ -206,8 +209,7 @@ x and a y location.
 -------------------- | ------------
 `x`                  | the x location to generate at
 `y`                  | the y location to generate at
-`size`               | the size of the lizard
-`thickness`          | the thickness of the lines
+`size`               | the size of the hex
 
 **Example 1:** 
 
@@ -231,6 +233,8 @@ Creates any hexagonal tesselation spaced correctly, using the triangle layout.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`rows`               | number of rows to generate
+`cols`               | number of columns to generate
 `size`               | the size of the tesselation
 
 **Example 1:** 
@@ -268,8 +272,7 @@ x and a y location.
 -------------------- | ------------
 `x`                  | the x location to generate at
 `y`                  | the y location to generate at
-`size`               | the size of the lizard
-`thickness`          | the thickness of the lines
+`size`               | the size of the triangle
 
 **Example 1:** 
 
@@ -293,6 +296,8 @@ Creates any triangle tesselation spaced correctly.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`rows`               | number of rows to generate
+`cols`               | number of columns to generate
 `size`               | the size of the tesselation
 
 **Example 1:** 
@@ -451,6 +456,8 @@ to fill in hex spaces when doing tesselations.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`thickness`          | thickness of the lines
+`outer_offset`       | extra space to put around the shape
 `radius`             | the radius of the hex to use
 
 **Example 1:** 

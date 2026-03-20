@@ -73,7 +73,13 @@ the main body of the tab.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`size`               | [width, length, thickness] size of the divider
 `tab_height`         | height of the tab
+`tab_radius`         | the radius of the curve to use
+`num_tabs`           | number of tabs across the top
+`tab_position`       | the position number of the tab, 0..num_tabs-1
+`tab_length`         | length of the tab (default calculated)
+`hole_offset`        | offset for the holes in the divider (default 6)
 
 **Example 1:** 
 
@@ -82,40 +88,7 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0, tab_radius
-    = 2);
-
-**Example 2:** 
-
-<img align="left" alt="MakeDivider() Example 2" src="images/dividers/makedivider_2.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    MakeDivider(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius
-    = 2);
-
-**Example 3:** 
-
-<img align="left" alt="MakeDivider() Example 3" src="images/dividers/makedivider_3.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    MakeDivider(width = 80, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1, tab_radius
-    = 2);
-
-**Example 4:** 
-
-<img align="left" alt="MakeDivider() Example 4" src="images/dividers/makedivider_4.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    // Divider with a svg image in it.
-    MakeDivider(70, 50, 1, tab_height = 5, tab_position = 0, num_tabs = 3)  translate([ 6, 5, -2 ]) mirror([ 0, 1,
-    0 ])
-        linear_extrude(height = 4) offset(delta = 0.001) scale(0.04) import("svg/australia.svg");
+    MakeDivider(size = [40, 70, 1], tab_height = 10, num_tabs = 3, tab_position = 0, tab_radius = 2);
 
 ---
 
@@ -135,7 +108,17 @@ the main body of the tab.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
+`size`               | [width, length, thickness] size of the divider
 `tab_height`         | height of the tab
+`text_str`           | the text string to use
+`num_tabs`           | number of tabs across the top
+`tab_position`       | the position number of the tab, 0..num_tabs-1
+`tab_radius`         | the radius of the curve to use
+`tab_length`         | length of the tab (default calculated)
+`text_offset`        | how far from the sides of the tab to put the text
+`text_height`        | how hight the text is, (default tab_height - text_offset)
+`text_depth`         | how deep to cut the text (default thickness + 1)
+`font`               | the font to use (default [default\_label\_font](base_bgtk.scad#constant-default_label_font))
 
 **Example 1:** 
 
@@ -144,8 +127,7 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 0,
-    text_str = "Frog");
+    MakeDividerWithText(size = [40, 70, 1], tab_height = 10, num_tabs = 3, tab_position = 0, text_str = "Frog");
 
 **Example 2:** 
 
@@ -154,18 +136,7 @@ the main body of the tab.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 1,
-    text_str = "Bing");
-
-**Example 3:** 
-
-<img align="left" alt="MakeDividerWithText() Example 3" src="images/dividers/makedividerwithtext_3.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    MakeDividerWithText(width = 40, length = 70, thickness = 1, tab_height = 10, num_tabs = 3, tab_position = 2,
-    text_str = "Croak", text_depth=0.5);
+    MakeDividerWithText(size = [40, 70, 1], tab_height = 10, num_tabs = 3, tab_position = 2, text_str = "Croak", text_depth=0.5);
 
 ---
 

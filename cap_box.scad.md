@@ -84,7 +84,7 @@ Works out the default value for the cap box wall thickness.
 
 **Topics:** [CapLid](Topics#caplid)
 
-**Usage:** MakeBoxWithCapLid(100, 50, 20);
+**Usage:** MakeBoxWithCapLid([100, 50, 20]);
 
 
 **Description:** 
@@ -97,9 +97,7 @@ deal with the box sizes.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`size`               | [width, length, height] outside size of the box
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
@@ -119,7 +117,7 @@ deal with the box sizes.
 <img align="left" alt="MakeBoxWithCapLid() Example 1" src="images/cap_box/makeboxwithcaplid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid(100, 50, 20);
+    MakeBoxWithCapLid([100, 50, 20]);
 
 <br clear="all" /><br/>
 
@@ -128,7 +126,7 @@ deal with the box sizes.
 <img align="left" alt="MakeBoxWithCapLid() Example 2" src="images/cap_box/makeboxwithcaplid_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid(100, 50, 10, lid_finger_hold_len = 4);
+    MakeBoxWithCapLid([100, 50, 10], lid_finger_hold_len = 4);
 
 <br clear="all" /><br/>
 
@@ -139,7 +137,7 @@ deal with the box sizes.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid(100, 50, 5, cap_height = 2, finger_hold_height = 1);
+    MakeBoxWithCapLid([100, 50, 5], cap_height = 2, finger_hold_height = 1);
 
 ---
 
@@ -147,7 +145,7 @@ deal with the box sizes.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLid(100, 50, 20);
+**Usage:** CapBoxLid([100, 50, 20]);
 
 
 **Description:** 
@@ -158,9 +156,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`size`               | [width, length, height] outside size of the box
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
@@ -177,7 +173,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLid() Example 1" src="images/cap_box/capboxlid.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLid(100, 50, 30);
+    CapBoxLid([100, 50, 30]);
 
 <br clear="all" /><br/>
 
@@ -186,7 +182,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLid() Example 2" src="images/cap_box/capboxlid_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLid(100, 50, 10);
+    CapBoxLid([100, 50, 10]);
 
 <br clear="all" /><br/>
 
@@ -195,7 +191,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLid() Example 3" src="images/cap_box/capboxlid_3.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLid(100, 50, 10, cap_height = 3);
+    CapBoxLid([100, 50, 10], cap_height = 3);
 
 <br clear="all" /><br/>
 
@@ -206,7 +202,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLid(100, 50, 10, cap_height = 3, lid_catch  = CATCH_BUMPS_LONG);
+    CapBoxLid([100, 50, 10], cap_height = 3, lid_catch  = CATCH_BUMPS_LONG);
 
 ---
 
@@ -214,7 +210,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLidWithCustomShape(100, 50);
+**Usage:** CapBoxLidWithCustomShape([100, 50, 20]);
 
 
 **Description:** 
@@ -226,9 +222,7 @@ child as the shape for repeating on the lid.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`size`               | [width, length, height] outside size of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
@@ -241,7 +235,8 @@ child as the shape for repeating on the lid.
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`inner_control`      | if the shape needs inner control (default false)
+`pattern_inner_control` | if the shape needs inner control (default false)
+`lid_catch`          | the type of catch to use (default [default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))
 
 **Example 1:** 
 
@@ -250,7 +245,7 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithCustomShape(100, 50, 30) {
+    CapBoxLidWithCustomShape([100, 50, 30]) {
       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
@@ -261,7 +256,7 @@ child as the shape for repeating on the lid.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLidWithLabelAndCustomShape(100, 50, text\\_str = "Frog");
+**Usage:** CapBoxLidWithLabelAndCustomShape([100, 50, 20], text\\_str = "Frog");
 
 
 **Description:** 
@@ -273,23 +268,23 @@ child as the shape for repeating on the lid.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`size`               | [width, length, height] outside size of the box
+`text_str`           | the string to use for the label
+`label_options`      | options for the label
+`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
-`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
-`text_str`           | the string to use for the label
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`lid_rounding`       | how much to round the edge of the lid (default wall_thickness / 2)
+`lid_inner_rounding` | how much to round the inside of the box
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`inner_control`      | if the shape needs inner control (default false)
+`pattern_inner_control` | if the shape needs inner control (default false)
+`lid_catch`          | the type of catch to use (default [default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))
 
 **Example 1:** 
 
@@ -298,7 +293,7 @@ child as the shape for repeating on the lid.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithLabelAndCustomShape(100, 50, 30, text_str = "Frog") {
+    CapBoxLidWithLabelAndCustomShape([100, 50, 30], text_str = "Frog") {
       ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SUPERSHAPE, shape_thickness = 2, supershape_m1 = 12, supershape_m2 = 12,
          supershape_n1 = 1, supershape_b = 1.5, shape_width = 15));
     }
@@ -309,7 +304,7 @@ child as the shape for repeating on the lid.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLidWithLabel(100, 50, text\\_str = "Frog");
+**Usage:** CapBoxLidWithLabel([100, 50, 20], text\\_str = "Frog");
 
 
 **Description:** 
@@ -320,28 +315,28 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
+`size`               | [width, length, height] outside size of the box
 `text_str`           | the string to use for the label
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
-`border`             | border of the item (default 2)
-`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`cap_height`         | height of the cap on the box (default 10)
+`layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`lid_rounding`       | how much to round the edge of the lid (default wall_thickness / 2)
+`lid_inner_rounding` | how much to round the inside of the box
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_catch`          | the type of catch to use (default [default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))
+`label_options`      | options for the label (default undef)
+`shape_options`      | options for the shape (default undef)
 
 **Example 1:** 
 
 <img align="left" alt="CapBoxLidWithLabel() Example 1" src="images/cap_box/capboxlidwithlabel.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, 30, text_str = "Frog");
+    CapBoxLidWithLabel([100, 50, 30], text_str = "Frog");
 
 <br clear="all" /><br/>
 
@@ -349,31 +344,22 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <img align="left" alt="CapBoxLidWithLabel() Example 2" src="images/cap_box/capboxlidwithlabel_2.png" width="320" height="240">
 
-    include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, 30, text_str = "Frog");
+<br clear="all" />
 
-<br clear="all" /><br/>
+    include <boardgame_toolkit.scad>
+    CapBoxLidWithLabel([100, 50, 30], text_str = "Frog", material_colour =
+    "lightblue", label_options=MakeLabelOptions(label_colour = "black"));
 
 **Example 3:** 
 
 <img align="left" alt="CapBoxLidWithLabel() Example 3" src="images/cap_box/capboxlidwithlabel_3.png" width="320" height="240">
-
-<br clear="all" />
-
-    include <boardgame_toolkit.scad>
-    CapBoxLidWithLabel(100, 50, 30, text_str = "Frog", material_colour =
-    "lightblue", label_options=MakeLabelOptions(label_colour = "black"));
-
-**Example 4:** 
-
-<img align="left" alt="CapBoxLidWithLabel() Example 4" src="images/cap_box/capboxlidwithlabel_4.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
     default_lid_shape_type = SHAPE_TYPE_CIRCLE;
     default_lid_shape_thickness = 1;
     default_lid_shape_width = 13;
     default_lid_layout_width = 10;
-    CapBoxLidWithLabel(120, 70, 30, text_str = "Cards");
+    CapBoxLidWithLabel([120, 70, 30], text_str = "Cards");
 
 <br clear="all" /><br/>
 
@@ -383,7 +369,7 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 **Topics:** [CapBox](Topics#capbox)
 
-**Usage:** CapBoxLidWithShape(100, 50);
+**Usage:** CapBoxLidWithShape([100, 50, 20]);
 
 
 **Description:** 
@@ -394,27 +380,28 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | outside width of the box
-`length`             | inside width of the box
-`height`             | outside height of the box
-`text_str`           | the string to use for the label
+`size`               | [width, length, height] outside size of the box
+`text_str`           | the string to use for the label (unused)
 `lid_boundary`       | boundary around the outside for the lid (default 10)
-`cap_height`         | height of the cap on the box (default 10)
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
-`finger_hold_height` | how heigh the finger hold bit it is (default 5)
+`cap_height`         | height of the cap on the box (default 10)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | extra spacing to apply between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
+`aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
+`lid_rounding`       | how much to round the edge of the lid (default wall_thickness / 2)
+`lid_inner_rounding` | how much to round the inside of the box
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_catch`          | the type of catch to use (default [default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))
+`shape_options`      | options for the shape (default undef)
+`label_options`      | options for the label (default undef)
 
 **Example 1:** 
 
 <img align="left" alt="CapBoxLidWithShape() Example 1" src="images/cap_box/capboxlidwithshape.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithShape(100, 50, 30);
+    CapBoxLidWithShape([100, 50, 30]);
 
 <br clear="all" /><br/>
 
@@ -423,7 +410,8 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLidWithShape() Example 2" src="images/cap_box/capboxlidwithshape_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithShape(100, 50, 30);
+    CapBoxLidWithShape([100, 50, 30], material_colour =
+    "lightblue");
 
 <br clear="all" /><br/>
 
@@ -432,21 +420,11 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 <img align="left" alt="CapBoxLidWithShape() Example 3" src="images/cap_box/capboxlidwithshape_3.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    CapBoxLidWithShape(100, 50, 30, material_colour =
-    "lightblue");
-
-<br clear="all" /><br/>
-
-**Example 4:** 
-
-<img align="left" alt="CapBoxLidWithShape() Example 4" src="images/cap_box/capboxlidwithshape_4.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
     default_lid_shape_type = SHAPE_TYPE_CIRCLE;
     default_lid_shape_thickness = 1;
     default_lid_shape_width = 13;
     default_lid_layout_width = 10;
-    CapBoxLidWithShape(120, 70, 30);
+    CapBoxLidWithShape([120, 70, 30]);
 
 <br clear="all" /><br/>
 

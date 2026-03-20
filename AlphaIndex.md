@@ -199,6 +199,7 @@ An index of Functions, Modules, and Constants by name.
 - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
 - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
 - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
+- [`PortugeseFlag()`](flags.scad#module-portugeseflag) Mod
 
 ## R
 

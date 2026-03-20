@@ -6,7 +6,7 @@
 
 ><code>label\_options=MakeLabelOptions( text\_length=50, label\_diff=[20, -20]));</code>  
 
-><code>label\_options=MakeLabelOptions( text\_length=50, label\_diff=[20, -20]));</code>  
+><code>label\_options=MakeLabelOptions(text\_length=50, label\_diff=[20, -20]));</code>  
 
 
 ## LibFile: base\_bgtk.scad
@@ -19,9 +19,9 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ### Section: Components
 
-><code>[RoundedBoxOnLength](components.scad#module-roundedboxonlength)(100, 50, 10, 5);</code>  
+><code>[RoundedBoxOnLength](components.scad#module-roundedboxonlength)([100, 50, 10], 5);</code>  
 
-><code>[RoundedBoxAllSides](components.scad#module-roundedboxallsides)(30,20,10,5);</code>  
+><code>[RoundedBoxAllSides](components.scad#module-roundedboxallsides)([30,20,10],5);</code>  
 
 ><code>[RoundedBoxGrid](components.scad#module-roundedboxgrid)(20,20,10,5, rows=2, cols=1);</code>  
 
@@ -40,17 +40,13 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ><code>[InsetLid](inset_box.scad#module-insetlid)(50, 100);</code>  
 
-><code>[InsetLidTabbed](inset_box.scad#module-insetlidtabbed)(30, 100);</code>  
+><code>[InsetLidTabbed](inset_box.scad#module-insetlidtabbed)([30, 100]);</code>  
 
-><code>[InsetLidTabbedWithLabel](inset_box.scad#module-insetlidtabbedwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_str</code>  
-><code>= "Trains");</code>  
+><code>[InsetLidTabbedWithLabel](inset_box.scad#module-insetlidtabbedwithlabel)(size = [100, 100], lid\_thickness = 3, text\_str = "Trains");</code>  
 
-><code>[MakeBoxWithInsetLidTabbed](inset_box.scad#module-makeboxwithinsetlidtabbed)(width = 30, length = 100, height = 20);</code>  
+><code>[MakeBoxWithInsetLidTabbed](inset_box.scad#module-makeboxwithinsetlidtabbed)(size = [30, 100, 20]);</code>  
 
-><code>[InsetLidRabbitClip](inset_box.scad#module-insetlidrabbitclip)(30, 100);</code>  
-
-><code>[InsetLidRabbitClipWithLabel](inset_box.scad#module-insetlidrabbitclipwithlabel)(width = 100, length = 100, lid\_thickness = 3,</code>  
-><code>text\_str = "Trains");</code>  
+><code>[InsetLidRabbitClipWithLabel](inset_box.scad#module-insetlidrabbitclipwithlabel)(size = [100, 100], lid\_thickness = 3, text\_str = "Trains");</code>  
 
 ><code>[MakeBoxWithInsetLidRabbitClip](inset_box.scad#module-makeboxwithinsetlidrabbitclip)(width = 30, length = 100, height = 20);</code>  
 
@@ -59,11 +55,11 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 
 ### Section: Labels
 
-><code>[MakeStripedGrid](labels.scad#module-makestripedgrid)(20,50);</code>  
+><code>[MakeStripedGrid](labels.scad#module-makestripedgrid)([20,50]);</code>  
 
-><code>[Make3dStripedGrid](labels.scad#module-make3dstripedgrid)(20,50);</code>  
+><code>[Make3dStripedGrid](labels.scad#module-make3dstripedgrid)([20,50]);</code>  
 
-><code>[MakeMainLidLabelSolid](labels.scad#module-makemainlidlabelsolid)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
+><code>[MakeMainLidLabelSolid](labels.scad#module-makemainlidlabelsolid)(size = [20, 80], lid\_thickness = 2, label="Australia", options=MakeLabelOptions());</code>  
 
 ><code>[MakeMainLidLabelStriped](labels.scad#module-makemainlidlabelstriped)(20, 80, 2, label="Australia", border = 2, offset = 4);</code>  
 
@@ -79,7 +75,7 @@ Constants: [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) 
 Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) [`default_lid_catch_type`](lids_base.scad#constant-default_lid_catch_type)
 ><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(path=square([100,50]), lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
 
-><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5);</code>  
+><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(size = [70, 50], lid\_thickness = 3, boundary = 10, radius = 5);</code>  
 
 ><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(square([50,20]), 3, 5, 10);</code>  
 
@@ -97,7 +93,7 @@ Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape
 Constants: [`default_lid_shape_width`](lids_base.scad#constant-default_lid_shape_width) [`default_lid_layout_width`](lids_base.scad#constant-default_lid_layout_width) [`default_lid_aspect_ratio`](lids_base.scad#constant-default_lid_aspect_ratio) [`default_lid_shape_thickness`](lids_base.scad#constant-default_lid_shape_thickness) [`default_lid_shape_rounding`](lids_base.scad#constant-default_lid_shape_rounding) [`default_lid_shape_type`](lids_base.scad#constant-default_lid_shape_type) [`default_lid_supershape_m1`](lids_base.scad#constant-default_lid_supershape_m1) [`default_lid_supershape_m2`](lids_base.scad#constant-default_lid_supershape_m2) [`default_lid_supershape_n1`](lids_base.scad#constant-default_lid_supershape_n1) [`default_lid_supershape_n2`](lids_base.scad#constant-default_lid_supershape_n2) [`default_lid_supershape_n3`](lids_base.scad#constant-default_lid_supershape_n3) [`default_lid_supershape_a`](lids_base.scad#constant-default_lid_supershape_a) [`default_lid_supershape_b`](lids_base.scad#constant-default_lid_supershape_b) [`default_lid_catch_type`](lids_base.scad#constant-default_lid_catch_type)
 ><code>[LidMeshDense](lids_base.scad#module-lidmeshdense)(path=square([100,50]), lid\_thickness = 3, boundary = 10, radius = 5, shape\_edges = 6);</code>  
 
-><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(width = 70, length = 50, lid\_thickness = 3, boundary = 10, radius = 5);</code>  
+><code>[LidMeshHex](lids_base.scad#module-lidmeshhex)(size = [70, 50], lid\_thickness = 3, boundary = 10, radius = 5);</code>  
 
 ><code>[LidMeshRepeating](lids_base.scad#module-lidmeshrepeating)(square([50,20]), 3, 5, 10);</code>  
 
@@ -118,13 +114,13 @@ Constants: [`australia_map_length`](shapes.scad#constant-australia_map_length) [
 
 ### Section: SlidingBox
 
-><code>[SlidingLid](sliding_box.scad#module-slidinglid)(width=10, length=30, lid\_thickness=3, wall\_thickness = 2, size\_spacing = 0.2);</code>  
+><code>[SlidingLid](sliding_box.scad#module-slidinglid)(size=[10, 30], lid\_thickness=3, wall\_thickness = 2, size\_spacing = 0.2);</code>  
 
-><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(width = 100, length = 100, lid\_thickness = 3, text\_str</code>  
+><code>[SlidingBoxLidWithLabel](sliding_box.scad#module-slidingboxlidwithlabel)(size = [100, 100], lid\_thickness = 3, text\_str</code>  
 ><code>= "Trains");</code>  
 
-><code>[SlidingBoxLidWithShape](sliding_box.scad#module-slidingboxlidwithshape)(width = 100, length = 100, lid\_thickness = 3);</code>  
+><code>[SlidingBoxLidWithShape](sliding_box.scad#module-slidingboxlidwithshape)(size = [100, 100], lid\_thickness = 3);</code>  
 
-><code>[MakeBoxWithSlidingLid](sliding_box.scad#module-makeboxwithslidinglid)(50,100,20);</code>  
+><code>[MakeBoxWithSlidingLid](sliding_box.scad#module-makeboxwithslidinglid)([50, 100, 20]);</code>  
 
 
