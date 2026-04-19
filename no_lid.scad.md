@@ -72,7 +72,7 @@ to make the corners work
 `make_finger_x`      | makes finger dip on the x axis
 `make_finger_y`      | makes finger dip on the y axis
 `finger_hole_size`   | size of the finger dip (default 20)
-`hollow`             | make the inside hollow (default false)
+`offset_sweep_options` | the options to use in the offset_sweep hollow box ({ offset = "round", check_valid: true, quality: 1, steps: 16}})
 
 **Example 1:** 
 
@@ -111,6 +111,7 @@ finger wall holes on the side of the box at the correct direction and length.
 `height`             | the height of the box
 `make_finger_x`      | makes finger dip on the x axis
 `make_finger_y`      | makes finger dip on the y axis
+`wall_thickness`     | thickness of the walls
 
 **Example 1:** 
 

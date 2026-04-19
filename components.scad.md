@@ -25,6 +25,7 @@ To use, add the following lines to the beginning of your file:
     - [`RegularPolygonGrid()`](#module-regularpolygongrid)
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
     - [`HexGridWithCutouts()`](#module-hexgridwithcutouts)
+    - [`FingerHoleWall()`](#module-fingerholewall)
     - [`FingerHoleBase()`](#module-fingerholebase)
 
 2. [Section: Curves](#section-curves)
@@ -183,6 +184,7 @@ Creates a regular polygon with specific height/width and number of edges.
 `finger_hole_height` | height of the finger holes
 `finger_hole_radius` | the radius of the finger holes
 `rounding`           | rounding to apply to the polygon edges (default 0)
+`radius`             | radius of the object
 
 **Example 1:** 
 
@@ -272,6 +274,7 @@ The holes are at:
 `chamfer`            | chamfer to use on the hole edges
 `edges`              | which edges to round/chamfer
 `anchor`             | BOSL2 anchor
+`finger_hole_radius` | radius of the finger hole
 
 **Example 1:** 
 
@@ -377,7 +380,6 @@ conjuction with [`RegularPolygon()`](#module-regularpolygon)
 `cols`               | number of cols to generate
 `shape_edges`        | number of edges for the polygon (default 6)
 `inner_control`      | if the layout is controlled by the client (default false)
-`spacing`            | spacing between shapres
 
 **Example 1:** 
 
@@ -425,6 +427,50 @@ inside the box.
 
     include <boardgame_toolkit.scad>
     HexGridWithCutouts(rows = 4, cols = 3, height = 10, spacing = 0, push_block_height = 1, tile_width = 29);
+
+---
+
+### Module: FingerHoleWall()
+
+**Topics:** [FingerHole](Topics#fingerhole)
+
+**Description:** 
+
+Creater a finger hole cutout with nice rounded edges at the top and a cylinder of the
+specified radius at the bottom.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the finger hole
+`height`             | height of the finger hole
+`depth_of_hole`      | how deep to make the cut through the wall (default 6)
+`rounding_radius`    | how round to make the top in the wall (default 3)
+`orient`             | orientation of the hole (default UP)
+`spin`               | spin of the hole (default 0)
+`material_colour`    | the material colour to use (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`rounding_edge`      | how much to round the edge to the wall (default 0)
+`round_front`        | how much to round the front
+`round_back`         | how much to round the back
+
+**Example 1:** 
+
+<img align="left" alt="FingerHoleWall() Example 1" src="images/components/fingerholewall.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    FingerHoleWall(10, 20)
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="FingerHoleWall() Example 2" src="images/components/fingerholewall_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    FingerHoleWall(10, 9)
+
+<br clear="all" /><br/>
 
 ---
 

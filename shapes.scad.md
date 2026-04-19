@@ -210,9 +210,9 @@ A 2d sledgehammer shape.
 `length`             | length of the cross bpw.
 `width`              | width of the cross bow
 `handle_width`       | width of the handle bit (default width/4)
-`head_lenght`        | length of the head (default length/3.5)
 `rounding_head`      | rounding amoubnt on the head (default width/5)
 `rounding_handle`    | rounding amount on the handle (default width/10)
+`head_length`        | length of the head
 
 **Example 1:** 
 
@@ -350,7 +350,7 @@ An nice 2d bag outline shape.
 `main_round_diameter` | round diameter of the middle bulge bit (default size/2)
 `neck_width`         | width of the neck of the bag (default size/6)
 `line_width`         | width of the line to use for the outline
-`line_width`         | width of the line to use for the outline
+`rope_length`        | length of the rope
 
 **Example 1:** 
 
@@ -691,16 +691,6 @@ Makes a nice 2d saw blade.
 -------------------- | ------------
 `size`               | size of the saw blade
 `inner_spindle_size` | size of the inside spindle (default size/10)
-`outer_width`        | width of the outline (default 1)
-
-**Example 1:** 
-
-<img align="left" alt="SawBlade2d() Example 1" src="images/shapes/sawblade2d.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    SawBlade2d(50);
-
-<br clear="all" /><br/>
 
 ---
 
@@ -716,6 +706,7 @@ Makes a nice 2d saw blade.
 -------------------- | ------------
 `size`               | size of the saw blade
 `inner_spindle_size` | size of the inside spindle (default size/10)
+`outer_width`        | outer width of the shape
 
 **Example 1:** 
 
@@ -968,8 +959,6 @@ https://www.thingiverse.com/thing:641665/files
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `width`              | The width of the cloud. This also determine the height, because the height is half the width.
-`height`             | Height of the object.
-`line_width`         | width of the outside line (0 if no line)
 
 **Example 1:** 
 

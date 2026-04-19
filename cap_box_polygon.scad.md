@@ -106,7 +106,6 @@ deal with the box sizes.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickess of the walls in the lid (default wall_thickness / 2)
 `finger_hold_height` | how heigh the finger hold bit it is (default 5)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
@@ -114,6 +113,7 @@ deal with the box sizes.
 `positive_negative_children` | the list of children to be positive and negative
 `lid_catch`          | [CATCH\_NONE](base_bgtk.scad#constant-catch_none) - no catch, [CATCH\_LONG](base_bgtk.scad#constant-catch_long) - length catch, [CATCH\_SHORT](base_bgtk.scad#constant-catch_short) - width catch (default
 `[default\_lid\_catch\_type](lids_base.scad#constant-default_lid_catch_type))`
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
 
@@ -164,12 +164,12 @@ Lid for a cap box, small cap to go on the box with finger cutouts.
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickness of the walls in the lid (default wall_thickness / 2)
 `lid_rounding`       | how much to round the edge of the lid (default wall_thickness / 2)
 `lid_inner_rounding` | how much to round the inside of the box (default calc_lid_wall_thickness/2)
-`lid_catch`          | the type of catch to use
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`offset_sweep_options` | the options to use in the offset_sweep hollow box ({ offset = "round", check_valid: true, quality: 1, steps: 16}})
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
 
@@ -217,13 +217,11 @@ child as the shape for repeating on the lid.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`psth`               | the path for the outside of the box
 `height`             | outside height of the box
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `cap_height`         | height of the cap on the box (default 10)
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_wall_thickness` | the thickness of the walls in the lid (default wall_thickness / 2)
 `text_str`           | the string to use for the label
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
@@ -234,6 +232,10 @@ child as the shape for repeating on the lid.
 `pattern_inner_control` | if the shape needs inner control (default false)
 `label_options`      | options for the label
 `label_background_colour` | the colour of the label background
+`path`               | the path of the polygon to use
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`lid_rounding`       | how much to round the edge of the lid
+`lid_inner_rounding` | how much to round the inside of the box
 
 **Example 1:** 
 

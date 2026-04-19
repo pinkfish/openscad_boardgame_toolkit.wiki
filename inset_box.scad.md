@@ -415,9 +415,6 @@ deal with the box sizes.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the box (outside width)
-`length`             | length of the box (outside length)
-`height`             | height of the box (outside height)
 `wall_thickness`     | how thick the walls are (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `lid_thickness`      | how hight the lid is (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `tab_height`         | how heigh to make the tabs (default 6)
@@ -436,6 +433,9 @@ deal with the box sizes.
 `positive_only_children` | the list of children to be positive only
 `positive_negative_children` | the list of children to be positive and negative
 `positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
+`size`               | the size of the object [width, length, height]
+`rabbit_thickness`   | thickness of the rabbit edge
+`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 
 **Example 1:** 
 

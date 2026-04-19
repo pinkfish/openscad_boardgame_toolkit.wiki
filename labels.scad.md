@@ -64,9 +64,8 @@ Creates a background striped grid, this is used in the label space generation.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the grid space
-`length`             | length of the grid space
 `bar_width`          | width of the bars (default 1)
+`size`               | the size of the object [width, length, height]
 
 **Example 1:** 
 
@@ -95,10 +94,11 @@ Creates a background striped grid, this is used in the label space generation.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the grid space
-`length`             | length of the grid space
 `bar_width_top`      | width of the bars (default 1)
 `bar_width_bottom`   | height of the bar (default bar_width_top)
+`size`               | the size of the object [width, length, height]
+`height`             | the height to use
+`spacing`            | spacing between elements
 
 **Example 1:** 
 
@@ -191,11 +191,10 @@ or solid grid in the background to keep the label in place.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the label section
-`length`             | length of the label section
 `lid_thickness`      | height of the lid/label
 `label`              | the text of the label
 `options`            | the options associated with the labels
+`size`               | the size of the object [width, length, height]
 
 **Example 1:** 
 
@@ -299,11 +298,10 @@ Makes a label with just the text and no frame.
 
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
-`width`              | width of the box without the walls
-`length`             | length of the box without the walls
 `lid_thickness`      | height of the lid/label
 `label`              | the text of the label
 `options`            | the options associated with the labels
+`size`               | the size of the object [width, length, height]
 
 **Example 1:** 
 

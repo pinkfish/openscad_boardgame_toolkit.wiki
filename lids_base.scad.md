@@ -29,6 +29,7 @@ To use, add the following lines to the beginning of your file:
     - [`LidMeshHex()`](#module-lidmeshhex)
     - [`LidMeshRepeating()`](#module-lidmeshrepeating)
     - [`LidMeshBasic()`](#module-lidmeshbasic)
+    - [`internal_build_lid()`](#module-internal_build_lid)
     - [`SlidingLidFingernail()`](#module-slidinglidfingernail)
     - [`MakeLidTab()`](#module-makelidtab)
     - [`MakeTabs()`](#module-maketabs)
@@ -314,6 +315,8 @@ Sets $layout_width as the layout width
 
 ### Module: LidMeshBasic()
 
+**Topics:** [PatternFill](Topics#patternfill)
+
 **Description:** 
 
 Creates a lid mesh with a set of known shapes.  The width is the width of the shape
@@ -505,6 +508,24 @@ non-dense layouts.
 
 ---
 
+### Module: internal\_build\_lid()
+
+**Topics:** [PatternFill](Topics#patternfill)
+
+**Description:** 
+
+Used to build lids internally.  Does a mapping of all children to carve
+out holes in all of them so they match nicely in the object.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`lid_thickness`      | thickness of the lid
+`size_spacing`       | spacing between pieces
+
+---
+
 ### Module: SlidingLidFingernail()
 
 **Topics:** [SlidingBox](Topics#slidingbox), [SlidingLid](Topics#slidinglid)
@@ -623,6 +644,7 @@ Makes a label to put into the lid in the right place with the right rotation.
 `size`               | [x,y] inside width of the lid
 `options`            | the options for the label
 `lid_thickness`      | thickness of the lid
+`text_str`           | the string to use for the label
 
 **Example 1:** 
 
