@@ -120,7 +120,7 @@ finger wall holes on the side of the box at the correct direction and length.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, make_finger_x=true);
+    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, make_finger_x=true, wall_thickness=2);
 
 **Example 2:** 
 
@@ -129,7 +129,7 @@ finger wall holes on the side of the box at the correct direction and length.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, make_finger_y=true);
+    FingerHoleWallSegment([[0,0], [50,50]], finger_hole_size=5, finger_hole_height=4, height=7, make_finger_y=true, wall_thickness=2);
 
 ---
 

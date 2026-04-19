@@ -187,6 +187,7 @@ Various modules to generate board game inserts.
     - [`RegularPolygonGrid()`](components.scad#module-regularpolygongrid) Mod
     - [`RegularPolygonGridDense()`](components.scad#module-regularpolygongriddense) Mod
     - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
+    - [`FingerHoleWall()`](components.scad#module-fingerholewall) Mod
     - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
     
 - [Curves](components.scad#section-curves)  
@@ -236,6 +237,9 @@ Hinge box pieces for the hinge boxes.
     - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
     - [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
     - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
+    - [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
+    - [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
+    - [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
     
 
 ## 10. [inset\_box.scad](inset_box.scad)
@@ -290,6 +294,7 @@ Shared lid pieces for making lids.
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
     - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
+    - [`internal_build_lid()`](lids_base.scad#module-internal_build_lid) Mod
     - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
     - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
     - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
@@ -320,6 +325,7 @@ Shared lid pieces for making lids.
     - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
     - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
     - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
+    - [`internal_build_lid()`](lids_base.scad#module-internal_build_lid) Mod
     - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
     - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
     - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod

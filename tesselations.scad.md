@@ -121,6 +121,7 @@ Creates a single escher lizard with an outline.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | the size of the lizard
+`thickness`          | the thickness to use
 
 **Example 1:** 
 
@@ -184,6 +185,7 @@ Creates an escher lizard blob that can be repeated.
 `cols`               | number of columns to generate
 `size`               | the size of the lizard
 `thickness`          | the thickness of the lines
+`outer_offset`       | offset for the outer edge
 
 **Example 1:** 
 

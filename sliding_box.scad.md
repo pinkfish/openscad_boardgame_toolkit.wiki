@@ -47,6 +47,7 @@ to insert.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_chamfer`        | how much to chamfer the lid
 
 **Example 1:** 
 
@@ -97,6 +98,8 @@ child as the shape for repeating on the lid and the rest as children for the lid
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_chamfer`        | how much to chamfer the lid
+`pattern_inner_control` | if the shape needs inner control (default false)
 
 **Example 1:** 
 
@@ -142,6 +145,8 @@ child as the shape for repeating on the lid.
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
+`lid_chamfer`        | how much to chamfer the lid
+`pattern_inner_control` | if the shape needs inner control (default false)
 
 **Example 1:** 
 
@@ -188,6 +193,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
 `shape_options`      | options for the shape (default undef)
+`lid_chamfer`        | how much to chamfer the lid
 
 **Example 1:** 
 
@@ -229,6 +235,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `shape_options`      | options for the shape (default undef)
+`lid_chamfer`        | how much to chamfer the lid
 
 **Example 1:** 
 
@@ -275,6 +282,7 @@ deal with the box sizes.
 `positive_only_children` | the list of children to be positive only
 `positive_negative_children` | the list of children to be positive and negative
 `positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
+`size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 
 **Example 1:** 
 

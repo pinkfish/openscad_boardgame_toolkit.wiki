@@ -133,6 +133,7 @@ Makes a nice d10 shape for use in games.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | the diameter of the dice, it fits inside this sphere.
+`length_mod`         | modification to the length of the trapezohedron (default 0).
 
 **Example 1:** 
 

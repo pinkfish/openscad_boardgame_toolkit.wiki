@@ -80,7 +80,6 @@ Make a box with a slip lid, a lid that slips over the outside of a box.
 `size`               | [width, length, height] outside size of the lid
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
 `finger_hole_length` | finger hole on the length side (default6 false)
 `finger_hole_width`  | finger hole on the width side (default true)
 `size_spacing`       | how much to offset the pieces by to give some wiggle room (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
@@ -121,7 +120,6 @@ child as the shape for repeating on the lid.
 `text_str`           | the string to use for the label
 `lid_boundary`       | boundary around the outside for the lid (default 10)
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
-`size_sizeing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `text_str`           | the string to use for the label
 `layout_width`       | the width of the layout pieces (default [default\_lid\_layout\_width](lids_base.scad#constant-default_lid_layout_width))
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
@@ -137,6 +135,8 @@ child as the shape for repeating on the lid.
 `pattern_inner_control` | if the pattern needs inner control (default false)
 `label_options`      | options for the label (default undef)
 `foot`               | size of the foot on the box.
+`lid_thickness`      | thickness of the lid
+`wall_thickness`     | thickness of the walls
 
 **Example 1:** 
 

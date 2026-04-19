@@ -92,8 +92,10 @@ An index of Functions, Modules, and Constants by name.
 
 ## F
 
+- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
+- [`FingerHoleWall()`](components.scad#module-fingerholewall) Mod
 - [`FingerHoleWallSegment()`](no_lid.scad#module-fingerholewallsegment) Mod
 - [`FingerHoleWallSegmentCutout()`](slipover_path_box.scad#module-fingerholewallsegmentcutout) Mod
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
@@ -128,6 +130,7 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetLidTabbed()`](inset_box.scad#module-insetlidtabbed) Mod
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
+- [`internal_build_lid()`](lids_base.scad#module-internal_build_lid) Mod
 - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
 
 ## L
@@ -154,6 +157,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
 - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
+- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
@@ -169,6 +173,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
 - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
 - [`MakeLabelOptions()`](labels.scad#function-makelabeloptions) Func
+- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod

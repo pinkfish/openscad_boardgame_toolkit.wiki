@@ -75,6 +75,7 @@ deal with the box sizes.
 `fill_middle`        | if the middle of the lid should be filled (default true)
 `lid_rounding`       | how much rounding on the edge of the lid (default top_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`lid_roudning`       | how much to round the edge of the lid
 
 **Example 1:** 
 
@@ -117,6 +118,7 @@ child as the shape for repeating on the lid.
 `pattern_inner_control` | if the pattern needs inner control (default false)
 `label_options`      | options for the label (default undef)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`font`               | the font to use for the label
 
 **Example 1:** 
 

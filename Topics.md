@@ -2,6 +2,8 @@
 
 An index of topics, with related functions, modules, and constants.
 
+**B**: [Boxes](#boxes)
+
 **C**: [CapBox](#capbox), [CapLid](#caplid)
 
 **D**: [Dice](#dice), [Dividers](#dividers)
@@ -23,6 +25,11 @@ An index of topics, with related functions, modules, and constants.
 **S**: [Slicing](#slicing), [SlidingBox](#slidingbox), [SlidingCatch](#slidingcatch), [SlidingLid](#slidinglid), [SlipoverBox](#slipoverbox)
 
 **T**: [TabbedBox](#tabbedbox), [TabbedLid](#tabbedlid)
+
+### Boxes
+
+- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
+- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
 
 ### CapBox
 
@@ -58,6 +65,7 @@ An index of topics, with related functions, modules, and constants.
 ### FingerHole
 
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
+- [`FingerHoleWall()`](components.scad#module-fingerholewall) Mod
 
 ### Flags
 
@@ -79,15 +87,19 @@ An index of topics, with related functions, modules, and constants.
 
 ### HingeBox
 
+- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 
 ### Hinges
 
+- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
 - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
 - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
 - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
+- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
+- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
 
 ### Label
 
@@ -110,6 +122,8 @@ An index of topics, with related functions, modules, and constants.
 
 ### PatternFill
 
+- [`internal_build_lid()`](lids_base.scad#module-internal_build_lid) Mod
+- [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
 - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod

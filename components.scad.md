@@ -459,7 +459,7 @@ specified radius at the bottom.
 <img align="left" alt="FingerHoleWall() Example 1" src="images/components/fingerholewall.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    FingerHoleWall(10, 20)
+    FingerHoleWall(10, 20);
 
 <br clear="all" /><br/>
 
@@ -468,7 +468,7 @@ specified radius at the bottom.
 <img align="left" alt="FingerHoleWall() Example 2" src="images/components/fingerholewall_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    FingerHoleWall(10, 9)
+    FingerHoleWall(10, 9);
 
 <br clear="all" /><br/>
 

@@ -292,7 +292,7 @@ mess with the hinges.
 <img align="left" alt="FilamentBoxInsideMask() Example 1" src="images/hinge_box/filamentboxinsidemask.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    FilamentBoxInsideMask([100, 20, 6, 0.5]);
+    FilamentBoxInsideMask([100, 20, 10]);
 
 <br clear="all" /><br/>
 
