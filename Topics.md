@@ -4,11 +4,11 @@ An index of topics, with related functions, modules, and constants.
 
 **B**: [Boxes](#boxes)
 
-**C**: [CapBox](#capbox), [CapLid](#caplid)
+**C**: [CapBox](#capbox), [CapLid](#caplid), [CardLibrary](#cardlibrary)
 
 **D**: [Dice](#dice), [Dividers](#dividers)
 
-**F**: [FingerHole](#fingerhole), [Flags](#flags)
+**F**: [FilamentHingeBox](#filamenthingebox), [FilamentHinges](#filamenthinges), [FingerHole](#fingerhole), [Flags](#flags)
 
 **G**: [Grid](#grid)
 
@@ -28,8 +28,12 @@ An index of topics, with related functions, modules, and constants.
 
 ### Boxes
 
-- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
-- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
+- [`FilamentBoxInsideMask()`](filament_hinge_box.scad#module-filamentboxinsidemask) Mod
+- [`FilamentHingeBoxLidWithCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithcustomshape) Mod
+- [`FilamentHingeBoxLidWithLabel()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabel) Mod
+- [`FilamentHingeBoxLidWithLabelAndCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabelandcustomshape) Mod
+- [`FilamentHingeBoxLidWithShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithshape) Mod
+- [`MakeLidForFilamentBox()`](filament_hinge_box.scad#module-makelidforfilamentbox) Mod
 
 ### CapBox
 
@@ -48,6 +52,25 @@ An index of topics, with related functions, modules, and constants.
 
 - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
 
+### CardLibrary
+
+- [`CardLibraryBoxLid()`](card_library.scad#module-cardlibraryboxlid) Mod
+- [`CardLibraryBoxLidWithCustomShape()`](card_library.scad#module-cardlibraryboxlidwithcustomshape) Mod
+- [`CardLibraryBoxLidWithLabel()`](card_library.scad#module-cardlibraryboxlidwithlabel) Mod
+- [`CardLibraryBoxLidWithShape()`](card_library.scad#module-cardlibraryboxlidwithshape) Mod
+- [`CardLibrarySize()`](card_library.scad#function-cardlibrarysize) Func
+- [`CardSleeveForLibrary()`](card_library.scad#module-cardsleeveforlibrary) Mod
+- [`InternalBarriers()`](card_library.scad#function-internalbarriers) Func
+- [`MakeAllSleeves()`](card_library.scad#module-makeallsleeves) Mod
+- [`MakeCardLibraryBox()`](card_library.scad#module-makecardlibrarybox) Mod
+- [`MakeCardSize()`](card_library.scad#function-makecardsize) Func
+- [`SleeveSize()`](card_library.scad#function-sleevesize) Func
+- [`SleeveSizeWidth()`](card_library.scad#function-sleevesizewidth) Func
+- [`SlidingChannel()`](card_library.scad#module-slidingchannel) Mod
+- [`SlidingLatch()`](card_library.scad#module-slidinglatch) Mod
+- [`sumVec()`](card_library.scad#function-sumvec) Func
+- [`TotalCards()`](card_library.scad#function-totalcards) Func
+
 ### Dice
 
 - [`Dodecahedron()`](shapes3d.scad#module-dodecahedron) Mod
@@ -61,6 +84,15 @@ An index of topics, with related functions, modules, and constants.
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
+
+### FilamentHingeBox
+
+- [`HingeOptions()`](filament_hinge_box.scad#function-hingeoptions) Func
+- [`MakeBoxWithFilamentHingeLid()`](filament_hinge_box.scad#module-makeboxwithfilamenthingelid) Mod
+
+### FilamentHinges
+
+- [`FilamentBoxInsideMask()`](filament_hinge_box.scad#module-filamentboxinsidemask) Mod
 
 ### FingerHole
 
@@ -87,19 +119,38 @@ An index of topics, with related functions, modules, and constants.
 
 ### HingeBox
 
-- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 
 ### Hinges
 
-- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
+- [`CardLibraryBoxLid()`](card_library.scad#module-cardlibraryboxlid) Mod
+- [`CardLibraryBoxLidWithCustomShape()`](card_library.scad#module-cardlibraryboxlidwithcustomshape) Mod
+- [`CardLibraryBoxLidWithLabel()`](card_library.scad#module-cardlibraryboxlidwithlabel) Mod
+- [`CardLibraryBoxLidWithShape()`](card_library.scad#module-cardlibraryboxlidwithshape) Mod
+- [`CardLibrarySize()`](card_library.scad#function-cardlibrarysize) Func
+- [`CardSleeveForLibrary()`](card_library.scad#module-cardsleeveforlibrary) Mod
+- [`FilamentHingeBoxLidWithCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithcustomshape) Mod
+- [`FilamentHingeBoxLidWithLabel()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabel) Mod
+- [`FilamentHingeBoxLidWithLabelAndCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabelandcustomshape) Mod
+- [`FilamentHingeBoxLidWithShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithshape) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
 - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
 - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
+- [`HingeOptions()`](filament_hinge_box.scad#function-hingeoptions) Func
 - [`InsetHinge()`](hinge_box.scad#module-insethinge) Mod
-- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
+- [`InternalBarriers()`](card_library.scad#function-internalbarriers) Func
+- [`MakeAllSleeves()`](card_library.scad#module-makeallsleeves) Mod
+- [`MakeBoxWithFilamentHingeLid()`](filament_hinge_box.scad#module-makeboxwithfilamenthingelid) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
-- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
+- [`MakeCardLibraryBox()`](card_library.scad#module-makecardlibrarybox) Mod
+- [`MakeCardSize()`](card_library.scad#function-makecardsize) Func
+- [`MakeLidForFilamentBox()`](filament_hinge_box.scad#module-makelidforfilamentbox) Mod
+- [`SleeveSize()`](card_library.scad#function-sleevesize) Func
+- [`SleeveSizeWidth()`](card_library.scad#function-sleevesizewidth) Func
+- [`SlidingChannel()`](card_library.scad#module-slidingchannel) Mod
+- [`SlidingLatch()`](card_library.scad#module-slidinglatch) Mod
+- [`sumVec()`](card_library.scad#function-sumvec) Func
+- [`TotalCards()`](card_library.scad#function-totalcards) Func
 
 ### Label
 
@@ -137,6 +188,7 @@ An index of topics, with related functions, modules, and constants.
 
 ### Recess
 
+- [`HexBoxDivisions()`](components.scad#module-hexboxdivisions) Mod
 - [`RegularPolygon()`](components.scad#module-regularpolygon) Mod
 - [`RoundedBoxAllSides()`](components.scad#module-roundedboxallsides) Mod
 - [`RoundedBoxGrid()`](components.scad#module-roundedboxgrid) Mod

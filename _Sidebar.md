@@ -12,6 +12,7 @@
 
 - [cap\_box.scad](cap_box.scad)
 - [cap\_box\_polygon.scad](cap_box_polygon.scad)
+- [filament\_hinge\_box.scad](filament_hinge_box.scad)
 - [hinge\_box.scad](hinge_box.scad)
 - [inset\_box.scad](inset_box.scad)
 - [magnetic\_box.scad](magnetic_box.scad)
@@ -43,6 +44,10 @@
 **Slicing:** 
 
 - [slicing.scad](slicing.scad)
+
+**CardLibrary:** 
+
+- [card\_library.scad](card_library.scad)
 
 **Miscellaneous:** 
 

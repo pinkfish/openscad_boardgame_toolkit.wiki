@@ -13,6 +13,7 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Components](#section-components)
+    - [`HexBoxDivisions()`](#module-hexboxdivisions)
     - [`RoundedBoxOnLength()`](#module-roundedboxonlength)
     - [`RoundedBoxAllSides()`](#module-roundedboxallsides)
     - [`RoundedBoxGrid()`](#module-roundedboxgrid)
@@ -31,11 +32,50 @@ To use, add the following lines to the beginning of your file:
 2. [Section: Curves](#section-curves)
     - [`HilbertCurve()`](#module-hilbertcurve)
 
+3. [Section: Magnets](#section-magnets)
+    - [`MAGNET_SLOT_TYPE_NONE`](#constant-magnet_slot_type_none)
+    - [`MAGNET_SLOT_TYPE_ROUND`](#constant-magnet_slot_type_round)
+    - [`MAGNET_SLOT_TYPE_RECT`](#constant-magnet_slot_type_rect)
+    - [`MagnetSlot`](#module-magnetslot)
+
 
 ## Section: Components
 
 Building blocks to make all the rest of the items from.  This has all the basic parts of the board game
 toolkit for making polygons and laying them out.
+
+### Module: HexBoxDivisions()
+
+**Topics:** [Recess](Topics#recess)
+
+**Usage:** 
+
+- HexBoxDivisions([100, 50, 10], 5);
+
+**Description:** 
+
+Creates a box with divisions inside for hex shaped tiles.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`width`              | width of the box
+`height`             | height of the box
+`num_sides`          | number of sides of the polygon (default 6)
+`divisions`          | number of divisions to make
+`wall_thickness`     | thickness of the walls (default default_wall_thickness)
+
+**Example 1:** 
+
+<img align="left" alt="HexBoxDivisions() Example 1" src="images/components/hexboxdivisions.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    HexBoxDivisions(width=100, num_sides=6, height=10, divisions=2);
+
+---
 
 ### Module: RoundedBoxOnLength()
 
@@ -548,6 +588,72 @@ Generates a hilbert curve for uses in board games.
     HilbertCurve(3, 100);
 
 <br clear="all" /><br/>
+
+---
+
+## Section: Magnets
+
+
+### Constant: MAGNET\_SLOT\_TYPE\_NONE
+
+**Description:** 
+
+No magnet slot
+
+---
+
+### Constant: MAGNET\_SLOT\_TYPE\_ROUND
+
+**Description:** 
+
+Round magnet slot
+
+---
+
+### Constant: MAGNET\_SLOT\_TYPE\_RECT
+
+**Description:** 
+
+Rectangular magnet slot
+
+---
+
+### Module: MagnetSlot
+
+**Description:** 
+
+Creates a slot for a magnet of a given size and type.  The width will be widened
+a bit based ohn the slot offsets while the height should be press fit and the
+length won't change.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | size of the magnet (width, length, height)
+`magnet_type`        | type of the magnet
+`orient`             | orintation of the slot, from BOSL2 (default UP)
+`spin`               | spin of the slot, from BOSL2 (default 0)
+`slot_offsets`       | offsets for the slot, how much space to put around the slot for the magnet
+`height_of_slot`     | height of the slot
+
+**Example 1:** 
+
+<img align="left" alt="MagnetSlot Example 1" src="images/components/magnetslot.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MagnetSlot(size = [10, 10, 2], magnet_type = MAGNET_SLOT_TYPE_ROUND);
+
+**Example 2:** 
+
+<img align="left" alt="MagnetSlot Example 2" src="images/components/magnetslot_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MagnetSlot(size = [10, 10, 2], magnet_type = MAGNET_SLOT_TYPE_RECT);
 
 ---
 

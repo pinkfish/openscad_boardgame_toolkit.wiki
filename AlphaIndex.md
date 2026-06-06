@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [E](#e)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)  [W](#w)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [E](#e)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [Q](#q)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)  [W](#w)
 
 ## A
 
@@ -32,6 +32,12 @@ An index of Functions, Modules, and Constants by name.
 - [`CapPathBoxLid()`](cap_box_polygon.scad#module-cappathboxlid) Mod
 - [`CapPathBoxLidWithLabel()`](cap_box_polygon.scad#module-cappathboxlidwithlabel) Mod
 - [`CapPathBoxLidWithLabelAndCustomShape()`](cap_box_polygon.scad#module-cappathboxlidwithlabelandcustomshape) Mod
+- [`CardLibraryBoxLid()`](card_library.scad#module-cardlibraryboxlid) Mod
+- [`CardLibraryBoxLidWithCustomShape()`](card_library.scad#module-cardlibraryboxlidwithcustomshape) Mod
+- [`CardLibraryBoxLidWithLabel()`](card_library.scad#module-cardlibraryboxlidwithlabel) Mod
+- [`CardLibraryBoxLidWithShape()`](card_library.scad#module-cardlibraryboxlidwithshape) Mod
+- [`CardLibrarySize()`](card_library.scad#function-cardlibrarysize) Func
+- [`CardSleeveForLibrary()`](card_library.scad#module-cardsleeveforlibrary) Mod
 - [`CATCH_ALL`](base_bgtk.scad#constant-catch_all) Const
 - [`CATCH_BUMPS_LONG`](base_bgtk.scad#constant-catch_bumps_long) Const
 - [`CATCH_BUMPS_SHORT`](base_bgtk.scad#constant-catch_bumps_short) Const
@@ -50,6 +56,9 @@ An index of Functions, Modules, and Constants by name.
 
 - [`D20Outline2d()`](shapes.scad#module-d20outline2d) Mod
 - [`default_floor_thickness`](base_bgtk.scad#constant-default_floor_thickness) Const
+- [`default_hinge_hole_diameter`](base_bgtk.scad#constant-default_hinge_hole_diameter) Const
+- [`default_hinge_pin_slop`](base_bgtk.scad#constant-default_hinge_pin_slop) Const
+- [`default_hinge_thickness`](base_bgtk.scad#constant-default_hinge_thickness) Const
 - [`default_label_background_colour`](base_bgtk.scad#constant-default_label_background_colour) Const
 - [`default_label_colour`](base_bgtk.scad#constant-default_label_colour) Const
 - [`default_label_font`](base_bgtk.scad#constant-default_label_font) Const
@@ -72,7 +81,9 @@ An index of Functions, Modules, and Constants by name.
 - [`default_lid_thickness`](base_bgtk.scad#constant-default_lid_thickness) Const
 - [`default_material_colour`](base_bgtk.scad#constant-default_material_colour) Const
 - [`default_positive_colour`](base_bgtk.scad#constant-default_positive_colour) Const
+- [`default_print_in_place_offset`](base_bgtk.scad#constant-default_print_in_place_offset) Const
 - [`default_slicing_layer_height`](base_bgtk.scad#constant-default_slicing_layer_height) Const
+- [`default_stackable_thickness`](base_bgtk.scad#constant-default_stackable_thickness) Const
 - [`default_voronoi_seed`](base_bgtk.scad#constant-default_voronoi_seed) Const
 - [`default_wall_thickness`](base_bgtk.scad#constant-default_wall_thickness) Const
 - [`DefaultValue()`](base_bgtk.scad#function-defaultvalue) Func
@@ -92,11 +103,14 @@ An index of Functions, Modules, and Constants by name.
 
 ## F
 
-- [`FilamentBoxInsideMask()`](hinge_box.scad#module-filamentboxinsidemask) Mod
+- [`FilamentBoxInsideMask()`](filament_hinge_box.scad#module-filamentboxinsidemask) Mod
+- [`FilamentHingeBoxLidWithCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithcustomshape) Mod
+- [`FilamentHingeBoxLidWithLabel()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabel) Mod
+- [`FilamentHingeBoxLidWithLabelAndCustomShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithlabelandcustomshape) Mod
+- [`FilamentHingeBoxLidWithShape()`](filament_hinge_box.scad#module-filamenthingeboxlidwithshape) Mod
 - [`FingerHoleBase()`](components.scad#module-fingerholebase) Mod
 - [`FingerHoleSegmentCutout()`](cap_box_polygon.scad#module-fingerholesegmentcutout) Mod
 - [`FingerHoleWall()`](components.scad#module-fingerholewall) Mod
-- [`FingerHoleWallSegment()`](no_lid.scad#module-fingerholewallsegment) Mod
 - [`FingerHoleWallSegmentCutout()`](slipover_path_box.scad#module-fingerholewallsegmentcutout) Mod
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
 - [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
@@ -111,12 +125,14 @@ An index of Functions, Modules, and Constants by name.
 - [`HexagonalTesselationTriangle()`](tesselations.scad#module-hexagonaltesselationtriangle) Mod
 - [`HexagonTesselationRepeat()`](tesselations.scad#module-hexagontesselationrepeat) Mod
 - [`HexagonTesselationRepeatAtLocation()`](tesselations.scad#module-hexagontesselationrepeatatlocation) Mod
+- [`HexBoxDivisions()`](components.scad#module-hexboxdivisions) Mod
 - [`HexGridWithCutouts()`](components.scad#module-hexgridwithcutouts) Mod
 - [`HilbertCurve()`](components.scad#module-hilbertcurve) Mod
 - [`HingeBoxLidLabel()`](hinge_box.scad#module-hingeboxlidlabel) Mod
 - [`HingeCone()`](hinge_box.scad#module-hingecone) Mod
 - [`HingeLine()`](hinge_box.scad#module-hingeline) Mod
 - [`HingeLineWithSpacingAndNum()`](hinge_box.scad#module-hingelinewithspacingandnum) Mod
+- [`HingeOptions()`](filament_hinge_box.scad#function-hingeoptions) Func
 - [`HoleToPosition()`](components.scad#function-holetoposition) Func
 
 ## I
@@ -131,6 +147,7 @@ An index of Functions, Modules, and Constants by name.
 - [`InsetLidTabbedWithLabel()`](inset_box.scad#module-insetlidtabbedwithlabel) Mod
 - [`InsetLidTabbedWithLabelAndCustomShape()`](inset_box.scad#module-insetlidtabbedwithlabelandcustomshape) Mod
 - [`internal_build_lid()`](lids_base.scad#module-internal_build_lid) Mod
+- [`InternalBarriers()`](card_library.scad#function-internalbarriers) Func
 - [`IsDenseShapeType()`](lids_base.scad#function-isdenseshapetype) Func
 
 ## L
@@ -140,8 +157,8 @@ An index of Functions, Modules, and Constants by name.
 - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](base_bgtk.scad#constant-label_type_framed_short_solid) Const
 - [`LABEL_TYPE_FRAMED_SOLID`](base_bgtk.scad#constant-label_type_framed_solid) Const
 - [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
-- [`LABEL_TYPE_FRAMELESS`](base_bgtk.scad#constant-label_type_frameless) Const
 - [`LABEL_TYPE_FRAMELESS_ANGLE`](base_bgtk.scad#constant-label_type_frameless_angle) Const
+- [`LABEL_TYPE_FRAMELESS_SHORT`](base_bgtk.scad#constant-label_type_frameless_short) Const
 - [`LaurelWreath2d()`](shapes.scad#module-laurelwreath2d) Mod
 - [`Leaf2d()`](shapes.scad#module-leaf2d) Mod
 - [`LidMeshBasic()`](lids_base.scad#module-lidmeshbasic) Mod
@@ -152,12 +169,17 @@ An index of Functions, Modules, and Constants by name.
 ## M
 
 - [`m_piece_wiggle_room`](base_bgtk.scad#constant-m_piece_wiggle_room) Const
+- [`MAGNET_SLOT_TYPE_NONE`](components.scad#constant-magnet_slot_type_none) Const
+- [`MAGNET_SLOT_TYPE_RECT`](components.scad#constant-magnet_slot_type_rect) Const
+- [`MAGNET_SLOT_TYPE_ROUND`](components.scad#constant-magnet_slot_type_round) Const
 - [`MagneticBoxLid()`](magnetic_box.scad#module-magneticboxlid) Mod
 - [`MagneticBoxLidWithLabel()`](magnetic_box.scad#module-magneticboxlidwithlabel) Mod
 - [`MagneticBoxLidWithLabelAndCustomShape()`](magnetic_box.scad#module-magneticboxlidwithlabelandcustomshape) Mod
+- [`MagnetSlot`](components.scad#module-magnetslot) Mod
 - [`Make3dStripedGrid()`](labels.scad#module-make3dstripedgrid) Mod
+- [`MakeAllSleeves()`](card_library.scad#module-makeallsleeves) Mod
 - [`MakeBoxWithCapLid()`](cap_box.scad#module-makeboxwithcaplid) Mod
-- [`MakeBoxWithFilamentHinge()`](hinge_box.scad#module-makeboxwithfilamenthinge) Mod
+- [`MakeBoxWithFilamentHingeLid()`](filament_hinge_box.scad#module-makeboxwithfilamenthingelid) Mod
 - [`MakeBoxWithInsetHinge()`](hinge_box.scad#module-makeboxwithinsethinge) Mod
 - [`MakeBoxWithInsetLidRabbitClip()`](inset_box.scad#module-makeboxwithinsetlidrabbitclip) Mod
 - [`MakeBoxWithInsetLidTabbed()`](inset_box.scad#module-makeboxwithinsetlidtabbed) Mod
@@ -167,13 +189,15 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeBoxWithSlidingCatchLid()`](sliding_catch_box.scad#module-makeboxwithslidingcatchlid) Mod
 - [`MakeBoxWithSlidingLid()`](sliding_box.scad#module-makeboxwithslidinglid) Mod
 - [`MakeBoxWithSlipoverLid()`](slipover_box.scad#module-makeboxwithslipoverlid) Mod
+- [`MakeCardLibraryBox()`](card_library.scad#module-makecardlibrarybox) Mod
+- [`MakeCardSize()`](card_library.scad#function-makecardsize) Func
 - [`MakeDivider()`](dividers.scad#module-makedivider) Mod
 - [`MakeDividerTab()`](dividers.scad#module-makedividertab) Mod
 - [`MakeDividerWithText()`](dividers.scad#module-makedividerwithtext) Mod
 - [`MakeFramedLidLabel()`](labels.scad#module-makeframedlidlabel) Mod
 - [`MakeFramelessLidLabel()`](labels.scad#module-makeframelesslidlabel) Mod
 - [`MakeLabelOptions()`](labels.scad#function-makelabeloptions) Func
-- [`MakeLidForFilamentBox()`](hinge_box.scad#module-makelidforfilamentbox) Mod
+- [`MakeLidForFilamentBox()`](filament_hinge_box.scad#module-makelidforfilamentbox) Mod
 - [`MakeLidLabel()`](lids_base.scad#module-makelidlabel) Mod
 - [`MakeLidTab()`](lids_base.scad#module-makelidtab) Mod
 - [`MakeMainLidLabelSolid()`](labels.scad#module-makemainlidlabelsolid) Mod
@@ -181,6 +205,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakePathBoxWithCapLid()`](cap_box_polygon.scad#module-makepathboxwithcaplid) Mod
 - [`MakePathBoxWithNoLid()`](no_lid.scad#module-makepathboxwithnolid) Mod
 - [`MakePathBoxWithSlipoverLid()`](slipover_path_box.scad#module-makepathboxwithslipoverlid) Mod
+- [`MakePolygonBoxWithNoLid()`](no_lid.scad#module-makepolygonboxwithnolid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeShapeObject()`](shapes.scad#function-makeshapeobject) Func
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
@@ -205,6 +230,10 @@ An index of Functions, Modules, and Constants by name.
 - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func
 - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
 - [`PortugeseFlag()`](flags.scad#module-portugeseflag) Mod
+
+## Q
+
+- [`QuicksortExtraFloors()`](no_lid.scad#function-quicksortextrafloors) Func
 
 ## R
 
@@ -231,11 +260,11 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal) Const
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
-- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](base_bgtk.scad#constant-shape_type_deltoid_trihexagonal_kite) Const
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
 - [`SHAPE_TYPE_DROP`](base_bgtk.scad#constant-shape_type_drop) Const
 - [`SHAPE_TYPE_ESCHER_LIZARD`](base_bgtk.scad#constant-shape_type_escher_lizard) Const
+- [`SHAPE_TYPE_HALF_REGULAR_HEXAGON`](base_bgtk.scad#constant-shape_type_half_regular_hexagon) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
 - [`SHAPE_TYPE_HILBERT`](base_bgtk.scad#constant-shape_type_hilbert) Const
 - [`SHAPE_TYPE_LEAF`](base_bgtk.scad#constant-shape_type_leaf) Const
@@ -273,6 +302,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
 - [`Sledgehammer2d()`](shapes.scad#module-sledgehammer2d) Mod
 - [`Sledgehammer2dOutline()`](shapes.scad#module-sledgehammer2doutline) Mod
+- [`SleeveSize()`](card_library.scad#function-sleevesize) Func
+- [`SleeveSizeWidth()`](card_library.scad#function-sleevesizewidth) Func
 - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
 - [`SlidingBoxLidWithLabel`](sliding_box.scad#module-slidingboxlidwithlabel) Mod
 - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod
@@ -280,6 +311,8 @@ An index of Functions, Modules, and Constants by name.
 - [`SlidingCatchBoxLid()`](sliding_catch_box.scad#module-slidingcatchboxlid) Mod
 - [`SlidingCatchBoxLidWithLabel()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabel) Mod
 - [`SlidingCatchBoxLidWithLabelAndCustomShape()`](sliding_catch_box.scad#module-slidingcatchboxlidwithlabelandcustomshape) Mod
+- [`SlidingChannel()`](card_library.scad#module-slidingchannel) Mod
+- [`SlidingLatch()`](card_library.scad#module-slidinglatch) Mod
 - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
 - [`SlidingLidFingernail()`](lids_base.scad#module-slidinglidfingernail) Mod
 - [`SlipoverBoxLid()`](slipover_box.scad#module-slipoverboxlid) Mod
@@ -290,9 +323,14 @@ An index of Functions, Modules, and Constants by name.
 - [`SlipoverPathBoxLidWithLabelAndCustomShape()`](slipover_path_box.scad#module-slipoverpathboxlidwithlabelandcustomshape) Mod
 - [`SplitBox()`](slicing.scad#module-splitbox) Mod
 - [`SquareTesselation()`](tesselations.scad#module-squaretesselation) Mod
+- [`STACKABLE_TYPE_INSIDE`](no_lid.scad#constant-stackable_type_inside) Const
+- [`STACKABLE_TYPE_NONE`](no_lid.scad#constant-stackable_type_none) Const
+- [`STACKABLE_TYPE_OUTSIDE`](no_lid.scad#constant-stackable_type_outside) Const
 - [`StAndrewsCross()`](flags.scad#module-standrewscross) Mod
 - [`StGeorgesCross()`](flags.scad#module-stgeorgescross) Mod
 - [`StPatricksCross()`](flags.scad#module-stpatrickscross) Mod
+- [`sumCardsTo()`](card_library.scad#function-sumcardsto) Func
+- [`sumVec()`](card_library.scad#function-sumvec) Func
 - [`SwedenFlag()`](flags.scad#module-swedenflag) Mod
 - [`Sword2d()`](shapes.scad#module-sword2d) Mod
 - [`Sword2dOutline()`](shapes.scad#module-sword2doutline) Mod
@@ -307,6 +345,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
+- [`TotalCards()`](card_library.scad#function-totalcards) Func
 - [`Tower2d()`](shapes.scad#module-tower2d) Mod
 - [`TrainOutline()`](shapes.scad#module-trainoutline) Mod
 - [`Trapezohedron()`](shapes3d.scad#module-trapezohedron) Mod

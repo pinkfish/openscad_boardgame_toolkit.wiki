@@ -45,7 +45,6 @@ to insert.
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_spacing`       | how much of an offset to use in generate the slides spacing (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `lid_chamfer`        | how much to chamfer the lid
 
@@ -67,7 +66,7 @@ to insert.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2, lid_on_length = true)
+    SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2)
       translate([ 10, 10, 0 ])
         LidMeshHex(size = [100, 100], lid_thickness = 3, boundary = 10, radius = 12);
 
@@ -96,7 +95,6 @@ child as the shape for repeating on the lid and the rest as children for the lid
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `lid_chamfer`        | how much to chamfer the lid
 `pattern_inner_control` | if the shape needs inner control (default false)
@@ -142,7 +140,6 @@ child as the shape for repeating on the lid.
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
 `lid_chamfer`        | how much to chamfer the lid
@@ -189,7 +186,6 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `size_spacing`       | how much of an offset to use in generate the slides spacing (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
 `shape_options`      | options for the shape (default undef)
@@ -232,7 +228,6 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `aspect_ratio`       | the aspect ratio (multiple by dy) (default [default\_lid\_aspect\_ratio](lids_base.scad#constant-default_lid_aspect_ratio))
 `size_spacing`       | how much of an offset to use in generate the slides spacing (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `shape_options`      | options for the shape (default undef)
 `lid_chamfer`        | how much to chamfer the lid
@@ -277,12 +272,14 @@ deal with the box sizes.
 `lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
 `wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
 `floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
-`lid_on_length`      | lid along the length of the box (default false)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `positive_only_children` | the list of children to be positive only
 `positive_negative_children` | the list of children to be positive and negative
 `positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
 `size_spacing`       | amount of wiggle room between pieces (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
+`spin`               | the spin to spin the box by (default 0)
+`anchor`             | the anchor to use (default BOTTOM + FRONT + LEFT)
+`orient`             | the orientation to use (default UP)
 
 **Example 1:** 
 

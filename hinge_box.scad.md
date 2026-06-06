@@ -15,9 +15,6 @@ To use, add the following lines to the beginning of your file:
     - [`InsetHinge()`](#module-insethinge)
     - [`HingeBoxLidLabel()`](#module-hingeboxlidlabel)
     - [`MakeBoxWithInsetHinge()`](#module-makeboxwithinsethinge)
-    - [`MakeBoxWithFilamentHinge()`](#module-makeboxwithfilamenthinge)
-    - [`FilamentBoxInsideMask()`](#module-filamentboxinsidemask)
-    - [`MakeLidForFilamentBox()`](#module-makelidforfilamentbox)
 
 
 ## Section: Hinges
@@ -219,7 +216,7 @@ is in the lid and child 3+ are lid pieces.  Inside the children of the box you c
 `tab_length`         | length of the tab (default 10)
 `tab_height`         | height of the tab (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`spacing`            | wiggle room between moving parts (default 0.2)
+`print_in_place_offset` | wiggle room between moving parts (default 0.2)
 
 **Example 1:** 
 
@@ -227,103 +224,6 @@ is in the lid and child 3+ are lid pieces.  Inside the children of the box you c
 
     include <boardgame_toolkit.scad>
     MakeBoxAndLidWithInsetHinge(size=[100, 50, 20]);
-
-<br clear="all" /><br/>
-
----
-
-### Module: MakeBoxWithFilamentHinge()
-
-**Topics:** [Hinges](Topics#hinges), [HingeBox](Topics#hingebox)
-
-**Usage:** MakeBoxWithFilamentHinge(size=[100, 50, 20]);
-
-
-**Description:** 
-
-Makes a box with a filament hinge on the top.  The hole for the filement is
-specified as a an argument to the system.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | outside size of the box [width, length, height]
-`wall_thickness`     | thickness of the walls (default [default\_wall\_thickness](base_bgtk.scad#constant-default_wall_thickness))
-`floor_thickness`    | thickness of the floor (default [default\_floor\_thickness](base_bgtk.scad#constant-default_floor_thickness))
-`lid_thickness`      | thickness of the lid (default [default\_lid\_thickness](base_bgtk.scad#constant-default_lid_thickness))
-`material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`filament_thickness` | the thickness of the filement in hinger (default 2.2)
-
-**Example 1:** 
-
-<img align="left" alt="MakeBoxWithFilamentHinge() Example 1" src="images/hinge_box/makeboxwithfilamenthinge.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    MakeBoxWithFilamentHinge(size=[100, 50, 20]);
-
-<br clear="all" /><br/>
-
----
-
-### Module: FilamentBoxInsideMask()
-
-**Topics:** [Boxes](Topics#boxes), [Hinges](Topics#hinges)
-
-**Description:** 
-
-The inside mask to use as an intersection to make sure any inside cuts don't
-mess with the hinges.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | [width, length, height] of the box
-`wall_thickness`     | wall thickness of the box
-`floor_thickness`    | floor thickness of the box
-`lid_thickness`      | lid thickness of the box
-`material_colour`    | material colour of the box
-`filament_thickness` | filament thickness of the box
-`rounding`           | rounding of the box
-
-**Example 1:** 
-
-<img align="left" alt="FilamentBoxInsideMask() Example 1" src="images/hinge_box/filamentboxinsidemask.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    FilamentBoxInsideMask([100, 20, 10]);
-
-<br clear="all" /><br/>
-
----
-
-### Module: MakeLidForFilamentBox()
-
-**Topics:** [Boxes](Topics#boxes), [Hinges](Topics#hinges)
-
-**Description:** 
-
-Makes a lid for a box with a filament based hinge.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`size`               | [width, length, height] of the box
-`wall_thickness`     | wall thickness of the box
-`floor_thickness`    | floor thickness of the box
-`lid_thickness`      | lid thickness of the box
-`material_colour`    | material colour of the box
-`filament_thickness` | filament thickness of the box
-`rounding`           | rounding of the box
-
-**Example 1:** 
-
-<img align="left" alt="MakeLidForFilamentBox() Example 1" src="images/hinge_box/makelidforfilamentbox.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    MakeLidForFilamentBox([100, 20, 6, 0.5]);
 
 <br clear="all" /><br/>
 

@@ -16,7 +16,12 @@ To use, add the following lines to the beginning of your file:
 - [`default_lid_thickness`](#constant-default_lid_thickness)
 - [`default_wall_thickness`](#constant-default_wall_thickness)
 - [`default_floor_thickness`](#constant-default_floor_thickness)
+- [`default_stackable_thickness`](#constant-default_stackable_thickness)
+- [`default_print_in_place_offset`](#constant-default_print_in_place_offset)
 - [`default_slicing_layer_height`](#constant-default_slicing_layer_height)
+- [`default_hinge_hole_diameter`](#constant-default_hinge_hole_diameter)
+- [`default_hinge_pin_slop`](#constant-default_hinge_pin_slop)
+- [`default_hinge_thickness`](#constant-default_hinge_thickness)
 - [`default_voronoi_seed`](#constant-default_voronoi_seed)
 - [`default_material_colour`](#constant-default_material_colour)
 - [`default_label_colour`](#constant-default_label_colour)
@@ -56,7 +61,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_DROP`](#constant-shape_type_drop)
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL`](#constant-shape_type_deltoid_trihexagonal)
 - [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
-- [`SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE`](#constant-shape_type_deltoid_trihexagonal_kite)
+- [`SHAPE_TYPE_HALF_REGULAR_HEXAGON`](#constant-shape_type_half_regular_hexagon)
 - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](#constant-shape_type_rhombi_tri_hexagonal)
 - [`SHAPE_TYPE_PENROSE_TILING_5`](#constant-shape_type_penrose_tiling_5)
 - [`SHAPE_TYPE_PENROSE_TILING_7`](#constant-shape_type_penrose_tiling_7)
@@ -72,7 +77,7 @@ To use, add the following lines to the beginning of your file:
 - [`LABEL_TYPE_FRAMED_SHORT_SOLID`](#constant-label_type_framed_short_solid)
 - [`LABEL_TYPE_FRAMELESS_ANGLE`](#constant-label_type_frameless_angle)
 - [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
-- [`LABEL_TYPE_FRAMELESS`](#constant-label_type_frameless)
+- [`LABEL_TYPE_FRAMELESS_SHORT`](#constant-label_type_frameless_short)
 - [`default_label_font`](#constant-default_label_font)
 - [`default_label_solid_background`](#constant-default_label_solid_background)
 - [`default_label_type`](#constant-default_label_type)
@@ -111,7 +116,35 @@ The default lid thickness for all boxes.
 
 ---
 
+### Constant: default\_stackable\_thickness
+
+**Description:** 
+
+The default thickness of the stackable part of the box.
+
+---
+
+### Constant: default\_print\_in\_place\_offset
+
+**Description:** 
+
+The default offset to use when printing in place.
+
+---
+
 ### Constant: default\_slicing\_layer\_height
+
+---
+
+### Constant: default\_hinge\_hole\_diameter
+
+---
+
+### Constant: default\_hinge\_pin\_slop
+
+---
+
+### Constant: default\_hinge\_thickness
 
 ---
 
@@ -431,11 +464,11 @@ Make a shape that is a deltoid trihexagon with kiting.
 
 ---
 
-### Constant: SHAPE\_TYPE\_DELTOID\_TRIHEXAGONAL\_KITE
+### Constant: SHAPE\_TYPE\_HALF\_REGULAR\_HEXAGON
 
 **Description:** 
 
-Make a shape that is a half regular hexagon.
+Make a shap0e that is a regular hexagon.
 
 ---
 
@@ -561,7 +594,7 @@ The label across the lid on the long lenfth.
 
 ---
 
-### Constant: LABEL\_TYPE\_FRAMELESS
+### Constant: LABEL\_TYPE\_FRAMELESS\_SHORT
 
 **Description:** 
 
