@@ -1387,7 +1387,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_HALF_REGULAR_HEXAGON, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_HALF_REGULAR_HEXAGON, shape_thickness = 1, shape_width = 20));
 
 **Example 34:** 
 

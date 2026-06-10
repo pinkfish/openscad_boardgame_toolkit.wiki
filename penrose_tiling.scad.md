@@ -7,7 +7,7 @@ This file has all the modules needed to make a penrose tesslation.
 - [`PenroseTriangles()`](#function-penrosetriangles)
 - [`PenroseTrianglesDivision()`](#function-penrosetrianglesdivision)
 - [`r2d()`](#function-r2d)
-- [`PenroseTiling()`](#module-penrosetiling)
+- [`PenroseTiling()`](#functionmodule-penrosetiling)
 
 
 ### Function: PenroseTriangles()
@@ -47,7 +47,7 @@ Convert radians to degrees.
 
 ---
 
-### Module: PenroseTiling()
+### Function/Module: PenroseTiling()
 
 **Description:** 
 

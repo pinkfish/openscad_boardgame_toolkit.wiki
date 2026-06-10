@@ -4,10 +4,10 @@ This file has all the modules needed to make a variety of penagon tesslations.
 
 ## File Contents
 
-- [`PentagonTesselation()`](#module-pentagontesselation)
+- [`PentagonTesselation()`](#functionmodule-pentagontesselation)
 
 
-### Module: PentagonTesselation()
+### Function/Module: PentagonTesselation()
 
 **Description:** 
 

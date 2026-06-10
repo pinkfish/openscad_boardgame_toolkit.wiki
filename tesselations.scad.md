@@ -9,28 +9,33 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 - [`EscherLizardSingle()`](#module-escherlizardsingle)
-- [`EscherLizardTriangle()`](#module-escherlizardtriangle)
+- [`EscherLizardTriangle()`](#functionmodule-escherlizardtriangle)
 - [`HexagonalTesselationTriangle()`](#module-hexagonaltesselationtriangle)
 - [`EscherLizardSingleOutline()`](#module-escherlizardsingleoutline)
-- [`EscherLizardRepeatAtLocation()`](#module-escherlizardrepeatatlocation)
+- [`EscherLizardRepeatAtLocation()`](#functionmodule-escherlizardrepeatatlocation)
 - [`EscherLizardRepeat()`](#module-escherlizardrepeat)
-- [`HexagonTesselationRepeatAtLocation()`](#module-hexagontesselationrepeatatlocation)
+- [`HexagonTesselationRepeatAtLocation()`](#functionmodule-hexagontesselationrepeatatlocation)
 - [`HexagonTesselationRepeat()`](#module-hexagontesselationrepeat)
 - [`TriangleTesselationRepeatAtLocation()`](#module-triangletesselationrepeatatlocation)
 - [`TriangleTesselationRepeat()`](#module-triangletesselationrepeat)
 - [`VoronoiPoints()`](#function-voronoipoints)
 - [`NormalizeVector()`](#function-normalizevector)
-- [`Vornonoi()`](#module-vornonoi)
-- [`HexagonalTesselation()`](#module-hexagonaltesselation)
-- [`SquareTesselation()`](#module-squaretesselation)
-- [`EscherLizardHexTesselation()`](#module-escherlizardhextesselation)
-- [`TesselationDrop()`](#module-tesselationdrop)
+- [`Vornonoi()`](#functionmodule-vornonoi)
+- [`HexagonalTesselationGenerateEdge()`](#function-hexagonaltesselationgenerateedge)
+- [`HexagonalTesselation()`](#functionmodule-hexagonaltesselation)
+- [`SquareTesselation()`](#functionmodule-squaretesselation)
+- [`EscherLizardHexTesselation()`](#function-escherlizardhextesselation)
+- [`TesselationDrop()`](#functionmodule-tesselationdrop)
 - [`TesselationLeaf()`](#module-tesselationleaf)
-- [`TesselationLeafOutline()`](#module-tesselationleafoutline)
-- [`TesselationLeafOutlineThree()`](#module-tesselationleafoutlinethree)
-- [`DeltoidTrihexagonalTiling()`](#module-deltoidtrihexagonaltiling)
-- [`HalfRegularHexagon()`](#module-halfregularhexagon)
-- [`RhombiTriHexagonal()`](#module-rhombitrihexagonal)
+- [`TesselationLeafOutline()`](#functionmodule-tesselationleafoutline)
+- [`TesselationLeafOutlineMakePolygon()`](#function-tesselationleafoutlinemakepolygon)
+- [`TesselationLeafOutlineMakeVeins()`](#function-tesselationleafoutlinemakeveins)
+- [`TesselationLeafOutlineThree()`](#functionmodule-tesselationleafoutlinethree)
+- [`DeltoidTrihexagonalTiling()`](#functionmodule-deltoidtrihexagonaltiling)
+- [`DeltoidTrihexagonalTilingGetPoints()`](#function-deltoidtrihexagonaltilinggetpoints)
+- [`DeltoidTrihexagonalTilingInnerParts()`](#function-deltoidtrihexagonaltilinginnerparts)
+- [`HalfRegularHexagon()`](#functionmodule-halfregularhexagon)
+- [`RhombiTriHexagonal()`](#functionmodule-rhombitrihexagonal)
 
 
 ### Module: EscherLizardSingle()
@@ -56,7 +61,7 @@ Creates a single escher lizard.
 
 ---
 
-### Module: EscherLizardTriangle()
+### Function/Module: EscherLizardTriangle()
 
 **Description:** 
 
@@ -69,7 +74,6 @@ rotated.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | size the hex
-`thickness`          | thickness of the walls/edges
 `outer_offset`       | how much padding on the outside
 
 **Example 1:** 
@@ -77,8 +81,25 @@ rotated.
 <img align="left" alt="EscherLizardTriangle() Example 1" src="images/tesselations/escherlizardtriangle.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    HexagonalTesselationTriangle(size=20)
-       EscherLizardHexTesselation(radius=10, thickness=1);
+    EscherLizardTriangle(size=20, thickness=2);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="EscherLizardTriangle() Example 2" src="images/tesselations/escherlizardtriangle_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardTriangle(size=20, thickness=2, outer_offset=0.1);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="EscherLizardTriangle() Example 3" src="images/tesselations/escherlizardtriangle_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    EscherLizardTriangle(size=20);
 
 <br clear="all" /><br/>
 
@@ -97,16 +118,6 @@ rotated.
 <abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
 -------------------- | ------------
 `size`               | size the hex
-
-**Example 1:** 
-
-<img align="left" alt="HexagonalTesselationTriangle() Example 1" src="images/tesselations/hexagonaltesselationtriangle.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    HexagonalTesselationTriangle(size=20)
-       EscherLizardHexTesselation(radius=10, thickness=1);
-
-<br clear="all" /><br/>
 
 ---
 
@@ -134,7 +145,7 @@ Creates a single escher lizard with an outline.
 
 ---
 
-### Module: EscherLizardRepeatAtLocation()
+### Function/Module: EscherLizardRepeatAtLocation()
 
 **Description:** 
 
@@ -198,7 +209,7 @@ Creates an escher lizard blob that can be repeated.
 
 ---
 
-### Module: HexagonTesselationRepeatAtLocation()
+### Function/Module: HexagonTesselationRepeatAtLocation()
 
 **Description:** 
 
@@ -218,8 +229,8 @@ x and a y location.
 <img align="left" alt="HexagonTesselationRepeatAtLocation() Example 1" src="images/tesselations/hexagontesselationrepeatatlocation.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    HexagonTesselationRepeatAtLocation(x=0, y=0, size=20)
-       EscherLizardTriangle(size=20, thickness=1);
+    HexagonTesselationRepeatAtLocation(x=0, y=0, size=20,
+       pts=EscherLizardTriangle(size=20, thickness=1));
 
 <br clear="all" /><br/>
 
@@ -276,16 +287,6 @@ x and a y location.
 `y`                  | the y location to generate at
 `size`               | the size of the triangle
 
-**Example 1:** 
-
-<img align="left" alt="TriangleTesselationRepeatAtLocation() Example 1" src="images/tesselations/triangletesselationrepeatatlocation.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    TriangleTesselationRepeatAtLocation(x=0, y=0, size=20)
-        EscherLizardTriangle(size=20, thickness=1);
-
-<br clear="all" /><br/>
-
 ---
 
 ### Module: TriangleTesselationRepeat()
@@ -331,7 +332,7 @@ Normalizes the vector to a size of 1, but keeps the relative sizes.
 
 ---
 
-### Module: Vornonoi()
+### Function/Module: Vornonoi()
 
 **Description:** 
 
@@ -360,7 +361,15 @@ Creates a voronoi pattern to use on lids (and elsewhere).
 
 ---
 
-### Module: HexagonalTesselation()
+### Function: HexagonalTesselationGenerateEdge()
+
+**Description:** 
+
+Internal helper for the hexagonal tesselation generation to setup an edge.
+
+---
+
+### Function/Module: HexagonalTesselation()
 
 **Description:** 
 
@@ -392,7 +401,7 @@ direction using the set of points to create the line.
 
 ---
 
-### Module: SquareTesselation()
+### Function/Module: SquareTesselation()
 
 **Description:** 
 
@@ -447,7 +456,7 @@ direction using the set of points to create the line.
 
 ---
 
-### Module: EscherLizardHexTesselation()
+### Function: EscherLizardHexTesselation()
 
 **Description:** 
 
@@ -462,18 +471,9 @@ to fill in hex spaces when doing tesselations.
 `outer_offset`       | extra space to put around the shape
 `radius`             | the radius of the hex to use
 
-**Example 1:** 
-
-<img align="left" alt="EscherLizardHexTesselation() Example 1" src="images/tesselations/escherlizardhextesselation.png" width="320" height="240">
-
-    include <boardgame_toolkit.scad>
-    EscherLizardHexTesselation(radius=29);
-
-<br clear="all" /><br/>
-
 ---
 
-### Module: TesselationDrop()
+### Function/Module: TesselationDrop()
 
 **Description:** 
 
@@ -523,7 +523,7 @@ A solid leaf for use with tesselations.
 
 ---
 
-### Module: TesselationLeafOutline()
+### Function/Module: TesselationLeafOutline()
 
 **Description:** 
 
@@ -558,7 +558,39 @@ A leaf outline for use with tesselations.
 
 ---
 
-### Module: TesselationLeafOutlineThree()
+### Function: TesselationLeafOutlineMakePolygon()
+
+**Description:** 
+
+The internal piece to make a boundary for the leaf.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`section_height`     | height of the section
+`section`            | the section
+
+---
+
+### Function: TesselationLeafOutlineMakeVeins()
+
+**Description:** 
+
+Make the veins for the leaf.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`calc_thickness`     | the thickness of the leaf
+`section_height`     | height of the section
+`section`            | the section
+`calc_vein_thickness` | how thick to make the veins in the leaf
+
+---
+
+### Function/Module: TesselationLeafOutlineThree()
 
 **Description:** 
 
@@ -574,13 +606,40 @@ to make layout a lot easier.
 `with_veins`         | show veins in the leaf
 `vein_thickness`     | how thick the veins in the lid are
 
+**Example 1:** 
+
+<img align="left" alt="TesselationLeafOutlineThree() Example 1" src="images/tesselations/tesselationleafoutlinethree.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationLeafOutlineThree(40);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="TesselationLeafOutlineThree() Example 2" src="images/tesselations/tesselationleafoutlinethree_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationLeafOutlineThree(40, with_veins=true);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="TesselationLeafOutlineThree() Example 3" src="images/tesselations/tesselationleafoutlinethree_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationLeafOutlineThree(40, thickness=2, with_veins=true);
+
+<br clear="all" /><br/>
+
 ---
 
-### Module: DeltoidTrihexagonalTiling()
+### Function/Module: DeltoidTrihexagonalTiling()
 
 **Description:** 
 
-A tesselation to use with the layout to make nice triagnel layout hex
+A tesselation to use with the layout to make nice triangle layout hex
 pattern.
 
 **Arguments:** 
@@ -612,7 +671,39 @@ pattern.
 
 ---
 
-### Module: HalfRegularHexagon()
+### Function: DeltoidTrihexagonalTilingGetPoints()
+
+**Description:** 
+
+A interl part of the deltoid tesslation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`pts`                | the points to mess with
+`thickness`          | thickness of the sides
+`kite`               | do a kite tiling
+
+---
+
+### Function: DeltoidTrihexagonalTilingInnerParts()
+
+**Description:** 
+
+A interl part of the deltoid tesslation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`pts`                | the points to mess with
+`thickness`          | thickness of the sides
+`kite`               | do a kite tiling
+
+---
+
+### Function/Module: HalfRegularHexagon()
 
 **Description:** 
 
@@ -638,7 +729,7 @@ This is actually based on a triangle tesselation with rotations
 
 ---
 
-### Module: RhombiTriHexagonal()
+### Function/Module: RhombiTriHexagonal()
 
 **Description:** 
 

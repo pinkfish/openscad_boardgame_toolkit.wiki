@@ -27,6 +27,7 @@ To use, add the following lines to the beginning of your file:
     - [`RegularPolygonGridDense()`](#module-regularpolygongriddense)
     - [`HexGridWithCutouts()`](#module-hexgridwithcutouts)
     - [`FingerHoleWall()`](#module-fingerholewall)
+    - [`CornerCatch()`](#module-cornercatch)
     - [`FingerHoleBase()`](#module-fingerholebase)
 
 2. [Section: Curves](#section-curves)
@@ -509,6 +510,47 @@ specified radius at the bottom.
 
     include <boardgame_toolkit.scad>
     FingerHoleWall(10, 9);
+
+<br clear="all" /><br/>
+
+---
+
+### Module: CornerCatch()
+
+**Description:** 
+
+Round over on the cornet for a catch, making it nice and smooth.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`radius`             | radius of the hole
+`height`             | height of the wall
+`depth_of_hole`      | how deep to make the cut through the wall (default 6)
+`rounding_radius`    | how round to make the top in the wall (default 3)
+`orient`             | orientation of the hole (default UP)
+`spin`               | spin of the hole (default 0)
+`material_colour`    | the material colour to use (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
+`rounding_edge`      | how much to round the edge to the wall (default 0)
+`round_front`        | round the front end (default true)
+`round_bkac`         | round the back edge (default true)
+
+**Example 1:** 
+
+<img align="left" alt="CornerCatch() Example 1" src="images/components/cornercatch.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CornerCatch(radius = 2, height = 5);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="CornerCatch() Example 2" src="images/components/cornercatch_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    CornerCatch(radius = 2, height = 5, rounding_edge=1);
 
 <br clear="all" /><br/>
 
