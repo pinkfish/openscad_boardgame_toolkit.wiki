@@ -61,7 +61,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
 
 **CardLibrary:** 
 
-- [card\_library.scad](#26-card_libraryscad) ([docs](card_library.scad))
+- [card\_library.scad](#25-card_libraryscad) ([docs](card_library.scad))
 A special card library box for card heavy games.
 
 **Miscellaneous:** 
@@ -72,7 +72,19 @@ Various modules to generate board game inserts.
 
 - [tesselations.scad](#24-tesselationsscad) ([docs](tesselations.scad))
 
-- [penrose\_tilings.scad](#25-penrose_tilingsscad) ([docs](penrose_tilings.scad))
+- [penrose\_tilings.scad](#26-penrose_tilingsscad) ([docs](penrose_tilings.scad))
+
+- [chicken.scad](#27-chickenscad) ([docs](chicken.scad))
+
+- [goose.scad](#28-goosescad) ([docs](goose.scad))
+
+- [kite\_tesselations.scad](#29-kite_tesselationsscad) ([docs](kite_tesselations.scad))
+
+- [lizard.scad](#30-lizardscad) ([docs](lizard.scad))
+
+- [quad\_tesselations.scad](#31-quad_tesselationsscad) ([docs](quad_tesselations.scad))
+
+- [voronoi.scad](#32-voronoiscad) ([docs](voronoi.scad))
 
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
@@ -497,23 +509,13 @@ Slipover box pieces for the slipover boxes with polygon outline.
 
 ## 24. [tesselations.scad](tesselations.scad)
 
-    - [`LizardSingle()`](tesselations.scad#module-lizardsingle) Mod
-    - [`LizardTriangle()`](tesselations.scad#functionmodule-lizardtriangle) Func/Mod
-    - [`HexagonalTesselationTriangle()`](tesselations.scad#functionmodule-hexagonaltesselationtriangle) Func/Mod
-    - [`LizardSingleOutline()`](tesselations.scad#module-lizardsingleoutline) Mod
-    - [`LizardRepeatAtLocation()`](tesselations.scad#functionmodule-lizardrepeatatlocation) Func/Mod
-    - [`LizardRepeat()`](tesselations.scad#module-lizardrepeat) Mod
     - [`HexagonTesselationRepeatAtLocation()`](tesselations.scad#functionmodule-hexagontesselationrepeatatlocation) Func/Mod
     - [`HexagonTesselationRepeat()`](tesselations.scad#module-hexagontesselationrepeat) Mod
     - [`TriangleTesselationRepeatAtLocation()`](tesselations.scad#functionmodule-triangletesselationrepeatatlocation) Func/Mod
     - [`TriangleTesselationRepeat()`](tesselations.scad#module-triangletesselationrepeat) Mod
-    - [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
-    - [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
-    - [`Vornonoi()`](tesselations.scad#functionmodule-vornonoi) Func/Mod
     - [`HexagonalTesselationGenerateEdge()`](tesselations.scad#function-hexagonaltesselationgenerateedge) Func
     - [`HexagonalTesselation()`](tesselations.scad#functionmodule-hexagonaltesselation) Func/Mod
     - [`SquareTesselation()`](tesselations.scad#functionmodule-squaretesselation) Func/Mod
-    - [`LizardHexTesselation()`](tesselations.scad#functionmodule-lizardhextesselation) Func/Mod
     - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
     - [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
     - [`TesselationLeafOutline()`](tesselations.scad#functionmodule-tesselationleafoutline) Func/Mod
@@ -526,29 +528,9 @@ Slipover box pieces for the slipover boxes with polygon outline.
     - [`HalfRegularHexagon()`](tesselations.scad#functionmodule-halfregularhexagon) Func/Mod
     - [`RhombiTriHexagonal()`](tesselations.scad#functionmodule-rhombitrihexagonal) Func/Mod
     - [`TesselationPegasus()`](tesselations.scad#module-tesselationpegasus) Mod
-    - [`TesselationGoose()`](tesselations.scad#module-tesselationgoose) Mod
-    - [`MakeTesselationKite()`](tesselations.scad#function-maketesselationkite) Func
-    - [`MakeTesselationKiteHexagon()`](tesselations.scad#module-maketesselationkitehexagon) Mod
-    - [`TesselationChickenHex()`](tesselations.scad#module-tesselationchickenhex) Mod
-    - [`TesselationHexKiteAtLocation()`](tesselations.scad#module-tesselationhexkiteatlocation) Mod
-    - [`TesselationHexKiteArea()`](tesselations.scad#module-tesselationhexkitearea) Mod
-    - [`TesselationGooseBlock()`](tesselations.scad#module-tesselationgooseblock) Mod
-    - [`TesselationGooseGrid()`](tesselations.scad#module-tesselationgoosegrid) Mod
-    - [`TesselationGooseArea()`](tesselations.scad#module-tesselationgoosearea) Mod
-    - [`QuadrilateralCoords()`](tesselations.scad#function-quadrilateralcoords) Func
-    - [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
-    - [`TesselationFromQuadradicPoints()`](tesselations.scad#function-tesselationfromquadradicpoints) Func
     
 
-## 25. [penrose\_tilings.scad](penrose_tiling.scad)
-
-    - [`PenroseTriangles()`](penrose_tiling.scad#function-penrosetriangles) Func
-    - [`PenroseTrianglesDivision()`](penrose_tiling.scad#function-penrosetrianglesdivision) Func
-    - [`r2d()`](penrose_tiling.scad#function-r2d) Func
-    - [`PenroseTiling()`](penrose_tiling.scad#functionmodule-penrosetiling) Func/Mod
-    
-
-## 26. [card\_library.scad](card_library.scad)
+## 25. [card\_library.scad](card_library.scad)
 
 A special card library box for card heavy games.  
     - [`MakeCardSize()`](card_library.scad#function-makecardsize) Func
@@ -568,5 +550,59 @@ A special card library box for card heavy games.
     - [`CardLibraryBoxLidWithLabel()`](card_library.scad#module-cardlibraryboxlidwithlabel) Mod
     - [`CardSleeveForLibrary()`](card_library.scad#module-cardsleeveforlibrary) Mod
     - [`MakeAllSleeves()`](card_library.scad#module-makeallsleeves) Mod
+    
+
+## 26. [penrose\_tilings.scad](penrose_tiling.scad)
+
+    - [`PenroseTriangles()`](penrose_tiling.scad#function-penrosetriangles) Func
+    - [`PenroseTrianglesDivision()`](penrose_tiling.scad#function-penrosetrianglesdivision) Func
+    - [`r2d()`](penrose_tiling.scad#function-r2d) Func
+    - [`PenroseTiling()`](penrose_tiling.scad#functionmodule-penrosetiling) Func/Mod
+    
+
+## 27. [chicken.scad](tesselations/chicken.scad)
+
+    - [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
+    
+
+## 28. [goose.scad](tesselations/goose.scad)
+
+    - [`TesselationGoose()`](tesselations/goose.scad#module-tesselationgoose) Mod
+    - [`TesselationGooseBlock()`](tesselations/goose.scad#module-tesselationgooseblock) Mod
+    - [`TesselationGooseGrid()`](tesselations/goose.scad#module-tesselationgoosegrid) Mod
+    - [`TesselationGooseArea()`](tesselations/goose.scad#module-tesselationgoosearea) Mod
+    
+
+## 29. [kite\_tesselations.scad](tesselations/kite_tesselation.scad)
+
+    - [`MakeTesselationKite()`](tesselations/kite_tesselation.scad#function-maketesselationkite) Func
+    - [`MakeTesselationKiteHexagon()`](tesselations/kite_tesselation.scad#module-maketesselationkitehexagon) Mod
+    - [`TesselationHexKiteAtLocation()`](tesselations/kite_tesselation.scad#module-tesselationhexkiteatlocation) Mod
+    - [`TesselationHexKiteArea()`](tesselations/kite_tesselation.scad#module-tesselationhexkitearea) Mod
+    
+
+## 30. [lizard.scad](tesselations/lizard.scad)
+
+    - [`LizardSingle()`](tesselations/lizard.scad#module-lizardsingle) Mod
+    - [`LizardTriangle()`](tesselations/lizard.scad#functionmodule-lizardtriangle) Func/Mod
+    - [`HexagonalTesselationTriangle()`](tesselations/lizard.scad#functionmodule-hexagonaltesselationtriangle) Func/Mod
+    - [`LizardSingleOutline()`](tesselations/lizard.scad#module-lizardsingleoutline) Mod
+    - [`LizardRepeatAtLocation()`](tesselations/lizard.scad#functionmodule-lizardrepeatatlocation) Func/Mod
+    - [`LizardRepeat()`](tesselations/lizard.scad#module-lizardrepeat) Mod
+    - [`LizardHexTesselation()`](tesselations/lizard.scad#functionmodule-lizardhextesselation) Func/Mod
+    
+
+## 31. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
+
+    - [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
+    - [`TesselationSideLine()`](tesselations/quad_tesselation.scad#function-tesselationsideline) Func
+    - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
+    
+
+## 32. [voronoi.scad](tesselations/voronoi.scad)
+
+    - [`VoronoiPoints()`](tesselations/voronoi.scad#function-voronoipoints) Func
+    - [`NormalizeVector()`](tesselations/voronoi.scad#function-normalizevector) Func
+    - [`Vornonoi()`](tesselations/voronoi.scad#functionmodule-vornonoi) Func/Mod
     
 

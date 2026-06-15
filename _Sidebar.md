@@ -54,4 +54,10 @@
 - [pentagon\_tilings.scad](pentagon_tilings.scad)
 - [tesselations.scad](tesselations.scad)
 - [penrose\_tilings.scad](penrose_tilings.scad)
+- [chicken.scad](chicken.scad)
+- [goose.scad](goose.scad)
+- [kite\_tesselations.scad](kite_tesselations.scad)
+- [lizard.scad](lizard.scad)
+- [quad\_tesselations.scad](quad_tesselations.scad)
+- [voronoi.scad](voronoi.scad)
 

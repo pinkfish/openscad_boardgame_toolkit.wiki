@@ -2,6 +2,10 @@
 
 This file has all the modules needed to make a penrose tesslation.
 
+To use, add the following lines to the beginning of your file:
+
+    include <boardgame_toolkit.scad>
+
 ## File Contents
 
 - [`PenroseTriangles()`](#function-penrosetriangles)
@@ -67,6 +71,7 @@ type of spaces.
 
 <img align="left" alt="PenroseTiling() Example 1" src="images/penrose_tiling/penrosetiling.png" width="320" height="240">
 
+    include <boardgame_toolkit.scad>
     PenroseTiling(100, divisions=5, thickness=1, base=5);
 
 <br clear="all" /><br/>
@@ -75,6 +80,7 @@ type of spaces.
 
 <img align="left" alt="PenroseTiling() Example 2" src="images/penrose_tiling/penrosetiling_2.png" width="320" height="240">
 
+    include <boardgame_toolkit.scad>
     PenroseTiling(100, divisions=5, thickness=1, base=7);
 
 <br clear="all" /><br/>

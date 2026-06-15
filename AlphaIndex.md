@@ -117,7 +117,7 @@ An index of Functions, Modules, and Constants by name.
 - [`Handshake2d()`](shapes.scad#module-handshake2d) Mod
 - [`HexagonalTesselation()`](tesselations.scad#functionmodule-hexagonaltesselation) Func/Mod
 - [`HexagonalTesselationGenerateEdge()`](tesselations.scad#function-hexagonaltesselationgenerateedge) Func
-- [`HexagonalTesselationTriangle()`](tesselations.scad#functionmodule-hexagonaltesselationtriangle) Func/Mod
+- [`HexagonalTesselationTriangle()`](tesselations/lizard.scad#functionmodule-hexagonaltesselationtriangle) Func/Mod
 - [`HexagonTesselationRepeat()`](tesselations.scad#module-hexagontesselationrepeat) Mod
 - [`HexagonTesselationRepeatAtLocation()`](tesselations.scad#functionmodule-hexagontesselationrepeatatlocation) Func/Mod
 - [`HexBoxDivisions()`](components.scad#module-hexboxdivisions) Mod
@@ -160,12 +160,12 @@ An index of Functions, Modules, and Constants by name.
 - [`LidMeshDense()`](lids_base.scad#module-lidmeshdense) Mod
 - [`LidMeshHex()`](lids_base.scad#module-lidmeshhex) Mod
 - [`LidMeshRepeating()`](lids_base.scad#module-lidmeshrepeating) Mod
-- [`LizardHexTesselation()`](tesselations.scad#functionmodule-lizardhextesselation) Func/Mod
-- [`LizardRepeat()`](tesselations.scad#module-lizardrepeat) Mod
-- [`LizardRepeatAtLocation()`](tesselations.scad#functionmodule-lizardrepeatatlocation) Func/Mod
-- [`LizardSingle()`](tesselations.scad#module-lizardsingle) Mod
-- [`LizardSingleOutline()`](tesselations.scad#module-lizardsingleoutline) Mod
-- [`LizardTriangle()`](tesselations.scad#functionmodule-lizardtriangle) Func/Mod
+- [`LizardHexTesselation()`](tesselations/lizard.scad#functionmodule-lizardhextesselation) Func/Mod
+- [`LizardRepeat()`](tesselations/lizard.scad#module-lizardrepeat) Mod
+- [`LizardRepeatAtLocation()`](tesselations/lizard.scad#functionmodule-lizardrepeatatlocation) Func/Mod
+- [`LizardSingle()`](tesselations/lizard.scad#module-lizardsingle) Mod
+- [`LizardSingleOutline()`](tesselations/lizard.scad#module-lizardsingleoutline) Mod
+- [`LizardTriangle()`](tesselations/lizard.scad#functionmodule-lizardtriangle) Func/Mod
 
 ## M
 
@@ -211,12 +211,12 @@ An index of Functions, Modules, and Constants by name.
 - [`MakeShapeObject()`](shapes.scad#function-makeshapeobject) Func
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
-- [`MakeTesselationKite()`](tesselations.scad#function-maketesselationkite) Func
-- [`MakeTesselationKiteHexagon()`](tesselations.scad#module-maketesselationkitehexagon) Mod
+- [`MakeTesselationKite()`](tesselations/kite_tesselation.scad#function-maketesselationkite) Func
+- [`MakeTesselationKiteHexagon()`](tesselations/kite_tesselation.scad#module-maketesselationkitehexagon) Mod
 
 ## N
 
-- [`NormalizeVector()`](tesselations.scad#function-normalizevector) Func
+- [`NormalizeVector()`](tesselations/voronoi.scad#function-normalizevector) Func
 
 ## O
 
@@ -236,7 +236,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## Q
 
-- [`QuadrilateralCoords()`](tesselations.scad#function-quadrilateralcoords) Func
+- [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
 - [`QuicksortExtraFloors()`](no_lid.scad#function-quicksortextrafloors) Func
 
 ## R
@@ -345,22 +345,22 @@ An index of Functions, Modules, and Constants by name.
 ## T
 
 - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
-- [`TesselationChickenHex()`](tesselations.scad#module-tesselationchickenhex) Mod
+- [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
 - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
-- [`TesselationFromQuadradicPoints()`](tesselations.scad#function-tesselationfromquadradicpoints) Func
-- [`TesselationGoose()`](tesselations.scad#module-tesselationgoose) Mod
-- [`TesselationGooseArea()`](tesselations.scad#module-tesselationgoosearea) Mod
-- [`TesselationGooseBlock()`](tesselations.scad#module-tesselationgooseblock) Mod
-- [`TesselationGooseGrid()`](tesselations.scad#module-tesselationgoosegrid) Mod
-- [`TesselationHexKiteArea()`](tesselations.scad#module-tesselationhexkitearea) Mod
-- [`TesselationHexKiteAtLocation()`](tesselations.scad#module-tesselationhexkiteatlocation) Mod
+- [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
+- [`TesselationGoose()`](tesselations/goose.scad#module-tesselationgoose) Mod
+- [`TesselationGooseArea()`](tesselations/goose.scad#module-tesselationgoosearea) Mod
+- [`TesselationGooseBlock()`](tesselations/goose.scad#module-tesselationgooseblock) Mod
+- [`TesselationGooseGrid()`](tesselations/goose.scad#module-tesselationgoosegrid) Mod
+- [`TesselationHexKiteArea()`](tesselations/kite_tesselation.scad#module-tesselationhexkitearea) Mod
+- [`TesselationHexKiteAtLocation()`](tesselations/kite_tesselation.scad#module-tesselationhexkiteatlocation) Mod
 - [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
 - [`TesselationLeafOutline()`](tesselations.scad#functionmodule-tesselationleafoutline) Func/Mod
 - [`TesselationLeafOutlineMakePolygon()`](tesselations.scad#function-tesselationleafoutlinemakepolygon) Func
 - [`TesselationLeafOutlineMakeVeins()`](tesselations.scad#function-tesselationleafoutlinemakeveins) Func
 - [`TesselationLeafOutlineThree()`](tesselations.scad#functionmodule-tesselationleafoutlinethree) Func/Mod
 - [`TesselationPegasus()`](tesselations.scad#module-tesselationpegasus) Mod
-- [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
+- [`TesselationSideLine()`](tesselations/quad_tesselation.scad#function-tesselationsideline) Func
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod
@@ -378,8 +378,8 @@ An index of Functions, Modules, and Constants by name.
 
 ## V
 
-- [`Vornonoi()`](tesselations.scad#functionmodule-vornonoi) Func/Mod
-- [`VoronoiPoints()`](tesselations.scad#function-voronoipoints) Func
+- [`Vornonoi()`](tesselations/voronoi.scad#functionmodule-vornonoi) Func/Mod
+- [`VoronoiPoints()`](tesselations/voronoi.scad#function-voronoipoints) Func
 
 ## W
 
