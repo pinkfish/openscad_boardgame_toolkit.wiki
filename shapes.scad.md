@@ -1365,7 +1365,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_ESCHER_LIZARD, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_LIZARD, shape_thickness = 1, shape_width = 10));
 
 **Example 32:** 
 
@@ -1450,6 +1450,39 @@ layout are handled independantly.
 
     include <boardgame_toolkit.scad>
     ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE, shape_thickness = 1, shape_width = 10));
+
+**Example 40:** 
+
+<img align="left" alt="ShapeByType() Example 40" src="images/shapes/shapebytype_40.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PEGASUS, shape_thickness = 1, shape_width = 25));
+
+**Example 41:** 
+
+<img align="left" alt="ShapeByType() Example 41" src="images/shapes/shapebytype_41.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_GOOSE, shape_thickness = 1, shape_width = 25));
+
+**Example 42:** 
+
+<img align="left" alt="ShapeByType() Example 42" src="images/shapes/shapebytype_42.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_CHICKEN, shape_thickness = 1, shape_width = 25));
 
 ---
 

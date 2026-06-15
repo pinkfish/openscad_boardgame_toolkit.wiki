@@ -54,7 +54,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_PENTAGON_R13`](#constant-shape_type_pentagon_r13)
 - [`SHAPE_TYPE_PENTAGON_R14`](#constant-shape_type_pentagon_r14)
 - [`SHAPE_TYPE_PENTAGON_R15`](#constant-shape_type_pentagon_r15)
-- [`SHAPE_TYPE_ESCHER_LIZARD`](#constant-shape_type_escher_lizard)
+- [`SHAPE_TYPE_LIZARD`](#constant-shape_type_lizard)
 - [`SHAPE_TYPE_VORONOI`](#constant-shape_type_voronoi)
 - [`SHAPE_TYPE_LEAF`](#constant-shape_type_leaf)
 - [`SHAPE_TYPE_LEAF_VEINS`](#constant-shape_type_leaf_veins)
@@ -65,6 +65,9 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](#constant-shape_type_rhombi_tri_hexagonal)
 - [`SHAPE_TYPE_PENROSE_TILING_5`](#constant-shape_type_penrose_tiling_5)
 - [`SHAPE_TYPE_PENROSE_TILING_7`](#constant-shape_type_penrose_tiling_7)
+- [`SHAPE_TYPE_PEGASUS`](#constant-shape_type_pegasus)
+- [`SHAPE_TYPE_GOOSE`](#constant-shape_type_goose)
+- [`SHAPE_TYPE_CHICKEN`](#constant-shape_type_chicken)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_SHORT`](#constant-catch_short)
 - [`CATCH_LONG`](#constant-catch_long)
@@ -407,11 +410,11 @@ Makes a nice repeating pentagon shape.
 
 ---
 
-### Constant: SHAPE\_TYPE\_ESCHER\_LIZARD
+### Constant: SHAPE\_TYPE\_LIZARD
 
 **Description:** 
 
-Makes a nice repeating escher lizard shape.
+Makes a nice repeating lizard shape.
 
 ---
 
@@ -493,6 +496,30 @@ Make a shape that is a penrose tiling.
 **Description:** 
 
 Make a shape that is a penrose tiling.
+
+---
+
+### Constant: SHAPE\_TYPE\_PEGASUS
+
+**Description:** 
+
+Make a shape that is a pegasus tesselation.
+
+---
+
+### Constant: SHAPE\_TYPE\_GOOSE
+
+**Description:** 
+
+Make a shape that is a goose tesselation.
+
+---
+
+### Constant: SHAPE\_TYPE\_CHICKEN
+
+**Description:** 
+
+Make a nice chicken shape.
 
 ---
 
@@ -631,7 +658,7 @@ The detault type of label to use for all the lids.
 **Description:** 
 
 Helper function that does an offset with the size inside the difference of the object
-makes it easier for constructing outlines.
+makes it easier for constructing outlines.  If the offset is 0 does a solid shape.
 
 **Arguments:** 
 
