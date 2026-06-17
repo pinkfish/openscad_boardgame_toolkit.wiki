@@ -228,6 +228,7 @@ An index of Functions, Modules, and Constants by name.
 - [`PenroseTriangles()`](penrose_tiling.scad#function-penrosetriangles) Func
 - [`PenroseTrianglesDivision()`](penrose_tiling.scad#function-penrosetrianglesdivision) Func
 - [`PentagonTesselation()`](pentagon_tilings.scad#functionmodule-pentagontesselation) Func/Mod
+- [`PentagonTesselationArea()`](pentagon_tilings.scad#functionmodule-pentagontesselationarea) Func/Mod
 - [`PolygonApothemFromRadius()`](components.scad#function-polygonapothemfromradius) Func
 - [`PolygonBoxLidCatch()`](cap_box_polygon.scad#module-polygonboxlidcatch) Mod
 - [`PolygonRadiusFromApothem()`](components.scad#function-polygonradiusfromapothem) Func

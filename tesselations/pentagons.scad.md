@@ -1,4 +1,4 @@
-# LibFile: sheep.scad
+# LibFile: pentagons.scad
 
 This file has all the modules needed to make a sheep tesselation.
 

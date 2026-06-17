@@ -1502,8 +1502,8 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    $polygon_x = 0;
-    $polygon_y = 0;
+    $polygon_width = 100;
+    $polygon_length = 100;
     ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SHEEP, shape_thickness = 1, shape_width = 25));
 
 ---

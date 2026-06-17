@@ -82,7 +82,7 @@ Various modules to generate board game inserts.
 
 - [lizard.scad](#30-lizardscad) ([docs](lizard.scad))
 
-- [sheep.scad](#31-sheepscad) ([docs](sheep.scad))
+- [pentagons.scad](#31-pentagonsscad) ([docs](pentagons.scad))
 
 - [quad\_tesselations.scad](#32-quad_tesselationsscad) ([docs](quad_tesselations.scad))
 
@@ -394,6 +394,7 @@ Boxes with no lids.
 
 ## 16. [pentagon\_tilings.scad](pentagon_tilings.scad)
 
+    - [`PentagonTesselationArea()`](pentagon_tilings.scad#functionmodule-pentagontesselationarea) Func/Mod
     - [`PentagonTesselation()`](pentagon_tilings.scad#functionmodule-pentagontesselation) Func/Mod
     
 
@@ -600,7 +601,7 @@ A special card library box for card heavy games.
     - [`LizardHexTesselation()`](tesselations/lizard.scad#functionmodule-lizardhextesselation) Func/Mod
     
 
-## 31. [sheep.scad](tesselations/pentagons.scad)
+## 31. [pentagons.scad](tesselations/pentagons.scad)
 
     - [`SheepTesselation()`](tesselations/pentagons.scad#module-sheeptesselation) Mod
     
