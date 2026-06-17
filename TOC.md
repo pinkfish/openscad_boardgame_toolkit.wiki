@@ -82,9 +82,11 @@ Various modules to generate board game inserts.
 
 - [lizard.scad](#30-lizardscad) ([docs](lizard.scad))
 
-- [quad\_tesselations.scad](#31-quad_tesselationsscad) ([docs](quad_tesselations.scad))
+- [sheep.scad](#31-sheepscad) ([docs](sheep.scad))
 
-- [voronoi.scad](#32-voronoiscad) ([docs](voronoi.scad))
+- [quad\_tesselations.scad](#32-quad_tesselationsscad) ([docs](quad_tesselations.scad))
+
+- [voronoi.scad](#33-voronoiscad) ([docs](voronoi.scad))
 
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
@@ -177,6 +179,7 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_PEGASUS`](base_bgtk.scad#constant-shape_type_pegasus) Const
     - [`SHAPE_TYPE_GOOSE`](base_bgtk.scad#constant-shape_type_goose) Const
     - [`SHAPE_TYPE_CHICKEN`](base_bgtk.scad#constant-shape_type_chicken) Const
+    - [`SHAPE_TYPE_SHEEP`](base_bgtk.scad#constant-shape_type_sheep) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_SHORT`](base_bgtk.scad#constant-catch_short) Const
     - [`CATCH_LONG`](base_bgtk.scad#constant-catch_long) Const
@@ -516,7 +519,11 @@ Slipover box pieces for the slipover boxes with polygon outline.
     - [`HexagonalTesselationGenerateEdge()`](tesselations.scad#function-hexagonaltesselationgenerateedge) Func
     - [`HexagonalTesselation()`](tesselations.scad#functionmodule-hexagonaltesselation) Func/Mod
     - [`SquareTesselation()`](tesselations.scad#functionmodule-squaretesselation) Func/Mod
+    - [`TESSELATION_LINE_NORMAL`](tesselations.scad#constant-tesselation_line_normal) Const
+    - [`TESSELATION_LINE_FLIPPED`](tesselations.scad#constant-tesselation_line_flipped) Const
+    - [`TESSELATION_LINE_SYMETRIC`](tesselations.scad#constant-tesselation_line_symetric) Const
     - [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
+    - [`TesselationPolygon()`](tesselations.scad#function-tesselationpolygon) Func
     - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
     - [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
     - [`TesselationLeafOutline()`](tesselations.scad#functionmodule-tesselationleafoutline) Func/Mod
@@ -593,13 +600,18 @@ A special card library box for card heavy games.
     - [`LizardHexTesselation()`](tesselations/lizard.scad#functionmodule-lizardhextesselation) Func/Mod
     
 
-## 31. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
+## 31. [sheep.scad](tesselations/pentagons.scad)
+
+    - [`SheepTesselation()`](tesselations/pentagons.scad#module-sheeptesselation) Mod
+    
+
+## 32. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
 
     - [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
     - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
     
 
-## 32. [voronoi.scad](tesselations/voronoi.scad)
+## 33. [voronoi.scad](tesselations/voronoi.scad)
 
     - [`VoronoiPoints()`](tesselations/voronoi.scad#function-voronoipoints) Func
     - [`NormalizeVector()`](tesselations/voronoi.scad#function-normalizevector) Func

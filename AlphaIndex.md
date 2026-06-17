@@ -296,12 +296,14 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_PENTAGON_R8`](base_bgtk.scad#constant-shape_type_pentagon_r8) Const
 - [`SHAPE_TYPE_PENTAGON_R9`](base_bgtk.scad#constant-shape_type_pentagon_r9) Const
 - [`SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL`](base_bgtk.scad#constant-shape_type_rhombi_tri_hexagonal) Const
+- [`SHAPE_TYPE_SHEEP`](base_bgtk.scad#constant-shape_type_sheep) Const
 - [`SHAPE_TYPE_SQUARE`](base_bgtk.scad#constant-shape_type_square) Const
 - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
 - [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
 - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
 - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
+- [`SheepTesselation()`](tesselations/pentagons.scad#module-sheeptesselation) Mod
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
 - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
@@ -345,6 +347,9 @@ An index of Functions, Modules, and Constants by name.
 ## T
 
 - [`Teapot2d()`](shapes.scad#module-teapot2d) Mod
+- [`TESSELATION_LINE_FLIPPED`](tesselations.scad#constant-tesselation_line_flipped) Const
+- [`TESSELATION_LINE_NORMAL`](tesselations.scad#constant-tesselation_line_normal) Const
+- [`TESSELATION_LINE_SYMETRIC`](tesselations.scad#constant-tesselation_line_symetric) Const
 - [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
 - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
 - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
@@ -360,6 +365,7 @@ An index of Functions, Modules, and Constants by name.
 - [`TesselationLeafOutlineMakeVeins()`](tesselations.scad#function-tesselationleafoutlinemakeveins) Func
 - [`TesselationLeafOutlineThree()`](tesselations.scad#functionmodule-tesselationleafoutlinethree) Func/Mod
 - [`TesselationPegasus()`](tesselations.scad#module-tesselationpegasus) Mod
+- [`TesselationPolygon()`](tesselations.scad#function-tesselationpolygon) Func
 - [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod

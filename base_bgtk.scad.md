@@ -68,6 +68,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_PEGASUS`](#constant-shape_type_pegasus)
 - [`SHAPE_TYPE_GOOSE`](#constant-shape_type_goose)
 - [`SHAPE_TYPE_CHICKEN`](#constant-shape_type_chicken)
+- [`SHAPE_TYPE_SHEEP`](#constant-shape_type_sheep)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_SHORT`](#constant-catch_short)
 - [`CATCH_LONG`](#constant-catch_long)
@@ -520,6 +521,14 @@ Make a shape that is a goose tesselation.
 **Description:** 
 
 Make a nice chicken shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_SHEEP
+
+**Description:** 
+
+Make a nice sheep shape.
 
 ---
 

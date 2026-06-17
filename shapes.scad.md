@@ -1495,6 +1495,17 @@ layout are handled independantly.
     $polygon_length = 100;
     ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_CHICKEN, shape_thickness = 1, shape_width = 25));
 
+**Example 44:** 
+
+<img align="left" alt="ShapeByType() Example 44" src="images/shapes/shapebytype_44.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_SHEEP, shape_thickness = 1, shape_width = 25));
+
 ---
 
 ### Module: PortugalCastle()

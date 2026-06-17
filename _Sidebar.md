@@ -58,6 +58,7 @@
 - [goose.scad](goose.scad)
 - [kite\_tesselations.scad](kite_tesselations.scad)
 - [lizard.scad](lizard.scad)
+- [sheep.scad](sheep.scad)
 - [quad\_tesselations.scad](quad_tesselations.scad)
 - [voronoi.scad](voronoi.scad)
 
