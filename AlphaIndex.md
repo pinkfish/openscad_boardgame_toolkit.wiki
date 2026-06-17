@@ -360,7 +360,7 @@ An index of Functions, Modules, and Constants by name.
 - [`TesselationLeafOutlineMakeVeins()`](tesselations.scad#function-tesselationleafoutlinemakeveins) Func
 - [`TesselationLeafOutlineThree()`](tesselations.scad#functionmodule-tesselationleafoutlinethree) Func/Mod
 - [`TesselationPegasus()`](tesselations.scad#module-tesselationpegasus) Mod
-- [`TesselationSideLine()`](tesselations/quad_tesselation.scad#function-tesselationsideline) Func
+- [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
 - [`Tetrahedron()`](shapes3d.scad#module-tetrahedron) Mod
 - [`Torch2d()`](shapes.scad#module-torch2d) Mod
 - [`Torch2dOutline()`](shapes.scad#module-torch2doutline) Mod

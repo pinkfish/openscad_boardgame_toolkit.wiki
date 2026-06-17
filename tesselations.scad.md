@@ -15,6 +15,7 @@ To use, add the following lines to the beginning of your file:
 - [`HexagonalTesselationGenerateEdge()`](#function-hexagonaltesselationgenerateedge)
 - [`HexagonalTesselation()`](#functionmodule-hexagonaltesselation)
 - [`SquareTesselation()`](#functionmodule-squaretesselation)
+- [`TesselationSideLine()`](#function-tesselationsideline)
 - [`TesselationDrop()`](#functionmodule-tesselationdrop)
 - [`TesselationLeaf()`](#module-tesselationleaf)
 - [`TesselationLeafOutline()`](#functionmodule-tesselationleafoutline)
@@ -282,6 +283,21 @@ direction using the set of points to create the line.
     ));
 
 <br clear="all" /><br/>
+
+---
+
+### Function: TesselationSideLine()
+
+**Description:** 
+
+Do the tesselation from a side line.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`path`               | the path to point the side on
+`side`               | the pattern to do with the side
 
 ---
 

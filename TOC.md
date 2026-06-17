@@ -516,6 +516,7 @@ Slipover box pieces for the slipover boxes with polygon outline.
     - [`HexagonalTesselationGenerateEdge()`](tesselations.scad#function-hexagonaltesselationgenerateedge) Func
     - [`HexagonalTesselation()`](tesselations.scad#functionmodule-hexagonaltesselation) Func/Mod
     - [`SquareTesselation()`](tesselations.scad#functionmodule-squaretesselation) Func/Mod
+    - [`TesselationSideLine()`](tesselations.scad#function-tesselationsideline) Func
     - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
     - [`TesselationLeaf()`](tesselations.scad#module-tesselationleaf) Mod
     - [`TesselationLeafOutline()`](tesselations.scad#functionmodule-tesselationleafoutline) Func/Mod
@@ -595,7 +596,6 @@ A special card library box for card heavy games.
 ## 31. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
 
     - [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
-    - [`TesselationSideLine()`](tesselations/quad_tesselation.scad#function-tesselationsideline) Func
     - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
     
 

@@ -1222,7 +1222,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R3, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R2, shape_thickness = 1, shape_width = 10, pentagon_first_angle_modifier=10));
 
 **Example 19:** 
 
@@ -1233,7 +1233,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R4, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R3, shape_thickness = 1, shape_width = 10));
 
 **Example 20:** 
 
@@ -1244,7 +1244,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R5, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R4, shape_thickness = 1, shape_width = 10));
 
 **Example 21:** 
 
@@ -1255,7 +1255,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R6, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R5, shape_thickness = 1, shape_width = 10));
 
 **Example 22:** 
 
@@ -1266,7 +1266,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R7, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R6, shape_thickness = 1, shape_width = 10));
 
 **Example 23:** 
 
@@ -1277,7 +1277,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R8, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R7, shape_thickness = 1, shape_width = 10));
 
 **Example 24:** 
 
@@ -1288,7 +1288,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R9, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R8, shape_thickness = 1, shape_width = 10));
 
 **Example 25:** 
 
@@ -1299,7 +1299,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R10, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R9, shape_thickness = 1, shape_width = 10));
 
 **Example 26:** 
 
@@ -1310,7 +1310,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R11, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R10, shape_thickness = 1, shape_width = 10));
 
 **Example 27:** 
 
@@ -1321,7 +1321,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R12, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R11, shape_thickness = 1, shape_width = 10));
 
 **Example 28:** 
 
@@ -1332,7 +1332,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R13, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R12, shape_thickness = 1, shape_width = 10));
 
 **Example 29:** 
 
@@ -1343,7 +1343,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R14, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R13, shape_thickness = 1, shape_width = 10));
 
 **Example 30:** 
 
@@ -1354,7 +1354,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R15, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R14, shape_thickness = 1, shape_width = 10));
 
 **Example 31:** 
 
@@ -1365,7 +1365,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_LIZARD, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENTAGON_R15, shape_thickness = 1, shape_width = 10));
 
 **Example 32:** 
 
@@ -1376,7 +1376,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_LIZARD, shape_thickness = 1, shape_width = 10));
 
 **Example 33:** 
 
@@ -1387,7 +1387,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_HALF_REGULAR_HEXAGON, shape_thickness = 1, shape_width = 20));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_RHOMBI_TRI_HEXAGONAL, shape_thickness = 1, shape_width = 10));
 
 **Example 34:** 
 
@@ -1398,7 +1398,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_x = 0;
     $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DROP, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_HALF_REGULAR_HEXAGON, shape_thickness = 1, shape_width = 20));
 
 **Example 35:** 
 
@@ -1407,9 +1407,9 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    $polygon_width = 100;
-    $polygon_length = 100;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_VORONOI, shape_thickness = 1, shape_width = 10));
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DROP, shape_thickness = 1, shape_width = 10));
 
 **Example 36:** 
 
@@ -1420,7 +1420,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_width = 100;
     $polygon_length = 100;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENROSE_TILING_5, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_VORONOI, shape_thickness = 1, shape_width = 10));
 
 **Example 37:** 
 
@@ -1431,7 +1431,7 @@ layout are handled independantly.
     include <boardgame_toolkit.scad>
     $polygon_width = 100;
     $polygon_length = 100;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENROSE_TILING_7, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENROSE_TILING_5, shape_thickness = 1, shape_width = 10));
 
 **Example 38:** 
 
@@ -1440,7 +1440,9 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL, shape_thickness = 1, shape_width = 10));
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PENROSE_TILING_7, shape_thickness = 1, shape_width = 10));
 
 **Example 39:** 
 
@@ -1449,7 +1451,7 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE, shape_thickness = 1, shape_width = 10));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL, shape_thickness = 1, shape_width = 10));
 
 **Example 40:** 
 
@@ -1458,9 +1460,7 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    $polygon_x = 0;
-    $polygon_y = 0;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PEGASUS, shape_thickness = 1, shape_width = 25));
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_DELTOID_TRIHEXAGONAL_KITE, shape_thickness = 1, shape_width = 10));
 
 **Example 41:** 
 
@@ -1469,13 +1469,24 @@ layout are handled independantly.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    $polygon_width = 100;
-    $polygon_length = 100;
-    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_GOOSE, shape_thickness = 1, shape_width = 25));
+    $polygon_x = 0;
+    $polygon_y = 0;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_PEGASUS, shape_thickness = 1, shape_width = 25));
 
 **Example 42:** 
 
 <img align="left" alt="ShapeByType() Example 42" src="images/shapes/shapebytype_42.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    $polygon_width = 100;
+    $polygon_length = 100;
+    ShapeByType(MakeShapeObject(shape_type = SHAPE_TYPE_GOOSE, shape_thickness = 1, shape_width = 25));
+
+**Example 43:** 
+
+<img align="left" alt="ShapeByType() Example 43" src="images/shapes/shapebytype_43.png" width="320" height="240">
 
 <br clear="all" />
 

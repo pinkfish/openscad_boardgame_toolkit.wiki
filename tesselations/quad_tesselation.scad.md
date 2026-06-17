@@ -9,7 +9,6 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 - [`QuadrilateralCoords()`](#function-quadrilateralcoords)
-- [`TesselationSideLine()`](#function-tesselationsideline)
 - [`TesselationFromQuadradicPoints()`](#function-tesselationfromquadradicpoints)
 
 
@@ -51,21 +50,6 @@ its four interior angles and the length of one side.
     polygon(QuadrilateralCoords(angles=[60, 120, 60, 120], side=20, side_ratio=1.5));
 
 <br clear="all" /><br/>
-
----
-
-### Function: TesselationSideLine()
-
-**Description:** 
-
-Do the tesselation from a side line.
-
-**Arguments:** 
-
-<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
--------------------- | ------------
-`path`               | the path to point the side on
-`side`               | the pattern to do with the side
 
 ---
 
