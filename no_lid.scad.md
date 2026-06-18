@@ -193,5 +193,24 @@ Makes a polygon box with no lid.
 
 <br clear="all" /><br/>
 
+**Example 2:** 
+
+<img align="left" alt="MakePolygonBoxWithNoLid() Example 2" src="images/no_lid/makepolygonboxwithnolid_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakePolygonBoxWithNoLid(
+      size=[100, 20],
+      sides=6,
+      make_finger_x=false,
+      make_finger_y=false,
+      hollow=1,
+      hollow_radius=object(top=2, bottom=20 * 3 / 4, radius=2),
+      stackable=STACKABLE_TYPE_INSIDE,
+      magnet=object(type=MAGNET_SLOT_TYPE_RECT, size=[12, 6, 1.5]),
+      offset_sweep_options=object(offset="delta", check_valid=true, quality=1, steps=16),
+    );
+
 ---
 
