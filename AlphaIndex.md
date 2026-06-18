@@ -261,6 +261,7 @@ An index of Functions, Modules, and Constants by name.
 
 - [`SawBlade2d()`](shapes.scad#module-sawblade2d) Mod
 - [`SawBlade2dOutline()`](shapes.scad#module-sawblade2doutline) Mod
+- [`SHAPE_TYPE_BIRD`](base_bgtk.scad#constant-shape_type_bird) Const
 - [`SHAPE_TYPE_CHICKEN`](base_bgtk.scad#constant-shape_type_chicken) Const
 - [`SHAPE_TYPE_CIRCLE`](base_bgtk.scad#constant-shape_type_circle) Const
 - [`SHAPE_TYPE_CLOUD`](base_bgtk.scad#constant-shape_type_cloud) Const
@@ -351,6 +352,9 @@ An index of Functions, Modules, and Constants by name.
 - [`TESSELATION_LINE_FLIPPED`](tesselations.scad#constant-tesselation_line_flipped) Const
 - [`TESSELATION_LINE_NORMAL`](tesselations.scad#constant-tesselation_line_normal) Const
 - [`TESSELATION_LINE_SYMETRIC`](tesselations.scad#constant-tesselation_line_symetric) Const
+- [`TesselationBirdArea()`](tesselations/quad_tesselation.scad#module-tesselationbirdarea) Mod
+- [`TesselationBirdBlock()`](tesselations/quad_tesselation.scad#module-tesselationbirdblock) Mod
+- [`TesselationBirdGrid()`](tesselations/quad_tesselation.scad#module-tesselationbirdgrid) Mod
 - [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
 - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
 - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func

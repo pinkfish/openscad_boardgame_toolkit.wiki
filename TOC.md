@@ -180,6 +180,7 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_GOOSE`](base_bgtk.scad#constant-shape_type_goose) Const
     - [`SHAPE_TYPE_CHICKEN`](base_bgtk.scad#constant-shape_type_chicken) Const
     - [`SHAPE_TYPE_SHEEP`](base_bgtk.scad#constant-shape_type_sheep) Const
+    - [`SHAPE_TYPE_BIRD`](base_bgtk.scad#constant-shape_type_bird) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_SHORT`](base_bgtk.scad#constant-catch_short) Const
     - [`CATCH_LONG`](base_bgtk.scad#constant-catch_long) Const
@@ -610,6 +611,9 @@ A special card library box for card heavy games.
 
     - [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
     - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
+    - [`TesselationBirdBlock()`](tesselations/quad_tesselation.scad#module-tesselationbirdblock) Mod
+    - [`TesselationBirdGrid()`](tesselations/quad_tesselation.scad#module-tesselationbirdgrid) Mod
+    - [`TesselationBirdArea()`](tesselations/quad_tesselation.scad#module-tesselationbirdarea) Mod
     
 
 ## 33. [voronoi.scad](tesselations/voronoi.scad)
