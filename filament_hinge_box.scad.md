@@ -60,6 +60,9 @@ specified as a an argument to the system.
 `spin`               | the spin to spin the box by (default 0)
 `anchor`             | the anchor to use (default BOTTOM + FRONT + LEFT)
 `orient`             | the orientation to use (default UP)
+`positive_only_children` | the list of children to be positive only
+`positive_negative_children` | the list of children to be positive and negative
+`positive_colour`    | colour of the postive pieces [default\_positive\_colour](base_bgtk.scad#constant-default_positive_colour)
 
 **Example 1:** 
 
