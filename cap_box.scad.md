@@ -128,7 +128,7 @@ deal with the box sizes.
 <img align="left" alt="MakeBoxWithCapLid() Example 2" src="images/cap_box/makeboxwithcaplid_2.png" width="320" height="240">
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid([100, 50, 10], lid_finger_hold_len = 4);
+    MakeBoxWithCapLid([50, 50, 20], lid_finger_hold_len = 4);
 
 <br clear="all" /><br/>
 
@@ -139,7 +139,7 @@ deal with the box sizes.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid([100, 50, 5], cap_height = 2, finger_hold_height = 1);
+    MakeBoxWithCapLid([50, 50, 10], cap_height = 2, finger_hold_height = 1);
 
 **Example 4:** 
 
@@ -148,7 +148,7 @@ deal with the box sizes.
 <br clear="all" />
 
     include <boardgame_toolkit.scad>
-    MakeBoxWithCapLid([100, 50, 5], cap_height = 2, finger_hold_height = 1, corner_rounding=1, top_rounding=2, bottom_rounding=3);
+    MakeBoxWithCapLid([30, 30, 15], cap_height = 2, finger_hold_height = 1, corner_rounding=1, top_rounding=2, bottom_rounding=3);
 
 ---
 

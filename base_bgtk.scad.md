@@ -70,6 +70,7 @@ To use, add the following lines to the beginning of your file:
 - [`SHAPE_TYPE_CHICKEN`](#constant-shape_type_chicken)
 - [`SHAPE_TYPE_SHEEP`](#constant-shape_type_sheep)
 - [`SHAPE_TYPE_BIRD`](#constant-shape_type_bird)
+- [`SHAPE_TYPE_FLYING_BIRD`](#constant-shape_type_flying_bird)
 - [`CATCH_NONE`](#constant-catch_none)
 - [`CATCH_SHORT`](#constant-catch_short)
 - [`CATCH_LONG`](#constant-catch_long)
@@ -538,6 +539,14 @@ Make a nice sheep shape.
 **Description:** 
 
 Make a nice bird shape.
+
+---
+
+### Constant: SHAPE\_TYPE\_FLYING\_BIRD
+
+**Description:** 
+
+Make a nice flying bird shape.
 
 ---
 

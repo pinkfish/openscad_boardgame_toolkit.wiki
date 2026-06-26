@@ -10,6 +10,7 @@ To use, add the following lines to the beginning of your file:
 
 - [`QuadrilateralCoords()`](#function-quadrilateralcoords)
 - [`TesselationFromQuadradicPoints()`](#function-tesselationfromquadradicpoints)
+- [`TesselationBird()`](#module-tesselationbird)
 - [`TesselationBirdBlock()`](#module-tesselationbirdblock)
 - [`TesselationBirdGrid()`](#module-tesselationbirdgrid)
 - [`TesselationBirdArea()`](#module-tesselationbirdarea)
@@ -71,6 +72,57 @@ Make a nice tesselation from a set of points and sides.
 `side2`              | the line for the one side, [-0.5, x] - [0.5, x]
 `side3`              | the line for the one side, [-0.5, x] - [0.5, x]
 `side4`              | the line for the one side, [-0.5, x] - [0.5, x]
+
+---
+
+### Module: TesselationBird()
+
+**Description:** 
+
+A simple bird tesselation.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | the size of the bird
+`thickness`          | the thickness of the bird
+
+**Example 1:** 
+
+<img align="left" alt="TesselationBird() Example 1" src="images/quad_tesselation/tesselationbird.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationBird(size=20);
+
+<br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="TesselationBird() Example 2" src="images/quad_tesselation/tesselationbird_2.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationBird(size=20, flip=true);
+
+<br clear="all" /><br/>
+
+**Example 3:** 
+
+<img align="left" alt="TesselationBird() Example 3" src="images/quad_tesselation/tesselationbird_3.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationBird(size=20, thickness=1);
+
+<br clear="all" /><br/>
+
+**Example 4:** 
+
+<img align="left" alt="TesselationBird() Example 4" src="images/quad_tesselation/tesselationbird_4.png" width="320" height="240">
+
+    include <boardgame_toolkit.scad>
+    TesselationBird(size=20, thickness=1, outer_offset=0.1);
+
+<br clear="all" /><br/>
 
 ---
 

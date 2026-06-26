@@ -39,6 +39,7 @@
 - [flags.scad](flags.scad)
 - [shapes.scad](shapes.scad)
 - [shapes3d.scad](shapes3d.scad)
+- [shape\_type.scad](shape_type.scad)
 
 **Slicing:** 
 
@@ -56,6 +57,7 @@
 - [penrose\_tilings.scad](penrose_tilings.scad)
 - [chicken.scad](chicken.scad)
 - [goose.scad](goose.scad)
+- [hex\_tesselations.scad](hex_tesselations.scad)
 - [kite\_tesselations.scad](kite_tesselations.scad)
 - [lizard.scad](lizard.scad)
 - [pentagons.scad](pentagons.scad)

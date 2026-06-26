@@ -53,6 +53,8 @@ Flags for a selection of countries.
 Shapes for all sorts of things.
 - [shapes3d.scad](#18-shapes3dscad) ([docs](shapes3d.scad))
 3d Shapes for all sorts of things.
+- [shape\_type.scad](#27-shape_typescad) ([docs](shape_type.scad))
+Shapes for all sorts of things.
 
 **Slicing:** 
 
@@ -74,19 +76,21 @@ Various modules to generate board game inserts.
 
 - [penrose\_tilings.scad](#26-penrose_tilingsscad) ([docs](penrose_tilings.scad))
 
-- [chicken.scad](#27-chickenscad) ([docs](chicken.scad))
+- [chicken.scad](#28-chickenscad) ([docs](chicken.scad))
 
-- [goose.scad](#28-goosescad) ([docs](goose.scad))
+- [goose.scad](#29-goosescad) ([docs](goose.scad))
 
-- [kite\_tesselations.scad](#29-kite_tesselationsscad) ([docs](kite_tesselations.scad))
+- [hex\_tesselations.scad](#30-hex_tesselationsscad) ([docs](hex_tesselations.scad))
 
-- [lizard.scad](#30-lizardscad) ([docs](lizard.scad))
+- [kite\_tesselations.scad](#31-kite_tesselationsscad) ([docs](kite_tesselations.scad))
 
-- [pentagons.scad](#31-pentagonsscad) ([docs](pentagons.scad))
+- [lizard.scad](#32-lizardscad) ([docs](lizard.scad))
 
-- [quad\_tesselations.scad](#32-quad_tesselationsscad) ([docs](quad_tesselations.scad))
+- [pentagons.scad](#33-pentagonsscad) ([docs](pentagons.scad))
 
-- [voronoi.scad](#33-voronoiscad) ([docs](voronoi.scad))
+- [quad\_tesselations.scad](#34-quad_tesselationsscad) ([docs](quad_tesselations.scad))
+
+- [voronoi.scad](#35-voronoiscad) ([docs](voronoi.scad))
 
 
 ## 1. [boardgame\_toolkit.scad](boardgame_toolkit.scad)
@@ -181,6 +185,7 @@ Basic pieces of the board game insert system.
     - [`SHAPE_TYPE_CHICKEN`](base_bgtk.scad#constant-shape_type_chicken) Const
     - [`SHAPE_TYPE_SHEEP`](base_bgtk.scad#constant-shape_type_sheep) Const
     - [`SHAPE_TYPE_BIRD`](base_bgtk.scad#constant-shape_type_bird) Const
+    - [`SHAPE_TYPE_FLYING_BIRD`](base_bgtk.scad#constant-shape_type_flying_bird) Const
     - [`CATCH_NONE`](base_bgtk.scad#constant-catch_none) Const
     - [`CATCH_SHORT`](base_bgtk.scad#constant-catch_short) Const
     - [`CATCH_LONG`](base_bgtk.scad#constant-catch_long) Const
@@ -444,8 +449,6 @@ Shapes for all sorts of things.
     - [`SingleLog2d()`](shapes.scad#module-singlelog2d) Mod
     - [`Tower2d()`](shapes.scad#module-tower2d) Mod
     - [`Sign2d()`](shapes.scad#module-sign2d) Mod
-    - [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
-    - [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
     - [`PortugalCastle()`](shapes.scad#module-portugalcastle) Mod
     - [`TrainOutline()`](shapes.scad#module-trainoutline) Mod
     - [`WagonOutline()`](shapes.scad#module-wagonoutline) Mod
@@ -570,12 +573,20 @@ A special card library box for card heavy games.
     - [`PenroseTiling()`](penrose_tiling.scad#functionmodule-penrosetiling) Func/Mod
     
 
-## 27. [chicken.scad](tesselations/chicken.scad)
+## 27. [shape\_type.scad](shape_type.scad)
+
+Shapes for all sorts of things.  
+- [Shapes](shape_type.scad#section-shapes)  
+    - [`ShapeNeedsInnerControl()`](shape_type.scad#function-shapeneedsinnercontrol) Func
+    - [`ShapeByType()`](shape_type.scad#module-shapebytype) Mod
+    
+
+## 28. [chicken.scad](tesselations/chicken.scad)
 
     - [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
     
 
-## 28. [goose.scad](tesselations/goose.scad)
+## 29. [goose.scad](tesselations/goose.scad)
 
     - [`TesselationGoose()`](tesselations/goose.scad#module-tesselationgoose) Mod
     - [`TesselationGooseBlock()`](tesselations/goose.scad#module-tesselationgooseblock) Mod
@@ -583,7 +594,15 @@ A special card library box for card heavy games.
     - [`TesselationGooseArea()`](tesselations/goose.scad#module-tesselationgoosearea) Mod
     
 
-## 29. [kite\_tesselations.scad](tesselations/kite_tesselation.scad)
+## 30. [hex\_tesselations.scad](tesselations/hex_tesselation.scad)
+
+    - [`generate_hexagon()`](tesselations/hex_tesselation.scad#function-generate_hexagon) Func
+    - [`FlyingBirdTesselation()`](tesselations/hex_tesselation.scad#functionmodule-flyingbirdtesselation) Func/Mod
+    - [`TesselationFlyingBirdGrid()`](tesselations/hex_tesselation.scad#module-tesselationflyingbirdgrid) Mod
+    - [`TesselationFlyingBirdArea()`](tesselations/hex_tesselation.scad#module-tesselationflyingbirdarea) Mod
+    
+
+## 31. [kite\_tesselations.scad](tesselations/kite_tesselation.scad)
 
     - [`MakeTesselationKite()`](tesselations/kite_tesselation.scad#function-maketesselationkite) Func
     - [`MakeTesselationKiteHexagon()`](tesselations/kite_tesselation.scad#module-maketesselationkitehexagon) Mod
@@ -591,7 +610,7 @@ A special card library box for card heavy games.
     - [`TesselationHexKiteArea()`](tesselations/kite_tesselation.scad#module-tesselationhexkitearea) Mod
     
 
-## 30. [lizard.scad](tesselations/lizard.scad)
+## 32. [lizard.scad](tesselations/lizard.scad)
 
     - [`LizardSingle()`](tesselations/lizard.scad#module-lizardsingle) Mod
     - [`LizardTriangle()`](tesselations/lizard.scad#functionmodule-lizardtriangle) Func/Mod
@@ -602,21 +621,23 @@ A special card library box for card heavy games.
     - [`LizardHexTesselation()`](tesselations/lizard.scad#functionmodule-lizardhextesselation) Func/Mod
     
 
-## 31. [pentagons.scad](tesselations/pentagons.scad)
+## 33. [pentagons.scad](tesselations/pentagons.scad)
 
-    - [`SheepTesselation()`](tesselations/pentagons.scad#module-sheeptesselation) Mod
+    - [`SheepTesselation()`](tesselations/pentagons.scad#functionmodule-sheeptesselation) Func/Mod
+    - [`SheepTesselationArea()`](tesselations/pentagons.scad#module-sheeptesselationarea) Mod
     
 
-## 32. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
+## 34. [quad\_tesselations.scad](tesselations/quad_tesselation.scad)
 
     - [`QuadrilateralCoords()`](tesselations/quad_tesselation.scad#function-quadrilateralcoords) Func
     - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
+    - [`TesselationBird()`](tesselations/quad_tesselation.scad#module-tesselationbird) Mod
     - [`TesselationBirdBlock()`](tesselations/quad_tesselation.scad#module-tesselationbirdblock) Mod
     - [`TesselationBirdGrid()`](tesselations/quad_tesselation.scad#module-tesselationbirdgrid) Mod
     - [`TesselationBirdArea()`](tesselations/quad_tesselation.scad#module-tesselationbirdarea) Mod
     
 
-## 33. [voronoi.scad](tesselations/voronoi.scad)
+## 35. [voronoi.scad](tesselations/voronoi.scad)
 
     - [`VoronoiPoints()`](tesselations/voronoi.scad#function-voronoipoints) Func
     - [`NormalizeVector()`](tesselations/voronoi.scad#function-normalizevector) Func

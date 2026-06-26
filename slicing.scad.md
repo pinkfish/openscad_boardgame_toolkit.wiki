@@ -56,7 +56,7 @@ second child is the piece to use for making the join (this should be in 2d).
          MakeBoxWithSlipoverLid(size = [100, 50, 20],
              foot = 2, floor_thickness = 1.5, lid_thickness = 1.5, wall_thickness = 1.5)
          {
-             cube(97, 47, 20);
+              cube([$inner_width, $inner_length, 20]);
          }
          MakePuzzleJoin();
     }
@@ -72,7 +72,7 @@ second child is the piece to use for making the join (this should be in 2d).
          MakeBoxWithSlipoverLid(size = [100, 50, 20],
              foot = 2, floor_thickness = 1.5, lid_thickness = 1.5, wall_thickness = 1.5)
          {
-             cube(97, 47, 20);
+              cube([$inner_width, $inner_length, 20]);
          }
          MakePuzzleJoin();
     }
@@ -88,7 +88,7 @@ second child is the piece to use for making the join (this should be in 2d).
          MakeBoxWithSlipoverLid(size = [100, 50, 20],
          foot = 2, floor_thickness = 1.5, lid_thickness = 1.5, wall_thickness = 1.5)
          {
-             cube(97, 47, 20);
+              cube([$inner_width, $inner_length, 20]);
          }
          MakePuzzleJoin();
     }

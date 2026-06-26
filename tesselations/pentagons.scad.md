@@ -8,10 +8,11 @@ To use, add the following lines to the beginning of your file:
 
 ## File Contents
 
-- [`SheepTesselation()`](#module-sheeptesselation)
+- [`SheepTesselation()`](#functionmodule-sheeptesselation)
+- [`SheepTesselationArea()`](#module-sheeptesselationarea)
 
 
-### Module: SheepTesselation()
+### Function/Module: SheepTesselation()
 
 **Description:** 
 
@@ -34,6 +35,32 @@ Make a sheep tesselation.
     SheepTesselation(size=20, x=0, y=0, thickness=2);
 
 <br clear="all" /><br/>
+
+---
+
+### Module: SheepTesselationArea()
+
+**Description:** 
+
+Make a sheep tesselation area.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`size`               | length of the sheep
+`width`              | width of the space
+`length`             | length of the space
+`thickness`          | thickness of the sheep
+
+**Example 1:** 
+
+<img align="left" alt="SheepTesselationArea() Example 1" src="images/pentagons/sheeptesselationarea.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SheepTesselationArea(size=20, width=200, length=100, thickness=1);
 
 ---
 

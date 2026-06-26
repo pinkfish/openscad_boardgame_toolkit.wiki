@@ -2,7 +2,7 @@
 
 An index of Functions, Modules, and Constants by name.
 
-[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [Q](#q)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)  [W](#w)
+[A](#a)  [B](#b)  [C](#c)  [D](#d)  [F](#f)  [G](#g)  [H](#h)  [I](#i)  [L](#l)  [M](#m)  [N](#n)  [O](#o)  [P](#p)  [Q](#q)  [R](#r)  [S](#s)  [T](#t)  [U](#u)  [V](#v)  [W](#w)
 
 ## A
 
@@ -109,6 +109,11 @@ An index of Functions, Modules, and Constants by name.
 - [`Fist2d()`](shapes.scad#module-fist2d) Mod
 - [`Fist2dOutline()`](shapes.scad#module-fist2doutline) Mod
 - [`FlagBackgroundAndBorder()`](flags.scad#module-flagbackgroundandborder) Mod
+- [`FlyingBirdTesselation()`](tesselations/hex_tesselation.scad#functionmodule-flyingbirdtesselation) Func/Mod
+
+## G
+
+- [`generate_hexagon()`](tesselations/hex_tesselation.scad#function-generate_hexagon) Func
 
 ## H
 
@@ -270,6 +275,7 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_DENSE_HEX`](base_bgtk.scad#constant-shape_type_dense_hex) Const
 - [`SHAPE_TYPE_DENSE_TRIANGLE`](base_bgtk.scad#constant-shape_type_dense_triangle) Const
 - [`SHAPE_TYPE_DROP`](base_bgtk.scad#constant-shape_type_drop) Const
+- [`SHAPE_TYPE_FLYING_BIRD`](base_bgtk.scad#constant-shape_type_flying_bird) Const
 - [`SHAPE_TYPE_GOOSE`](base_bgtk.scad#constant-shape_type_goose) Const
 - [`SHAPE_TYPE_HALF_REGULAR_HEXAGON`](base_bgtk.scad#constant-shape_type_half_regular_hexagon) Const
 - [`SHAPE_TYPE_HEX`](base_bgtk.scad#constant-shape_type_hex) Const
@@ -303,9 +309,10 @@ An index of Functions, Modules, and Constants by name.
 - [`SHAPE_TYPE_SUPERSHAPE`](base_bgtk.scad#constant-shape_type_supershape) Const
 - [`SHAPE_TYPE_TRIANGLE`](base_bgtk.scad#constant-shape_type_triangle) Const
 - [`SHAPE_TYPE_VORONOI`](base_bgtk.scad#constant-shape_type_voronoi) Const
-- [`ShapeByType()`](shapes.scad#module-shapebytype) Mod
-- [`ShapeNeedsInnerControl()`](shapes.scad#function-shapeneedsinnercontrol) Func
-- [`SheepTesselation()`](tesselations/pentagons.scad#module-sheeptesselation) Mod
+- [`ShapeByType()`](shape_type.scad#module-shapebytype) Mod
+- [`ShapeNeedsInnerControl()`](shape_type.scad#function-shapeneedsinnercontrol) Func
+- [`SheepTesselation()`](tesselations/pentagons.scad#functionmodule-sheeptesselation) Func/Mod
+- [`SheepTesselationArea()`](tesselations/pentagons.scad#module-sheeptesselationarea) Mod
 - [`Shoe2d()`](shapes.scad#module-shoe2d) Mod
 - [`Shoe2dOutline()`](shapes.scad#module-shoe2doutline) Mod
 - [`SideEye2d()`](shapes.scad#module-sideeye2d) Mod
@@ -352,11 +359,14 @@ An index of Functions, Modules, and Constants by name.
 - [`TESSELATION_LINE_FLIPPED`](tesselations.scad#constant-tesselation_line_flipped) Const
 - [`TESSELATION_LINE_NORMAL`](tesselations.scad#constant-tesselation_line_normal) Const
 - [`TESSELATION_LINE_SYMETRIC`](tesselations.scad#constant-tesselation_line_symetric) Const
+- [`TesselationBird()`](tesselations/quad_tesselation.scad#module-tesselationbird) Mod
 - [`TesselationBirdArea()`](tesselations/quad_tesselation.scad#module-tesselationbirdarea) Mod
 - [`TesselationBirdBlock()`](tesselations/quad_tesselation.scad#module-tesselationbirdblock) Mod
 - [`TesselationBirdGrid()`](tesselations/quad_tesselation.scad#module-tesselationbirdgrid) Mod
 - [`TesselationChickenHex()`](tesselations/chicken.scad#module-tesselationchickenhex) Mod
 - [`TesselationDrop()`](tesselations.scad#functionmodule-tesselationdrop) Func/Mod
+- [`TesselationFlyingBirdArea()`](tesselations/hex_tesselation.scad#module-tesselationflyingbirdarea) Mod
+- [`TesselationFlyingBirdGrid()`](tesselations/hex_tesselation.scad#module-tesselationflyingbirdgrid) Mod
 - [`TesselationFromQuadradicPoints()`](tesselations/quad_tesselation.scad#function-tesselationfromquadradicpoints) Func
 - [`TesselationGoose()`](tesselations/goose.scad#module-tesselationgoose) Mod
 - [`TesselationGooseArea()`](tesselations/goose.scad#module-tesselationgoosearea) Mod
