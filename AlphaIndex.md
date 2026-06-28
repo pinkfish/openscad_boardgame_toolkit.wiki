@@ -214,6 +214,7 @@ An index of Functions, Modules, and Constants by name.
 - [`MakePolygonBoxWithNoLid()`](no_lid.scad#module-makepolygonboxwithnolid) Mod
 - [`MakePuzzleJoin()`](slicing.scad#module-makepuzzlejoin) Mod
 - [`MakeShapeObject()`](shapes.scad#function-makeshapeobject) Func
+- [`MakeSlidingLidOptions()`](sliding_box.scad#function-makeslidinglidoptions) Func
 - [`MakeStripedGrid()`](labels.scad#module-makestripedgrid) Mod
 - [`MakeTabs()`](lids_base.scad#module-maketabs) Mod
 - [`MakeTesselationKite()`](tesselations/kite_tesselation.scad#function-maketesselationkite) Func

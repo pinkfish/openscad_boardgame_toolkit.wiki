@@ -477,6 +477,7 @@ Pieces for slicing a model into sections to print on smaller print areas.
 
 Sliding box pieces for the sliding boxes.  
 - [SlidingBox](sliding_box.scad#section-slidingbox)  
+    - [`MakeSlidingLidOptions()`](sliding_box.scad#function-makeslidinglidoptions) Func
     - [`SlidingLid()`](sliding_box.scad#module-slidinglid) Mod
     - [`SlidingBoxLidWithCustomShape()`](sliding_box.scad#module-slidingboxlidwithcustomshape) Mod
     - [`SlidingBoxLidWithLabelAndCustomShape()`](sliding_box.scad#module-slidingboxlidwithlabelandcustomshape) Mod

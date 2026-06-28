@@ -9,6 +9,7 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: SlidingBox](#section-slidingbox)
+    - [`MakeSlidingLidOptions()`](#function-makeslidinglidoptions)
     - [`SlidingLid()`](#module-slidinglid)
     - [`SlidingBoxLidWithCustomShape()`](#module-slidingboxlidwithcustomshape)
     - [`SlidingBoxLidWithLabelAndCustomShape()`](#module-slidingboxlidwithlabelandcustomshape)
@@ -20,6 +21,22 @@ To use, add the following lines to the beginning of your file:
 ## Section: SlidingBox
 
 All the pieces for making sliding lids and different types of sliding lids/boxes.
+
+### Function: MakeSlidingLidOptions()
+
+**Description:** 
+
+Make the sliding lid options object.
+
+**Arguments:** 
+
+<abbr title="These args can be used by position or by name.">By&nbsp;Position</abbr> | What it does
+-------------------- | ------------
+`two_layer`          | if the lid has a cap layer, a second layer on top (default false)
+`two_layer_top_lid_ratio` | the ratio of the top bit to the sliding bit (default 0.5)
+`two_layer_vee_shape` | if the two layer lid should use a vee slide (default false)
+
+---
 
 ### Module: SlidingLid()
 
@@ -46,7 +63,7 @@ to insert.
 `size_spacing`       | how much of an offset to use in generate the slides spacing (default [m\_piece\_wiggle\_room](base_bgtk.scad#constant-m_piece_wiggle_room))
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`lid_chamfer`        | how much to chamfer the lid
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -67,6 +84,41 @@ to insert.
 
     include <boardgame_toolkit.scad>
     SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2)
+      translate([ 10, 10, 0 ])
+        LidMeshHex(size = [100, 100], lid_thickness = 3, boundary = 10, radius = 12);
+
+**Example 3:** 
+
+<img align="left" alt="SlidingLid() Example 3" src="images/sliding_box/slidinglid_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2, sliding_lid_options=MakeSlidingLidOptions(two_layer=true))
+      translate([ 10, 10, 0 ])
+        LidMeshHex(size = [100, 100], lid_thickness = 3, boundary = 10, radius = 12);
+
+**Example 4:** 
+
+<img align="left" alt="SlidingLid() Example 4" src="images/sliding_box/slidinglid_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2,
+         sliding_lid_options=MakeSlidingLidOptions(two_layer=true, two_layer_vee_shape=true))
+      translate([ 10, 10, 0 ])
+        LidMeshHex(size = [100, 100], lid_thickness = 3, boundary = 10, radius = 12);
+
+**Example 5:** 
+
+<img align="left" alt="SlidingLid() Example 5" src="images/sliding_box/slidinglid_5.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    SlidingLid(size=[100, 100], lid_thickness=3, wall_thickness = 2,
+         sliding_lid_options=MakeSlidingLidOptions(two_layer=true, two_layer_top_lid_ratio=0.25))
       translate([ 10, 10, 0 ])
         LidMeshHex(size = [100, 100], lid_thickness = 3, boundary = 10, radius = 12);
 
@@ -96,8 +148,8 @@ child as the shape for repeating on the lid and the rest as children for the lid
 `lid_pattern_dense`  | if the layout is dense (default false)
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
-`lid_chamfer`        | how much to chamfer the lid
 `pattern_inner_control` | if the shape needs inner control (default false)
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -142,8 +194,8 @@ child as the shape for repeating on the lid.
 `lid_dense_shape_edges` | the number of edges on the dense layout (default 6)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
-`lid_chamfer`        | how much to chamfer the lid
 `pattern_inner_control` | if the shape needs inner control (default false)
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -189,7 +241,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `label_options`      | options for the label (default undef)
 `shape_options`      | options for the shape (default undef)
-`lid_chamfer`        | how much to chamfer the lid
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -230,7 +282,7 @@ grid. The children to this as also pulled out of the lid so can be used to build
 `lid_rounding`       | how much rounding on the edge of the lid (default wall_thickness/2)
 `material_colour`    | the colour of the material in the box (default [default\_material\_colour](base_bgtk.scad#constant-default_material_colour))
 `shape_options`      | options for the shape (default undef)
-`lid_chamfer`        | how much to chamfer the lid
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -280,6 +332,7 @@ deal with the box sizes.
 `spin`               | the spin to spin the box by (default 0)
 `anchor`             | the anchor to use (default BOTTOM + FRONT + LEFT)
 `orient`             | the orientation to use (default UP)
+`sliding_lid_options` | the sliding lid options (default {{MakeSlidingLidOptions()})
 
 **Example 1:** 
 
@@ -289,6 +342,35 @@ deal with the box sizes.
     MakeBoxWithSlidingLid([50, 100, 20]);
 
 <br clear="all" /><br/>
+
+**Example 2:** 
+
+<img align="left" alt="MakeBoxWithSlidingLid() Example 2" src="images/sliding_box/makeboxwithslidinglid_2.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlidingLid(size=[100, 100, 20], lid_thickness=3, wall_thickness = 2, sliding_lid_options=MakeSlidingLidOptions(two_layer=true));
+
+**Example 3:** 
+
+<img align="left" alt="MakeBoxWithSlidingLid() Example 3" src="images/sliding_box/makeboxwithslidinglid_3.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlidingLid(size=[100, 100, 20], lid_thickness=3, wall_thickness = 2,
+         sliding_lid_options=MakeSlidingLidOptions(two_layer=true, two_layer_vee_shape=true));
+
+**Example 4:** 
+
+<img align="left" alt="MakeBoxWithSlidingLid() Example 4" src="images/sliding_box/makeboxwithslidinglid_4.png" width="320" height="240">
+
+<br clear="all" />
+
+    include <boardgame_toolkit.scad>
+    MakeBoxWithSlidingLid(size=[100, 100, 20], lid_thickness=3, wall_thickness = 2,
+         sliding_lid_options=MakeSlidingLidOptions(two_layer=true, two_layer_top_lid_ratio=0.25));
 
 ---
 
